@@ -1,0 +1,294 @@
+{
+ "sources": [
+  {
+   "source_id": "src-quoidbach-2013",
+   "title": "The end of history illusion",
+   "authors": [
+    "Jordi Quoidbach",
+    "Daniel T. Gilbert",
+    "Timothy D. Wilson"
+   ],
+   "publisher": "Science 339(6115), 96-98",
+   "identifier": "doi:10.1126/science.1229294",
+   "url": "https://midus.wisc.edu/wp-content/uploads/2024/04/1256.pdf",
+   "published_date": "2013-01-04",
+   "accessed_date": "2026-12-02",
+   "source_type": "journal_article",
+   "classification": "primary",
+   "usage_notes": "Checked 2026-12-02 by Claude: 19,312 people aged 18-68 across six samples; cross-sectional (predictions at age a vs other people's reports at a+10). Concert study N=170: $129 vs $80 (61% more)."
+  },
+  {
+   "source_id": "src-schandry-1981",
+   "title": "Heart beat perception and emotional experience",
+   "authors": [
+    "Rainer Schandry"
+   ],
+   "publisher": "Psychophysiology 18(4), 483-488",
+   "identifier": "doi:10.1111/j.1469-8986.1981.tb02486.x",
+   "url": "https://doi.org/10.1111/j.1469-8986.1981.tb02486.x",
+   "published_date": "1981-07-01",
+   "accessed_date": "2026-12-02",
+   "source_type": "journal_article",
+   "classification": "primary",
+   "usage_notes": "Checked 2026-12-02 by Claude: The heartbeat counting task."
+  },
+  {
+   "source_id": "src-zamariola-2018",
+   "title": "Interoceptive accuracy scores from the heartbeat counting task are problematic",
+   "authors": [
+    "Giorgia Zamariola",
+    "et al."
+   ],
+   "publisher": "Biological Psychology 137, 12-17",
+   "identifier": "doi:10.1016/j.biopsycho.2018.06.006",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29944964/",
+   "published_date": "2018-09-01",
+   "accessed_date": "2026-12-02",
+   "source_type": "journal_article",
+   "classification": "primary",
+   "usage_notes": "Checked 2026-12-02 by Claude: N=572; scores overwhelmingly (>95%) reflect under-reports; counted vs actual r=.16."
+  },
+  {
+   "source_id": "src-desmedt-2018",
+   "title": "Heartbeat counting instructions",
+   "authors": [
+    "Olivier Desmedt",
+    "et al."
+   ],
+   "publisher": "Biological Psychology 138, 185-188",
+   "identifier": "doi:10.1016/j.biopsycho.2018.09.004",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30218689/",
+   "published_date": "2018-10-01",
+   "accessed_date": "2026-12-02",
+   "source_type": "journal_article",
+   "classification": "primary",
+   "usage_notes": "Checked 2026-12-02 by Claude: Counting only felt beats: accuracy scores drastically reduced (about 50%)."
+  },
+  {
+   "source_id": "src-williams-2000",
+   "title": "Cyberostracism: Effects of being ignored over the Internet",
+   "authors": [
+    "Kipling D. Williams",
+    "Christopher K. T. Cheung",
+    "Wilma Choi"
+   ],
+   "publisher": "JPSP 79(5), 748-762",
+   "identifier": "doi:10.1037/0022-3514.79.5.748",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11079239/",
+   "published_date": "2000-11-01",
+   "accessed_date": "2026-12-02",
+   "source_type": "journal_article",
+   "classification": "primary",
+   "usage_notes": "Checked 2026-12-02 by Claude: 1,486 participants from 62 countries; more exclusion, worse mood, less control and belonging."
+  },
+  {
+   "source_id": "src-zadro-2004",
+   "title": "How low can you go? Ostracism by a computer is sufficient to lower self-reported levels of belonging, control, self-esteem, and meaningful existence",
+   "authors": [
+    "Lisa Zadro",
+    "Kipling D. Williams",
+    "Rick Richardson"
+   ],
+   "publisher": "JESP 40(4), 560-567",
+   "identifier": "doi:10.1016/j.jesp.2003.11.006",
+   "url": "https://doi.org/10.1016/j.jesp.2003.11.006",
+   "published_date": "2004-07-01",
+   "accessed_date": "2026-12-02",
+   "source_type": "journal_article",
+   "classification": "primary",
+   "usage_notes": "Checked 2026-12-02 by Claude: Effect held when told the players were computers."
+  },
+  {
+   "source_id": "src-beecher-1956",
+   "title": "Relationship of significance of wound to pain experienced",
+   "authors": [
+    "Henry K. Beecher"
+   ],
+   "publisher": "JAMA 161(17), 1609-1613",
+   "identifier": "doi:10.1001/jama.1956.02970170005002",
+   "url": "https://doi.org/10.1001/jama.1956.02970170005002",
+   "published_date": "1956-08-25",
+   "accessed_date": "2026-12-02",
+   "source_type": "journal_article",
+   "classification": "primary",
+   "usage_notes": "Checked 2026-12-02 by Claude: 32% of wounded soldiers vs 83% of civilian surgical patients wanted narcotics; unmatched comparison (era, setting). Earlier: Beecher 1946 Ann Surg, 215 wounded men."
+  },
+  {
+   "source_id": "src-kross-2014",
+   "title": "Self-talk as a regulatory mechanism: How you do it matters",
+   "authors": [
+    "Ethan Kross",
+    "et al."
+   ],
+   "publisher": "JPSP 106(2), 304-324",
+   "identifier": "doi:10.1037/a0035173",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24467424/",
+   "published_date": "2014-02-01",
+   "accessed_date": "2026-12-02",
+   "source_type": "journal_article",
+   "classification": "primary",
+   "usage_notes": "Checked 2026-12-02 by Claude: Study 3, n=89: name/'you' self-reflection before a 5-min speech -> less shame, rated better by blind coders. Anxiety measured in Study 2, not the speech."
+  },
+  {
+   "source_id": "src-tedeschi-1996",
+   "title": "The Posttraumatic Growth Inventory",
+   "authors": [
+    "Richard G. Tedeschi",
+    "Lawrence G. Calhoun"
+   ],
+   "publisher": "Journal of Traumatic Stress 9(3), 455-471",
+   "identifier": "doi:10.1007/BF02103658",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8827649/",
+   "published_date": "1996-07-01",
+   "accessed_date": "2026-12-02",
+   "source_type": "journal_article",
+   "classification": "primary",
+   "usage_notes": "Checked 2026-12-02 by Claude: 21-item scale, five domains."
+  },
+  {
+   "source_id": "src-wu-2019",
+   "title": "The prevalence of moderate-to-high posttraumatic growth: A systematic review and meta-analysis",
+   "authors": [
+    "Xiangyu Wu",
+    "et al."
+   ],
+   "publisher": "Journal of Affective Disorders 243, 408-415",
+   "identifier": "doi:10.1016/j.jad.2018.09.023",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30268956/",
+   "published_date": "2019-01-15",
+   "accessed_date": "2026-12-02",
+   "source_type": "journal_article",
+   "classification": "primary",
+   "usage_notes": "Checked 2026-12-02 by Claude: 26 studies; pooled 52.58% report moderate-to-high PTG; high heterogeneity."
+  },
+  {
+   "source_id": "src-frazier-2009",
+   "title": "Does self-reported posttraumatic growth reflect genuine positive change?",
+   "authors": [
+    "Patricia Frazier",
+    "et al."
+   ],
+   "publisher": "Psychological Science 20(7), 912-919",
+   "identifier": "doi:10.1111/j.1467-9280.2009.02381.x",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19515115/",
+   "published_date": "2009-07-01",
+   "accessed_date": "2026-12-02",
+   "source_type": "journal_article",
+   "classification": "primary",
+   "usage_notes": "Checked 2026-12-02 by Claude: PTGI scores generally unrelated to actual pre-post change (n=122)."
+  },
+  {
+   "source_id": "src-jinarajadasa-1921",
+   "title": "First Principles of Theosophy",
+   "authors": [
+    "C. Jinarajadasa"
+   ],
+   "publisher": "Theosophical Publishing House, Adyar",
+   "identifier": null,
+   "url": "https://archive.org/details/dli.ernet.237113",
+   "published_date": "1921-06-01",
+   "accessed_date": "2026-12-02",
+   "source_type": "book",
+   "classification": "primary",
+   "usage_notes": "Checked 2026-12-02 by Claude: Fig. 28 'The Vehicles of the Soul': physical (act), astral (feel), mental (think), causal (evolve). Checked for the long video 2026-11-22."
+  }
+ ],
+ "claims": [
+  {
+   "claim_id": "c-e01-end-of-history",
+   "text": "In a 2013 Science study of over 19,000 people, every age group expected to change less in the next ten years than people ten years older reported having changed; people would pay $129 to see their current favourite band in ten years vs $80 to see their old favourite next week.",
+   "claim_type": "factual",
+   "importance": "critical",
+   "source_ids": [
+    "src-quoidbach-2013",
+    "src-essay-ymnb"
+   ],
+   "caveats": [
+    "Cross-sectional comparison."
+   ]
+  },
+  {
+   "claim_id": "c-e04-heartbeat",
+   "text": "In the heartbeat counting task (since 1981), errors are overwhelmingly undercounts (N=572), and counting only felt beats roughly halves scores.",
+   "claim_type": "factual",
+   "importance": "critical",
+   "source_ids": [
+    "src-schandry-1981",
+    "src-zamariola-2018",
+    "src-desmedt-2018",
+    "src-essay-ymnb"
+   ],
+   "caveats": [
+    "The task itself is debated."
+   ]
+  },
+  {
+   "claim_id": "c-e06-cyberball",
+   "text": "In an online ball-toss game played by 1,486 people from 62 countries, being left out lowered mood, control and belonging; it still hurt when told the others were computers.",
+   "claim_type": "factual",
+   "importance": "critical",
+   "source_ids": [
+    "src-williams-2000",
+    "src-zadro-2004",
+    "src-essay-ymnb"
+   ],
+   "caveats": [
+    "Short-term self-report."
+   ]
+  },
+  {
+   "claim_id": "c-e07-beecher",
+   "text": "Beecher reported that 32% of wounded soldiers vs 83% of civilian surgical patients wanted narcotics, explaining it by what the wound meant.",
+   "claim_type": "factual",
+   "importance": "critical",
+   "source_ids": [
+    "src-beecher-1956",
+    "src-essay-ymnb"
+   ],
+   "caveats": [
+    "Unmatched comparison; said on screen."
+   ]
+  },
+  {
+   "claim_id": "c-e08-self-talk",
+   "text": "In Kross et al. (2014), people who reflected using their name or 'you' before a stressful speech felt less shame and were rated better.",
+   "claim_type": "factual",
+   "importance": "critical",
+   "source_ids": [
+    "src-kross-2014",
+    "src-essay-ymnb"
+   ],
+   "caveats": [
+    "n=89."
+   ]
+  },
+  {
+   "claim_id": "c-e09-ptg",
+   "text": "Post-traumatic growth was named by Tedeschi & Calhoun (1996); a 2019 review of 26 studies found about half of survivors report moderate-to-high growth, but reported growth may not match measured change.",
+   "claim_type": "factual",
+   "importance": "critical",
+   "source_ids": [
+    "src-tedeschi-1996",
+    "src-wu-2019",
+    "src-frazier-2009",
+    "src-essay-ymnb"
+   ],
+   "caveats": [
+    "Self-report; said on screen."
+   ]
+  },
+  {
+   "claim_id": "c-e10-four-vehicles",
+   "text": "The Vehicles of the Soul (Jinarajadasa, 1921) describes physical, astral, mental and causal bodies.",
+   "claim_type": "factual",
+   "importance": "critical",
+   "source_ids": [
+    "src-jinarajadasa-1921",
+    "src-essay-ymnb"
+   ],
+   "caveats": [
+    "A tradition, not evidence; said on screen."
+   ]
+  }
+ ]
+}

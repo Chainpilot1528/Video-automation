@@ -116,7 +116,7 @@ _EBUR_RE = {
 
 
 def measure_loudness(tools: Tools, path: Path) -> LoudnessInfo:
-    proc = _run([tools.ffmpeg, "-nostdin", "-hide_banner", "-nostats", "-i", str(path),
+    proc = _run([tools.ffmpeg, "-nostdin", "-hide_banner", "-nostats", "-i", str(path), "-vn",  # audio only: decoding 4K pictures here took minutes
                  "-af", "ebur128=peak=true", "-f", "null", "-"])
     summary = proc.stderr[proc.stderr.rfind("Summary:"):]
     values = {}
@@ -132,7 +132,7 @@ _SIL_END = re.compile(r"silence_end:\s*([\d.]+)\s*\|\s*silence_duration:\s*([\d.
 
 def detect_silence(tools: Tools, path: Path, duration: float, *, noise_db: float = -45.0,
                    min_seconds: float = 0.3) -> SilenceInfo:
-    proc = _run([tools.ffmpeg, "-nostdin", "-hide_banner", "-nostats", "-i", str(path), "-af",
+    proc = _run([tools.ffmpeg, "-nostdin", "-hide_banner", "-nostats", "-i", str(path), "-vn", "-af",
                  f"silencedetect=noise={noise_db}dB:d={min_seconds}", "-f", "null", "-"])
     starts = [max(float(x), 0.0) for x in _SIL_START.findall(proc.stderr)]
     ends = [(float(e), float(d)) for e, d in _SIL_END.findall(proc.stderr)]

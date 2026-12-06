@@ -218,6 +218,18 @@
       "title": "Target Platforms",
       "type": "array"
     },
+    "theme": {
+      "default": "descent",
+      "enum": [
+        "descent",
+        "editorial",
+        "signal",
+        "vellum",
+        "vellum_light"
+      ],
+      "title": "Theme",
+      "type": "string"
+    },
     "title": {
       "minLength": 1,
       "title": "Title",

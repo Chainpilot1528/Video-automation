@@ -1,0 +1,426 @@
+{
+  "schema_version": "1.0",
+  "project_id": "who-do-institutions-really-serve",
+  "profile": "preview",
+  "status": "succeeded",
+  "started_at": "2026-11-20T03:49:24Z",
+  "finished_at": "2026-11-20T03:50:12Z",
+  "pipeline_version": "0.1.0",
+  "ffmpeg_version": "ffmpeg version 9.0.2 Copyright (c) 2000-2026 the FFmpeg developers",
+  "commands": [
+    [
+      "/opt/local/bin/ffmpeg",
+      "-nostdin",
+      "-hide_banner",
+      "-loglevel",
+      "warning",
+      "-y",
+      "-i",
+      "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/renders/preview/build/s01-cold-open/comp-v-s01-cold-open-b01-a6ee99c6018e.mp4",
+      "-i",
+      "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/renders/preview/build/s01-cold-open/comp-v-s01-cold-open-b02-c794e4d4707d.mp4",
+      "-i",
+      "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/renders/preview/build/s01-cold-open/comp-v-s01-cold-open-b03-a44c63591f0a.mp4",
+      "-i",
+      "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/renders/preview/build/s01-cold-open/comp-v-s01-cold-open-b04-460f2a099c35.mp4",
+      "-i",
+      "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/renders/preview/build/s01-cold-open/comp-v-s01-cold-open-b05-8ce1c9ce17b9.mp4",
+      "-i",
+      "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/renders/preview/build/s01-cold-open/comp-v-s01-cold-open-b06-e530ef0f1734.mp4",
+      "-i",
+      "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/renders/preview/build/s01-cold-open/comp-v-s01-cold-open-b07-d11a373859cf.mp4",
+      "-i",
+      "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/renders/preview/build/s01-cold-open/comp-v-s01-cold-open-b08-af478d799d05.mp4",
+      "-i",
+      "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/renders/preview/build/s01-cold-open/comp-v-s01-cold-open-b09-8edb54fb351d.mp4",
+      "-i",
+      "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/narration/s01-cold-open/1278ac4a0695bce2.wav",
+      "-filter_complex",
+      "[0:v]scale=1920:1080:force_original_aspect_ratio=decrease:flags=lanczos,pad=1920:1080:(ow-iw)/2:(oh-ih)/2:color=0x14161a,setsar=1,zoompan=z='1+0.06*on/162':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=960x540:fps=25,setsar=1,format=yuv420p,trim=duration=6.490,setpts=PTS-STARTPTS[v0];[1:v]scale=1920:1080:force_original_aspect_ratio=decrease:flags=lanczos,pad=1920:1080:(ow-iw)/2:(oh-ih)/2:color=0x14161a,setsar=1,zoompan=z='1+0.06*on/290':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=960x540:fps=25,setsar=1,format=yuv420p,trim=duration=11.607,setpts=PTS-STARTPTS[v1];[2:v]scale=1920:1080:force_original_aspect_ratio=decrease:flags=lanczos,pad=1920:1080:(ow-iw)/2:(oh-ih)/2:color=0x14161a,setsar=1,zoompan=z='1+0.06*on/70':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=960x540:fps=25,setsar=1,format=yuv420p,trim=duration=2.787,setpts=PTS-STARTPTS[v2];[3:v]scale=1920:1080:force_original_aspect_ratio=decrease:flags=lanczos,pad=1920:1080:(ow-iw)/2:(oh-ih)/2:color=0x14161a,setsar=1,zoompan=z='1+0.06*on/115':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=960x540:fps=25,setsar=1,format=yuv420p,trim=duration=4.590,setpts=PTS-STARTPTS[v3];[4:v]scale=1920:1080:force_original_aspect_ratio=decrease:flags=lanczos,pad=1920:1080:(ow-iw)/2:(oh-ih)/2:color=0x14161a,setsar=1,zoompan=z='1+0.06*on/222':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=960x540:fps=25,setsar=1,format=yuv420p,trim=duration=8.900,setpts=PTS-STARTPTS[v4];[5:v]scale=1920:1080:force_original_aspect_ratio=decrease:flags=lanczos,pad=1920:1080:(ow-iw)/2:(oh-ih)/2:color=0x14161a,setsar=1,zoompan=z='1+0.06*on/180':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=960x540:fps=25,setsar=1,format=yuv420p,trim=duration=7.210,setpts=PTS-STARTPTS[v5];[6:v]scale=1920:1080:force_original_aspect_ratio=decrease:flags=lanczos,pad=1920:1080:(ow-iw)/2:(oh-ih)/2:color=0x14161a,setsar=1,zoompan=z='1+0.06*on/135':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=960x540:fps=25,setsar=1,format=yuv420p,trim=duration=5.407,setpts=PTS-STARTPTS[v6];[7:v]scale=1920:1080:force_original_aspect_ratio=decrease:flags=lanczos,pad=1920:1080:(ow-iw)/2:(oh-ih)/2:color=0x14161a,setsar=1,zoompan=z='1+0.06*on/61':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=960x540:fps=25,setsar=1,format=yuv420p,trim=duration=2.427,setpts=PTS-STARTPTS[v7];[8:v]scale=1920:1080:force_original_aspect_ratio=decrease:flags=lanczos,pad=1920:1080:(ow-iw)/2:(oh-ih)/2:color=0x14161a,setsar=1,zoompan=z='1+0.06*on/51':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=960x540:fps=25,setsar=1,format=yuv420p,trim=duration=2.045,setpts=PTS-STARTPTS[v8];[v0][v1]xfade=transition=fade:duration=0.700:offset=5.790[x1];[x1][v2]xfade=transition=fade:duration=0.697:offset=16.700[x2];[x2][v3]xfade=transition=fade:duration=0.697:offset=18.790[x3];[x3][v4]xfade=transition=fade:duration=0.700:offset=22.680[x4];[x4][v5]xfade=transition=fade:duration=0.700:offset=30.880[x5];[x5][v6]xfade=transition=fade:duration=0.700:offset=37.390[x6];[x6][v7]xfade=transition=fade:duration=0.607:offset=42.190[x7];[x7][v8]xfade=transition=fade:duration=0.607:offset=44.010[vout];[9:a]aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo,adelay=250:all=1,apad,atrim=duration=46.055[aout]",
+      "-map",
+      "[vout]",
+      "-map",
+      "[aout]",
+      "-c:v",
+      "libx264",
+      "-preset",
+      "veryfast",
+      "-crf",
+      "28",
+      "-pix_fmt",
+      "yuv420p",
+      "-r",
+      "25",
+      "-g",
+      "50",
+      "-c:a",
+      "aac",
+      "-b:a",
+      "128k",
+      "-ar",
+      "48000",
+      "-ac",
+      "2",
+      "-t",
+      "46.055",
+      "-map_metadata",
+      "-1",
+      "-movflags",
+      "+faststart",
+      "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/renders/preview/scenes/s01-cold-open-655d6f4fbe91668a.partial.mp4"
+    ],
+    [
+      "/opt/local/bin/ffmpeg",
+      "-nostdin",
+      "-hide_banner",
+      "-loglevel",
+      "warning",
+      "-y",
+      "-f",
+      "concat",
+      "-safe",
+      "0",
+      "-i",
+      "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/renders/preview/build/concat.txt",
+      "-c",
+      "copy",
+      "-map_metadata",
+      "-1",
+      "-movflags",
+      "+faststart",
+      "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/renders/preview/who-do-institutions-really-serve-preview-6e50bd260b2a.partial.mp4"
+    ],
+    [
+      "/opt/local/bin/ffmpeg",
+      "-nostdin",
+      "-hide_banner",
+      "-loglevel",
+      "warning",
+      "-y",
+      "-i",
+      "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/renders/preview/who-do-institutions-really-serve-preview-6e50bd260b2a.partial.mp4",
+      "-af",
+      "volume=6.00dB,alimiter=limit=0.79:level=disabled",
+      "-map",
+      "0:v",
+      "-map",
+      "0:a",
+      "-c:v",
+      "copy",
+      "-c:a",
+      "aac",
+      "-b:a",
+      "128k",
+      "-ar",
+      "48000",
+      "-ac",
+      "2",
+      "-movflags",
+      "+faststart",
+      "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/renders/preview/who-do-institutions-really-serve-preview-6e50bd260b2a.partial.level.mp4"
+    ]
+  ],
+  "settings": {
+    "width": 960,
+    "height": 540,
+    "fps": 25.0,
+    "preset": "veryfast",
+    "crf": 28,
+    "audio_bitrate": "128k",
+    "audio_sample_rate": 48000,
+    "burn_captions": false,
+    "placeholders": 0,
+    "timeline_fingerprint": "6e50bd260b2ad204eed05ad7269b6fa02e23a31ead8a78fc99291cca79be9c3c"
+  },
+  "inputs": [
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/narration/s01-cold-open/1278ac4a0695bce2.wav",
+      "sha256": "6581d69c3b1dca46dd87e31a3a350f90265c01087d91822f9e5bc23a89e3d3c6",
+      "role": "narration",
+      "scene_id": "s01-cold-open"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/assets/originals/arc-hospital-waiting-1946.jpg",
+      "sha256": "144d1c883570459446c49c105d26c3efbe101d7cd768670caaf2f95c87c67c94",
+      "role": "visual:layer",
+      "scene_id": "s01-cold-open"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/assets/originals/clip-hospital-lobby.mp4",
+      "sha256": "4f79bd1acc12e016c8e3208aafe51c1c3237cf434f6461568d9f51391ec476fd",
+      "role": "visual:layer",
+      "scene_id": "s01-cold-open"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/assets/originals/clip-exam.mp4",
+      "sha256": "3234c61be1ef47c9243ceaf930f3dc34810f4cbf8ee04738fb7696a82f790ac2",
+      "role": "visual:layer",
+      "scene_id": "s01-cold-open"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/assets/originals/clip-stamping.mp4",
+      "sha256": "64e315ac43c0a48fab5ae137064029537719fdad1cf0aecbb84e53cbfcd31445",
+      "role": "visual:layer",
+      "scene_id": "s01-cold-open"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/assets/originals/clip-court.mp4",
+      "sha256": "4739fef9614eb53bda758195ea4f63f32d72b930bc8a8578187eee62eb7276cd",
+      "role": "visual:layer",
+      "scene_id": "s01-cold-open"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/assets/originals/arc-writers-building-1920s.jpg",
+      "sha256": "9be91994311d494dcdf24ba56c0b054a0dce053a7241893f27dff2cea2394adc",
+      "role": "visual:layer",
+      "scene_id": "s01-cold-open"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/assets/originals/arc-post-office-1809.jpg",
+      "sha256": "8022c1c196a06804b613037de164e7daf9c8f0a9b4fc1ee0c5ab5e1e121c057d",
+      "role": "visual:layer",
+      "scene_id": "s01-cold-open"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/assets/originals/art-gardner-armory-ward-1863.jpg",
+      "sha256": "50ce4c8eba6df04b87c420b0e82c720227ef3d27579e01b7e66802ed5c2c2260",
+      "role": "visual:layer",
+      "scene_id": "s01-cold-open"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/assets/originals/arc-va-hospital-1940.jpg",
+      "sha256": "3222a1fb92ddcc450dff2642c0688fac5410f9c94052b10fa2f9643d5aa0f970",
+      "role": "visual:layer",
+      "scene_id": "s01-cold-open"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/assets/originals/clip-hospital-busy.mp4",
+      "sha256": "3763a1e2906c91414e754906123687880e41cee8339c0a704d532db74d3d23a8",
+      "role": "visual:layer",
+      "scene_id": "s01-cold-open"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/narration/s02-waiting-room/77d3c161dbf96ec4.wav",
+      "sha256": "2293f91196c51372c1ce8722d1f65660a30fcfdfed4cc3019023f458b8c7f4cc",
+      "role": "narration",
+      "scene_id": "s02-waiting-room"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/assets/originals/clip-paper-stack.mp4",
+      "sha256": "a4a8544f284898071b56e6a0000a5fab58b937f37b705ef353b09e12cac061a2",
+      "role": "visual:layer",
+      "scene_id": "s02-waiting-room"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/assets/originals/clip-cash-count.mp4",
+      "sha256": "a6ca4853203e8e4425d8144c27c42bc922bddd185ad6786e20697440549eebdf",
+      "role": "visual:layer",
+      "scene_id": "s02-waiting-room"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/assets/originals/clip-calendar.mp4",
+      "sha256": "a0f9eb76f12fc9f7c1251a119e05be9cdb3dd2d845299eb7fa6cdfc8d0122ae7",
+      "role": "visual:layer",
+      "scene_id": "s02-waiting-room"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/assets/originals/clip-hospital-counter.mp4",
+      "sha256": "e860279945a87b98d83e4a929d12dbb12ba79cb0c752f6800277611857738b03",
+      "role": "visual:layer",
+      "scene_id": "s02-waiting-room"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/assets/originals/clip-hospital-corridor.mp4",
+      "sha256": "bf52f02acf210ce001638c928ba0e083d8f1a490f2c2bed7e47319031666696c",
+      "role": "visual:layer",
+      "scene_id": "s02-waiting-room"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/assets/originals/arc-dispensary-waiting-1946.jpg",
+      "sha256": "73bbbe0929b20f26bfbdf1b3ba098dafd07a23a9ffdc8887a7020816979bf9c4",
+      "role": "visual:layer",
+      "scene_id": "s02-waiting-room"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/assets/originals/clip-typing.mp4",
+      "sha256": "a76a6961a05ddc43b710f764abfed93becfadaf7251266511ef78cd49adbd879",
+      "role": "visual:layer",
+      "scene_id": "s02-waiting-room"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/assets/originals/arc-file-cabinet-1892.jpg",
+      "sha256": "94e6aabd0689c22e1e4250d0f45de101093293dc3a4d57a997fcf6db3677f6a4",
+      "role": "visual:layer",
+      "scene_id": "s02-waiting-room"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/assets/originals/arc-dead-letter-office.jpg",
+      "sha256": "bcb85efe551ea393894480f75813733c14dde9cd41f02bfb4cb0b3551ae01054",
+      "role": "visual:layer",
+      "scene_id": "s02-waiting-room"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/assets/originals/clip-press.mp4",
+      "sha256": "137ae784fd13740cf76a88385bb3af132395cb8f75dc0fdf5b171bd29b25f4b2",
+      "role": "visual:layer",
+      "scene_id": "s02-waiting-room"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/assets/originals/arc-breadline-1932.jpg",
+      "sha256": "4f6ae4a3a4c64f7292c5db73cd494870079439a0e3c4ab35f442bf24286933ed",
+      "role": "visual:layer",
+      "scene_id": "s02-waiting-room"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/narration/s03-old-machine/9cc0b0c14a6aaa10.wav",
+      "sha256": "03acb9c3c7a088b6ecf2bd031c61bab5652e1078e58b61e811c2a15a6c9c3c94",
+      "role": "narration",
+      "scene_id": "s03-old-machine"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/assets/originals/clip-form.mp4",
+      "sha256": "6dfb74b95fb028ff71892370648afe352540d52dc5dfecb7343610ebf808ef3d",
+      "role": "visual:layer",
+      "scene_id": "s03-old-machine"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/assets/originals/clip-queue.mp4",
+      "sha256": "8c86f3e463b7427221e22daf932b91f755490a78f15b27daf67fd6f1e7f3836e",
+      "role": "visual:layer",
+      "scene_id": "s03-old-machine"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/assets/originals/clip-india-parliament.mp4",
+      "sha256": "da6b85a8afdfc5f619a3629387a83bdef55b5ec0823a25495deb6dd70a4bb042",
+      "role": "visual:layer",
+      "scene_id": "s03-old-machine"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/assets/originals/arc-writers-building-frith.jpg",
+      "sha256": "63f34e6c8e0a1da739f29f288b0d08df68f6c1b86e902a282ecd56d402c793b9",
+      "role": "visual:layer",
+      "scene_id": "s03-old-machine"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/assets/originals/art-dak-runner-1850.jpg",
+      "sha256": "7b2c5d2254e1144b63799a90be871db227c2f583e2cc4d8cd8f042927f0f35b0",
+      "role": "visual:layer",
+      "scene_id": "s03-old-machine"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/assets/originals/arc-bombay-gpo-frith.jpg",
+      "sha256": "d3b8769f4502bbc4b7e5f5948888d6515928fb5e24ac083c8be0357573c6653c",
+      "role": "visual:layer",
+      "scene_id": "s03-old-machine"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/assets/originals/clip-calculator.mp4",
+      "sha256": "504fbd53a926c8964ca11642690c2c28bf1ad51fadc56c6c0740248687aed583",
+      "role": "visual:layer",
+      "scene_id": "s03-old-machine"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/narration/s04-cant-be-wrong/0f1012ac0722530a.wav",
+      "sha256": "4c3f0806f8ac80ee700c6d5e987d034c686f2b6a6892cef9ac421e15c55e8c19",
+      "role": "narration",
+      "scene_id": "s04-cant-be-wrong"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/assets/originals/arc-savings-bank-1924.jpg",
+      "sha256": "a57858dbefad237f069731316ff9c46816d40877538642b6da94fe3aae4ca0d9",
+      "role": "visual:layer",
+      "scene_id": "s04-cant-be-wrong"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/assets/originals/art-rowlandson-bow-street-1808.jpg",
+      "sha256": "987022ce516665f0929d066bcd03343b0a370b0f10c122c339ee446d745fecbf",
+      "role": "visual:layer",
+      "scene_id": "s04-cant-be-wrong"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/assets/originals/clip-clock.mp4",
+      "sha256": "b4a537a5ffeeba1a340a25d65b5d7b1b1545ce8a0ac2b32793963cb323d9131c",
+      "role": "visual:layer",
+      "scene_id": "s04-cant-be-wrong"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/assets/originals/arc-press-room-1899.jpg",
+      "sha256": "fb2ccd92a452e60600f795de8df89c85ef53dd56f6b5b26aa87b293cf622d536",
+      "role": "visual:layer",
+      "scene_id": "s04-cant-be-wrong"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/assets/originals/arc-house-post-office-committee-1913.jpg",
+      "sha256": "d87f20b7fb333518a9743cfd459395a4248357fd4a24631d8d0ad085e7b9fd23",
+      "role": "visual:layer",
+      "scene_id": "s04-cant-be-wrong"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/assets/originals/arc-hearing-1919.jpg",
+      "sha256": "2fe91f8e43f7b395e8d23241a24826594873a18e971be9c9e69d722ccb5795e6",
+      "role": "visual:layer",
+      "scene_id": "s04-cant-be-wrong"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/narration/s05-number-game/bb1710e83cf2d3e6.wav",
+      "sha256": "1a9752d6b1659310e6238d68a22df2fe75aaf8413ecf8b94a7298758788bc652",
+      "role": "narration",
+      "scene_id": "s05-number-game"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/narration/s06-nobody-decided/566205c800fbe8d3.wav",
+      "sha256": "dc4eb358a5f253ecc798c6df14d3640600bfe09861c0d87385e5226523c32c87",
+      "role": "narration",
+      "scene_id": "s06-nobody-decided"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/assets/originals/arc-senate-reading-room.jpg",
+      "sha256": "cea332fd1d859d458a8b8d5d8f8857132fae65cb91fc8e2e0c0a2162a03c4515",
+      "role": "visual:layer",
+      "scene_id": "s06-nobody-decided"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/assets/originals/art-dahl-oak-winter.jpg",
+      "sha256": "327dc91b16cfee561a71d813f4a8703f22f459a0786673787d91ea72cea5354c",
+      "role": "visual:layer",
+      "scene_id": "s06-nobody-decided"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/assets/originals/clip-branches.mp4",
+      "sha256": "3958c6c09bfc9ff516b8748dc9357ba9e279a34bfad52828a0c091ce885958bc",
+      "role": "visual:layer",
+      "scene_id": "s06-nobody-decided"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/assets/originals/art-vangogh-tree-roots.jpg",
+      "sha256": "8600f2e0dd0aa3ea58923074fe1a279d5f246d260a1d52b3776844322d4e23ab",
+      "role": "visual:layer",
+      "scene_id": "s06-nobody-decided"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/narration/s07-honest-part/bcd13c11e871ed00.wav",
+      "sha256": "099617e6907ae720eb9b4e9a978de1806ec6f3c2ea2bfb1eddad297e103dc349",
+      "role": "narration",
+      "scene_id": "s07-honest-part"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/narration/s08-question/88bc79ee6577e85e.wav",
+      "sha256": "e10befaa2614ba220727f47ae502daa4636c6e0477b1559c17a36a5f9e8d0e0a",
+      "role": "narration",
+      "scene_id": "s08-question"
+    }
+  ],
+  "output": {
+    "path": "/Users/nikhiltalla/Desktop/Video/projects/who-do-institutions-really-serve/renders/preview/who-do-institutions-really-serve-preview-6e50bd260b2a.mp4",
+    "sha256": "8ac1070ad885e018d4fcce4f0ed440e73429cf4f95f6081be40360b58697f1e8",
+    "size_bytes": 34371320,
+    "duration_seconds": 730.673,
+    "width": 960,
+    "height": 540,
+    "frame_rate": 25.0,
+    "video_codec": "h264",
+    "audio_codec": "aac"
+  },
+  "warnings": [],
+  "errors": []
+}

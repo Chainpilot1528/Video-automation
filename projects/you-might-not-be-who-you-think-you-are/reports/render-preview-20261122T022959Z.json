@@ -1,0 +1,446 @@
+{
+  "schema_version": "1.0",
+  "project_id": "you-might-not-be-who-you-think-you-are",
+  "profile": "preview",
+  "status": "succeeded",
+  "started_at": "2026-11-22T02:29:01Z",
+  "finished_at": "2026-11-22T02:29:59Z",
+  "pipeline_version": "0.1.0",
+  "ffmpeg_version": "ffmpeg version 9.0.2 Copyright (c) 2000-2026 the FFmpeg developers",
+  "commands": [
+    [
+      "/opt/local/bin/ffmpeg",
+      "-nostdin",
+      "-hide_banner",
+      "-loglevel",
+      "warning",
+      "-y",
+      "-f",
+      "concat",
+      "-safe",
+      "0",
+      "-i",
+      "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/renders/preview/build/concat.txt",
+      "-c",
+      "copy",
+      "-map_metadata",
+      "-1",
+      "-movflags",
+      "+faststart",
+      "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/renders/preview/build/joined-0bd786d9a535.mp4"
+    ],
+    [
+      "/opt/local/bin/ffmpeg",
+      "-nostdin",
+      "-hide_banner",
+      "-loglevel",
+      "warning",
+      "-y",
+      "-i",
+      "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/renders/preview/build/joined-0bd786d9a535.mp4",
+      "-stream_loop",
+      "-1",
+      "-i",
+      "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/assets/originals/music-glass.wav",
+      "-filter_complex",
+      "[0:a]asplit=2[narr][key];[1:a]aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo,atrim=duration=707.055,volume=-10.0dB,afade=t=in:st=0:d=2.000,afade=t=out:st=704.055:d=3.000[bed];[bed][key]sidechaincompress=threshold=0.025:ratio=6:attack=20:release=450:makeup=1[ducked];[narr][ducked]amix=inputs=2:normalize=0:duration=first,alimiter=limit=0.89:level=disabled[aout]",
+      "-map",
+      "0:v",
+      "-map",
+      "[aout]",
+      "-c:v",
+      "copy",
+      "-c:a",
+      "aac",
+      "-b:a",
+      "128k",
+      "-ar",
+      "48000",
+      "-ac",
+      "2",
+      "-t",
+      "707.055",
+      "-map_metadata",
+      "-1",
+      "-movflags",
+      "+faststart",
+      "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/renders/preview/you-might-not-be-who-you-think-you-are-preview-0bd786d9a535.partial.mp4"
+    ],
+    [
+      "/opt/local/bin/ffmpeg",
+      "-nostdin",
+      "-hide_banner",
+      "-loglevel",
+      "warning",
+      "-y",
+      "-i",
+      "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/renders/preview/build/joined-0bd786d9a535.mp4",
+      "-stream_loop",
+      "-1",
+      "-i",
+      "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/assets/originals/music-glass.wav",
+      "-filter_complex",
+      "[0:a]asplit=2[narr][key];[1:a]aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo,atrim=duration=707.055,volume=-10.0dB,afade=t=in:st=0:d=2.000,afade=t=out:st=704.055:d=3.000[bed];[bed][key]sidechaincompress=threshold=0.025:ratio=6:attack=20:release=450:makeup=1[ducked];[narr][ducked]amix=inputs=2:normalize=0:duration=first,volume=6.20dB,alimiter=limit=0.79:level=disabled[aout]",
+      "-map",
+      "0:v",
+      "-map",
+      "[aout]",
+      "-c:v",
+      "copy",
+      "-c:a",
+      "aac",
+      "-b:a",
+      "128k",
+      "-ar",
+      "48000",
+      "-ac",
+      "2",
+      "-t",
+      "707.055",
+      "-map_metadata",
+      "-1",
+      "-movflags",
+      "+faststart",
+      "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/renders/preview/you-might-not-be-who-you-think-you-are-preview-0bd786d9a535.partial.mp4"
+    ]
+  ],
+  "settings": {
+    "width": 960,
+    "height": 540,
+    "fps": 25.0,
+    "preset": "veryfast",
+    "crf": 28,
+    "audio_bitrate": "128k",
+    "audio_sample_rate": 48000,
+    "burn_captions": false,
+    "placeholders": 0,
+    "timeline_fingerprint": "0bd786d9a535699e6195fb817ce4923809070c5d973c2decea26ac7a5a9fd95a"
+  },
+  "inputs": [
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/narration/s01-cold-open/0f2f108aabeab56b.wav",
+      "sha256": "eca3ecfa75c356b97909648cea201e5ede5c87e7a96e27368fa535856d448cd1",
+      "role": "narration",
+      "scene_id": "s01-cold-open"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/assets/originals/pic-klint-childhood.jpg",
+      "sha256": "4f75600b47815996278f9a306038a4b427bdb2b4a703f32039ffa2258bd6b1a4",
+      "role": "visual:layer",
+      "scene_id": "s01-cold-open"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/assets/originals/pic-klint-youth.jpg",
+      "sha256": "391a6fa0b079a64914d4537e886b2b4deaf14921f708d4abdd2585484e33815f",
+      "role": "visual:layer",
+      "scene_id": "s01-cold-open"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/assets/originals/pic-klint-adulthood.jpg",
+      "sha256": "46008680e86c00cc73922b77a09eee34ce7d619b1fa3cf00c4bde169c40a8672",
+      "role": "visual:layer",
+      "scene_id": "s01-cold-open"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/assets/originals/clip-old-photos.mp4",
+      "sha256": "df16b0893409b1f83d5b6fe36c09bab3d3f44c6a04ccf1245e0e3eed4cd18ad5",
+      "role": "visual:layer",
+      "scene_id": "s01-cold-open"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/assets/originals/pic-photo-child.jpg",
+      "sha256": "b395a5576d7840e19cd962ef17475e0e0bfeb895a3f76cdb4eb0eee2ea2e02fb",
+      "role": "visual:layer",
+      "scene_id": "s01-cold-open"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/assets/originals/clip-filmstrip.mp4",
+      "sha256": "8d91bd86b652ae6535f386af034eb37405a07cd8caac5c06217448ecdc6315d3",
+      "role": "visual:layer",
+      "scene_id": "s01-cold-open"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/assets/originals/clip-star-trails.mp4",
+      "sha256": "05b0c787c193284987fadddb28f32c6ff4c7930d25550488280285c48d9d7f29",
+      "role": "visual:layer",
+      "scene_id": "s01-cold-open"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/assets/originals/clip-mountain-clouds.mp4",
+      "sha256": "dbc8c16052f3b8febdfaf6379760b4b55486488b0db124020486e9b123b89c9c",
+      "role": "visual:layer",
+      "scene_id": "s01-cold-open"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/narration/s02-vehicles/c5b9ed9b98e8122e.wav",
+      "sha256": "86d50a6d9cec4b22a7c6c73c9d7571259903ed1a327dff15fe28017d0f5b85e6",
+      "role": "narration",
+      "scene_id": "s02-vehicles"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/assets/originals/pic-adyar-library.jpg",
+      "sha256": "7227c3a0e5c46e77cfc73683382c095628fb6a0220d432ca49ce12eac3c49663",
+      "role": "visual:layer",
+      "scene_id": "s02-vehicles"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/assets/originals/clip-curtain-light.mp4",
+      "sha256": "fed0e068d8d2277ee69d7a1d61aaa77407354d73bd09cdb9601483b81a78b2a6",
+      "role": "visual:layer",
+      "scene_id": "s02-vehicles"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/assets/originals/pic-tf-plate-0007.jpg",
+      "sha256": "19f80f769214b04b10cb9cea96e373bb8a59007eb0c760ea17e0389f073fee2c",
+      "role": "visual:layer",
+      "scene_id": "s02-vehicles"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/narration/s03-physical/e307f15fb08dd80d.wav",
+      "sha256": "b844df8e461b6217ffc348480359dabeca2807477c26bae005d6ef68806ea159",
+      "role": "narration",
+      "scene_id": "s03-physical"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/assets/originals/pic-xray-hand.jpg",
+      "sha256": "3bdc364c190ba8541ca433de6cbc19fc0b26f70be0c9fe05bf4c414ca3d3dbb4",
+      "role": "visual:layer",
+      "scene_id": "s03-physical"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/assets/originals/clip-kettle-steam.mp4",
+      "sha256": "725c2af28acf577b098c2e8be1bd1e41ed4975b5d19ba8e74bceed462215f554",
+      "role": "visual:layer",
+      "scene_id": "s03-physical"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/assets/originals/pic-lebrun-fear.jpg",
+      "sha256": "e02872b5e10e983fd82c8c95fa217e753d497ff8c3968f40d6225647b0c0c230",
+      "role": "visual:layer",
+      "scene_id": "s03-physical"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/narration/s04-astral/98d3438b636783f9.wav",
+      "sha256": "9a68a15d1b7cef03b930ac484b92138a6e866393dada4ab42628172db3bc4188",
+      "role": "narration",
+      "scene_id": "s04-astral"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/assets/originals/pic-tf-colour-chart.jpg",
+      "sha256": "87427aa8016fb8fb28576048cb7553fdbcf8847b2025a9bf058e69e40c8b5156",
+      "role": "visual:layer",
+      "scene_id": "s04-astral"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/assets/originals/clip-phone-message.mp4",
+      "sha256": "0744d8c945bfea1ca2fdcec197f16a3574190e8cc8328dcfd0771eb339755f18",
+      "role": "visual:layer",
+      "scene_id": "s04-astral"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/assets/originals/pic-tf-form10.jpg",
+      "sha256": "4636c4f93a0eee580b256a4c7372a64fcae6c06c14eabc2a1e8f79f5a2263f21",
+      "role": "visual:layer",
+      "scene_id": "s04-astral"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/assets/originals/pic-tf-selfish-affection.jpg",
+      "sha256": "1e87fc9ceb9eae07b21b776c4d33a3735359ac383a8813fa4f92c33ecb352634",
+      "role": "visual:layer",
+      "scene_id": "s04-astral"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/assets/originals/clip-ink-water.mp4",
+      "sha256": "e50c99a190b8cb965c9eb4501955156b9540a1c3d0992338ea0ff45199a440af",
+      "role": "visual:layer",
+      "scene_id": "s04-astral"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/assets/originals/pic-tf-sudden-fright.jpg",
+      "sha256": "ff0e27a934809fbeba3c0016f7d84021108ef8b4d8774c33119c9c81829face1",
+      "role": "visual:layer",
+      "scene_id": "s04-astral"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/assets/originals/pic-tf-form25.jpg",
+      "sha256": "2bf989c0282152b0d6ee59163aa6f7f52caab3a5d29c05c34031cf18938ec56d",
+      "role": "visual:layer",
+      "scene_id": "s04-astral"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/assets/originals/pic-lebrun-anger-fear.jpg",
+      "sha256": "03d13d8e0ac53b46fb11b1971f4caa7eced1ac3ca14520ee4ddd6d1a9daf5985",
+      "role": "visual:layer",
+      "scene_id": "s04-astral"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/assets/originals/pic-lebrun-passion.jpg",
+      "sha256": "1fa251bda6dd4a5c7f3abd56daa5730e0476b179d082e2154dd974646a9ee6d8",
+      "role": "visual:layer",
+      "scene_id": "s04-astral"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/narration/s05-mental/039396d16822c1f8.wav",
+      "sha256": "dcb4ed533641e8afe44ebe328dcabb8b455e46fed0c0aef2b917989e4798314b",
+      "role": "narration",
+      "scene_id": "s05-mental"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/assets/originals/pic-fludd-oculus.jpg",
+      "sha256": "bc3ba617cdf1f1c5ad60c65540232c6cfc30fad5f9f938a975a090079dcc275f",
+      "role": "visual:layer",
+      "scene_id": "s05-mental"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/assets/originals/pic-tf-music-gounod.jpg",
+      "sha256": "388a078ec88e92c282c9ef3deb9dc1b66798ddb96221c0d892e8e8321e91cf81",
+      "role": "visual:layer",
+      "scene_id": "s05-mental"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/assets/originals/pic-bridge-tower.jpg",
+      "sha256": "b2789cabdba76d29708068d742330b53752b1167114f43358fdef527fe1a7b1f",
+      "role": "visual:layer",
+      "scene_id": "s05-mental"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/assets/originals/pic-bridge-tower-to-tower.jpg",
+      "sha256": "599dbfa7271279d682d04e7c41da103be36abdf1d0331fec79f01760f725e10d",
+      "role": "visual:layer",
+      "scene_id": "s05-mental"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/assets/originals/pic-klint-evolution.jpg",
+      "sha256": "0cd0ce9c183a21075f4c2141aa889dc43063ff70ed8597dfd40e665473e14244",
+      "role": "visual:layer",
+      "scene_id": "s05-mental"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/narration/s06-causal/2a9aa45d111ad624.wav",
+      "sha256": "b83b9c64a5c76b6a7235fb451d685a041dec70b67f5ea12ba3eaeea63348960c",
+      "role": "narration",
+      "scene_id": "s06-causal"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/assets/originals/pic-klint-old-age.jpg",
+      "sha256": "eb14ca647babb2261aa49b2f79192f13f625e581a717752478c40e999d516298",
+      "role": "visual:layer",
+      "scene_id": "s06-causal"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/assets/originals/pic-tf-form30.jpg",
+      "sha256": "37d74445c947922e269c23a457719106e6e660d633ec3dcf308991f99f38f697",
+      "role": "visual:layer",
+      "scene_id": "s06-causal"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/assets/originals/clip-candle.mp4",
+      "sha256": "7f66b57cd0f258f95c52474863d5525c083b6e262fe25ee781c0321f054bccb1",
+      "role": "visual:layer",
+      "scene_id": "s06-causal"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/narration/s07-sheaths/e298c1dc876096f1.wav",
+      "sha256": "501c355d4465f9042cb470e6382fde110d8ba2202de1f0ea4f104a31b5cc2333",
+      "role": "narration",
+      "scene_id": "s07-sheaths"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/assets/originals/pic-taittiriya-palm-leaf.jpg",
+      "sha256": "e53bcc86aa2fac5872b0289d88b4dde825753c482b658471fab56fd01d005c37",
+      "role": "visual:layer",
+      "scene_id": "s07-sheaths"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/assets/originals/pic-varma-shankara.jpg",
+      "sha256": "a503c01d813d9e3455eb4ee5d9ee39aebfb93fd4bda5c1ae110bce521be04159",
+      "role": "visual:layer",
+      "scene_id": "s07-sheaths"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/narration/s08-science/0a66f4c04a3b6eb4.wav",
+      "sha256": "3e75e35d70ae721b4cf85dadff6e7de02c2ac6ab6e8fd651822075a3b8123204",
+      "role": "narration",
+      "scene_id": "s08-science"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/assets/originals/pic-cajal-cerebellum.jpg",
+      "sha256": "9454344c0fc5133a70919cca3e64dfa99a9524877d22afa6b3b8ae5a9f2c8fb6",
+      "role": "visual:layer",
+      "scene_id": "s08-science"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/assets/originals/pic-cajal-purkinje.png",
+      "sha256": "3c94fbd0c820f1fafdbe4f7f0d53bd3ca4c8dc40fafa91b467dc8e44e3861a9d",
+      "role": "visual:layer",
+      "scene_id": "s08-science"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/assets/originals/clip-heart-monitor.mp4",
+      "sha256": "6e922f456a013bbd2c40f7edaed05849d1d96f2a208e93ef40002a434e22cf44",
+      "role": "visual:layer",
+      "scene_id": "s08-science"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/assets/originals/clip-breathing.mp4",
+      "sha256": "39123623bbccf13a10d2bf28d52927a6f74f9d4ccdae32bf4ff045c03b04a3df",
+      "role": "visual:layer",
+      "scene_id": "s08-science"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/assets/originals/pic-einthoven-ecg.jpg",
+      "sha256": "3c3306a84c7b65df45003c40052b78d085e6c5fab3207f08099eb9f59f28e409",
+      "role": "visual:layer",
+      "scene_id": "s08-science"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/narration/s09-what-are-you/2260a9d0fddfd2ff.wav",
+      "sha256": "761cf737b26c0ee6d5421dc11e78f7b36058cf05acfa867141ade268996c6171",
+      "role": "narration",
+      "scene_id": "s09-what-are-you"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/assets/originals/pic-photo-mother-child.jpg",
+      "sha256": "97a9328ce564fb46f5250a1c1184deaeb7b4ad4e7ba67ce589056269bb3555c5",
+      "role": "visual:layer",
+      "scene_id": "s09-what-are-you"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/assets/originals/clip-waking.mp4",
+      "sha256": "c5600c4c20e4159db96df66505db682d50eedaedc34686c350e6529db6af2038",
+      "role": "visual:layer",
+      "scene_id": "s09-what-are-you"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/assets/originals/pic-tf-street-accident.png",
+      "sha256": "53381273f66efc1373326a4fa0ad02d2f24c7796b097c087b814f11c89f32c49",
+      "role": "visual:layer",
+      "scene_id": "s09-what-are-you"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/assets/originals/clip-mirrors.mp4",
+      "sha256": "6e5e5dc544030c68d3fa82a301d7e041f2c168a3d793a335ff237e038f2c5c97",
+      "role": "visual:layer",
+      "scene_id": "s09-what-are-you"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/assets/originals/pic-tf-vague-religious.jpg",
+      "sha256": "c6a561275f36f5fd96dce428dccddbdc7024cdd994b993d1d6313eae51fc5419",
+      "role": "visual:layer",
+      "scene_id": "s09-what-are-you"
+    }
+  ],
+  "output": {
+    "path": "/Users/nikhiltalla/Desktop/Video/projects/you-might-not-be-who-you-think-you-are/renders/preview/you-might-not-be-who-you-think-you-are-preview-0bd786d9a535.mp4",
+    "sha256": "310de00773ab4d31e3c9430780c4d4260b2cdf447af000f6982d295c2971fcef",
+    "size_bytes": 23646885,
+    "duration_seconds": 707.086,
+    "width": 960,
+    "height": 540,
+    "frame_rate": 25.0,
+    "video_codec": "h264",
+    "audio_codec": "aac"
+  },
+  "warnings": [],
+  "errors": []
+}

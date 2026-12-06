@@ -1,0 +1,315 @@
+{
+  "schema_version": "1.0",
+  "scenes": [
+    {
+      "scene_id": "s01-cold-open",
+      "order": 1,
+      "purpose": "00 · Cold open: the smoke-filled room",
+      "narration_text": "In 1968, two psychologists at Columbia University in New York pumped smoke into a room full of students.\n\nThe students were filling in a questionnaire. The smoke kept coming. It got thick enough to make it hard to see the page.\n\nStudents who were alone usually got up and reported it. But put a student next to two strangers who calmly kept writing… and most of them just sat there. Coughing. Rubbing their eyes. Writing.\n\nNobody wanted to be in a burning building. Nobody wanted to be the one who made a fuss.\n\nEveryone wants it done. Nobody wants to do it.\n\nIt's the shared fridge. The group project. The broken light on your street. And, as we'll see, a half-second delay that nearly opened a back door into a huge part of the internet.\n\nBy the end, you'll see why a group can fail without a single lazy person in it. And why the fix has almost nothing to do with being a better person.\n\nBut first, a place you've definitely been: the group chat.",
+      "visual_strategy": "Paper & Signal (Video Editing Bible Vol. 01); see script/markup.md",
+      "asset_ids": [],
+      "source_ids": [],
+      "claim_ids": [
+        "c-smoke-room",
+        "c-xz-delay"
+      ],
+      "planned_duration_seconds": 76.0,
+      "actual_narration_duration_seconds": 68.313,
+      "final_duration_seconds": 69.163,
+      "narration_asset_id": "narr-s01-cold-open",
+      "caption_status": "none",
+      "approval_status": "pending",
+      "transition_in": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "transition_out": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "music_cue": null,
+      "on_screen_text": [],
+      "notes": "",
+      "render_status": "not_started",
+      "input_fingerprint": null,
+      "narration_speed": null,
+      "hold_after_seconds": 0.6,
+      "lead_in_seconds": null
+    },
+    {
+      "scene_id": "s02-dilemma",
+      "order": 2,
+      "purpose": "01 · The Volunteer's Dilemma",
+      "narration_text": "Fourteen friends. One birthday dinner. Someone needs to book the table.\n\nThree days later there are forty-seven messages, nine thumbs-up and zero bookings.\n\nEverybody wants the dinner. Everybody assumes someone will book it.\n\nThis has a name. Picture ten people. Something needs to happen that helps all ten, and it only takes one of them to do it.\n\nBut that one action costs something. Time, effort, money, a little risk. Or just the awkwardness of going first.\n\nSo each person waits. And if everyone waits, everyone loses the thing they all wanted.\n\nIn 1985, the sociologist Andreas Diekmann called this the Volunteer's Dilemma.\n\nThe cruel part is how little it asks for. The group doesn't need everyone. It needs one person.\n\nAnd that's exactly why nobody goes. So what does that look like on your own street?",
+      "visual_strategy": "Paper & Signal (Video Editing Bible Vol. 01); see script/markup.md",
+      "asset_ids": [],
+      "source_ids": [],
+      "claim_ids": [
+        "c-diekmann"
+      ],
+      "planned_duration_seconds": 59.1,
+      "actual_narration_duration_seconds": 60.239,
+      "final_duration_seconds": 61.089,
+      "narration_asset_id": "narr-s02-dilemma",
+      "caption_status": "none",
+      "approval_status": "pending",
+      "transition_in": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "transition_out": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "music_cue": null,
+      "on_screen_text": [],
+      "notes": "",
+      "render_status": "not_started",
+      "input_fingerprint": null,
+      "narration_speed": null,
+      "hold_after_seconds": 0.6,
+      "lead_in_seconds": null
+    },
+    {
+      "scene_id": "s03-streetlight",
+      "order": 3,
+      "purpose": "02 · The streetlight",
+      "narration_text": "Here's how it plays out on an ordinary street.\n\nA streetlight goes out. Every family on the street notices. Every one of them wants it fixed.\n\nAnd every one of them is quietly sure that a neighbour has already called.\n\nNobody is against the streetlight. There's no argument, no villain, no conflict at all.\n\nIt just stays dark.\n\nAnd here's the strange part. If fixing it needed the whole street, someone would organise a meeting. Because it only needs one call, nobody makes it.\n\nTo see why waiting feels so sensible, let's play the game. You're in it.",
+      "visual_strategy": "Paper & Signal (Video Editing Bible Vol. 01); see script/markup.md",
+      "asset_ids": [],
+      "source_ids": [],
+      "claim_ids": [],
+      "planned_duration_seconds": 42.3,
+      "actual_narration_duration_seconds": 40.4,
+      "final_duration_seconds": 41.25,
+      "narration_asset_id": "narr-s03-streetlight",
+      "caption_status": "none",
+      "approval_status": "pending",
+      "transition_in": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "transition_out": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "music_cue": null,
+      "on_screen_text": [],
+      "notes": "",
+      "render_status": "not_started",
+      "input_fingerprint": null,
+      "narration_speed": null,
+      "hold_after_seconds": 0.6,
+      "lead_in_seconds": null
+    },
+    {
+      "scene_id": "s04-maths",
+      "order": 4,
+      "purpose": "03 · The maths of waiting",
+      "narration_text": "You and a stranger. Something needs doing.\n\nIf it gets done, you each get something worth ten points.\n\nDoing it costs whoever does it three points.\n\nAnd if nobody does it, you each lose eight.\n\nSo. Do you act, or do you wait? Decide now, before I tell you what happens.\n\nIf you both act, you each end up with seven. Two people did a one-person job.\n\nIf only you act, you get seven… and the stranger who did nothing gets the full ten.\n\nAnd if you both wait, you both get minus eight.\n\nNotice what just happened in your head. You probably thought: I'd act, unless they're going to.\n\nThat's the trap. The best outcomes are the two where exactly one of you acts. Game theorists call them equilibria: once one person is acting, neither of you wants to switch.\n\nEveryone agrees someone should act. The game just doesn't say who.\n\nAnd the bigger the group, the worse it gets. In the standard model, every extra person makes it a little more likely that nobody acts at all.\n\nHumans clearly struggle with this. So how do animals manage it without group chats?",
+      "visual_strategy": "Paper & Signal (Video Editing Bible Vol. 01); see script/markup.md",
+      "asset_ids": [],
+      "source_ids": [],
+      "claim_ids": [
+        "c-two-equilibria",
+        "c-group-size"
+      ],
+      "planned_duration_seconds": 83.3,
+      "actual_narration_duration_seconds": 80.828,
+      "final_duration_seconds": 81.678,
+      "narration_asset_id": "narr-s04-maths",
+      "caption_status": "none",
+      "approval_status": "pending",
+      "transition_in": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "transition_out": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "music_cue": null,
+      "on_screen_text": [],
+      "notes": "",
+      "render_status": "not_started",
+      "input_fingerprint": null,
+      "narration_speed": null,
+      "hold_after_seconds": 0.6,
+      "lead_in_seconds": null
+    },
+    {
+      "scene_id": "s05-nature",
+      "order": 5,
+      "purpose": "04 · Nature's version",
+      "narration_text": "In the Kalahari, a meerkat climbs to the top of a bush and stops eating.\n\nWhile the rest of the group digs for food, it watches the sky for eagles. If one appears, it barks, and everyone runs.\n\nOne animal pays. Everyone benefits. The Volunteer's Dilemma, with fur.\n\nBiologists use the same maths for animals that give alarm calls, and even for microbes that make costly chemicals the whole colony shares.\n\nBut don't hand the meerkat a medal yet.\n\nResearchers found that the guards tend to be the ones who've already eaten. And the guard on the high perch may be the first to see danger… and the first one down the hole.\n\nSo nature doesn't run on pure sacrifice either. Somebody volunteers when volunteering costs them a little less.\n\nNow give the same problem to billions of people. Remember that half-second delay?",
+      "visual_strategy": "Paper & Signal (Video Editing Bible Vol. 01); see script/markup.md",
+      "asset_ids": [],
+      "source_ids": [],
+      "claim_ids": [
+        "c-meerkat-sentinel",
+        "c-archetti-nature",
+        "c-selfish-sentinel"
+      ],
+      "planned_duration_seconds": 61.7,
+      "actual_narration_duration_seconds": 55.594,
+      "final_duration_seconds": 56.444,
+      "narration_asset_id": "narr-s05-nature",
+      "caption_status": "none",
+      "approval_status": "pending",
+      "transition_in": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "transition_out": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "music_cue": null,
+      "on_screen_text": [],
+      "notes": "",
+      "render_status": "not_started",
+      "input_fingerprint": null,
+      "narration_speed": null,
+      "hold_after_seconds": 0.6,
+      "lead_in_seconds": null
+    },
+    {
+      "scene_id": "s06-internet",
+      "order": 6,
+      "purpose": "05 · The internet's version",
+      "narration_text": "What do your banking app and your weather app have in common?\n\nBoth are built partly from free code that strangers wrote and gave away. Millions of companies use it. Often, a handful of people keep it running.\n\nOne of those pieces is a small compression tool called xz Utils. For years, one man looked after it, as an unpaid hobby project.\n\nIn 2021, a helpful new contributor called \"Jia Tan\" started sending in patches. Then other accounts, probably fakes, began complaining on the project's mailing list that updates were too slow, and that the maintainer should hand over control.\n\nThe maintainer wrote back that his capacity was limited, and reminded them it was an unpaid hobby project. By the end of 2022, \"Jia Tan\" was trusted with the code.\n\nIn 2024, a backdoor turned up in xz, built to break into the SSH servers people use to log in to computers remotely. It was caught by one engineer, Andres Freund, who noticed his logins were eating too much processing power. When he timed them, they were about half a second slow. So he went digging, and found it before most people had ever installed it.\n\nA huge part of the internet's security came down to one tired volunteer… and one curious one.\n\nAnd it wasn't the first time. In 2014, the Heartbleed bug was found in OpenSSL, the most popular open-source code for encrypting web traffic. It had been hiding there for two years. OpenSSL had four core developers.\n\nThe benefit is spread across everyone. The cost lands on a few.\n\nSo if waiting is this rational… why does anyone ever step up?",
+      "visual_strategy": "Paper & Signal (Video Editing Bible Vol. 01); see script/markup.md",
+      "asset_ids": [],
+      "source_ids": [],
+      "claim_ids": [
+        "c-xz",
+        "c-xz-pressure",
+        "c-collin-capacity",
+        "c-xz-delay",
+        "c-heartbleed",
+        "c-openssl-team"
+      ],
+      "planned_duration_seconds": 118.3,
+      "actual_narration_duration_seconds": 108.027,
+      "final_duration_seconds": 108.877,
+      "narration_asset_id": "narr-s06-internet",
+      "caption_status": "none",
+      "approval_status": "pending",
+      "transition_in": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "transition_out": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "music_cue": null,
+      "on_screen_text": [],
+      "notes": "",
+      "render_status": "not_started",
+      "input_fingerprint": null,
+      "narration_speed": null,
+      "hold_after_seconds": 0.6,
+      "lead_in_seconds": null
+    },
+    {
+      "scene_id": "s07-why-volunteer",
+      "order": 7,
+      "purpose": "06 · Why anyone volunteers",
+      "narration_text": "The answer isn't better people. It's a better game. There are four ways to change it.\n\nOne: make the cost of doing nothing impossible to ignore. When everyone can see what they lose if nobody acts, more people act.\n\nTwo: talk. A group that agrees out loud who's doing it isn't playing a guessing game any more.\n\nThree: name the person. First-aid instructors teach this exact trick. Don't shout \"someone call an ambulance\". Point at one person: \"You, in the red jacket. Call.\"\n\nFour: make it count. Thanks, reputation, a reward. Small things that make going first a little less lonely.\n\nNotice what none of these do. None of them ask anyone to be a better person. They change the game.\n\nSo when a group fails, have we been blaming the wrong thing?",
+      "visual_strategy": "Paper & Signal (Video Editing Bible Vol. 01); see script/markup.md",
+      "asset_ids": [],
+      "source_ids": [],
+      "claim_ids": [
+        "c-cost-of-inaction",
+        "c-point-at-one"
+      ],
+      "planned_duration_seconds": 57.4,
+      "actual_narration_duration_seconds": 59.077,
+      "final_duration_seconds": 59.927,
+      "narration_asset_id": "narr-s07-why-volunteer",
+      "caption_status": "none",
+      "approval_status": "pending",
+      "transition_in": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "transition_out": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "music_cue": null,
+      "on_screen_text": [],
+      "notes": "",
+      "render_status": "not_started",
+      "input_fingerprint": null,
+      "narration_speed": null,
+      "hold_after_seconds": 0.6,
+      "lead_in_seconds": null
+    },
+    {
+      "scene_id": "s08-not-apathy",
+      "order": 8,
+      "purpose": "07 · It isn't that nobody cares",
+      "narration_text": "So who's to blame when something shared falls apart? We usually reach for the easy answer. People are lazy. People are selfish. Nobody cares any more.\n\nGame theory asks a better question: what made waiting the sensible choice for each person?\n\nThat doesn't let anyone off the hook. It just shows that the cost of a shared goal is almost never shared evenly.\n\nWanting the same outcome is not the same as having the same reason to make it happen.\n\nWhich brings us back to the ten people, and the one who finally stands up.",
+      "visual_strategy": "Paper & Signal (Video Editing Bible Vol. 01); see script/markup.md",
+      "asset_ids": [],
+      "source_ids": [],
+      "claim_ids": [],
+      "planned_duration_seconds": 41.0,
+      "actual_narration_duration_seconds": 35.879,
+      "final_duration_seconds": 36.729,
+      "narration_asset_id": "narr-s08-not-apathy",
+      "caption_status": "none",
+      "approval_status": "pending",
+      "transition_in": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "transition_out": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "music_cue": null,
+      "on_screen_text": [],
+      "notes": "",
+      "render_status": "not_started",
+      "input_fingerprint": null,
+      "narration_speed": null,
+      "hold_after_seconds": 0.6,
+      "lead_in_seconds": null
+    },
+    {
+      "scene_id": "s09-steps-forward",
+      "order": 9,
+      "purpose": "08 · The one who steps forward",
+      "narration_text": "Eventually, someone moves.\n\nNot always the strongest, or the smartest, or the kindest. Just the one who accepted a cost the others were avoiding.\n\nWe celebrate people like that. And we should.\n\nBut look how many groups quietly run on them. The colleague who always fixes the printer. The friend who always books the table. The volunteer nobody has thanked.\n\nAnd when that person leaves, everything they were holding up goes with them.\n\nMaybe the greatest weakness of a group isn't that nobody cares.\n\nIt's that everyone is waiting for someone else to prove that they do.\n\nRight now, a lot of people are watching this and thinking of someone. Send this to the one you're thinking of.",
+      "visual_strategy": "Paper & Signal (Video Editing Bible Vol. 01); see script/markup.md",
+      "asset_ids": [],
+      "source_ids": [],
+      "claim_ids": [],
+      "planned_duration_seconds": 50.9,
+      "actual_narration_duration_seconds": 47.025,
+      "final_duration_seconds": 47.875,
+      "narration_asset_id": "narr-s09-steps-forward",
+      "caption_status": "none",
+      "approval_status": "pending",
+      "transition_in": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "transition_out": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "music_cue": null,
+      "on_screen_text": [],
+      "notes": "",
+      "render_status": "not_started",
+      "input_fingerprint": null,
+      "narration_speed": null,
+      "hold_after_seconds": 0.6,
+      "lead_in_seconds": null
+    }
+  ]
+}

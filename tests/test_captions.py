@@ -103,3 +103,15 @@ def test_build_captions_end_to_end(demo, tools, tmp_path):
     edit_json(demo / "scenes.json", lambda d: d["scenes"][0].update(actual_narration_duration_seconds=99.0))
     with pytest.raises(CaptionError, match="out of date"):
         build_captions(validate_project(demo))
+
+
+def test_segment_never_wraps_past_two_lines():
+    from reckoning_pipeline.subtitles.srt import MAX_LINES, _wrap, segment
+    for text in [
+        "And the causal body is the one the soul evolves with: the part that's meant to last.",
+        "But they might be circling the same extraordinary problem from different sides.",
+        "The Taittiriya Upanishad describes the human being through five koshas, or sheaths.",
+    ]:
+        pieces = segment(text)
+        assert all(len(_wrap(p)) <= MAX_LINES for p in pieces), pieces
+        assert all(len(p.split()) > 1 for p in pieces), pieces

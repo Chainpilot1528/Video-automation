@@ -1,0 +1,5 @@
+2026-12-03T04:50:36.042+00:00 INFO    rendered 2 scene(s), reused 7 [project_id=the-volunteers-dilemma stage=render.preview]
+Scenes rendered: s03-streetlight, s06-internet; reused: s01-cold-open, s02-dilemma, s04-maths, s05-nature, s07-why-volunteer, s08-not-apathy, s09-steps-forward
+Video: /Users/nikhiltalla/Desktop/Video/projects/the-volunteers-dilemma/renders/preview/the-volunteers-dilemma-preview-fd62fdf64042.mp4
+Captions: /Users/nikhiltalla/Desktop/Video/projects/the-volunteers-dilemma/renders/preview/the-volunteers-dilemma-preview-fd62fdf64042.srt
+Report: /Users/nikhiltalla/Desktop/Video/projects/the-volunteers-dilemma/reports/render-preview-20261203T045036Z.json

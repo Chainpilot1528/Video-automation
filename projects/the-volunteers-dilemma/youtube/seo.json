@@ -1,0 +1,52 @@
+{
+  "titles": [
+    "Everyone Wants It Done. Nobody Wants to Do It.",
+    "The Volunteer's Dilemma: Why Everyone Waits for Someone Else",
+    "Why Nobody Moves (Even When Everyone Wants It Done)"
+  ],
+  "hook": "Why does nobody act when everyone wants it done? In 1968, students sat in a room filling with smoke, and most of them did nothing. This is the Volunteer's Dilemma, the game theory behind the bystander effect: why a group can fail without a single lazy person in it, and what actually gets someone to step forward.",
+  "bullets": [
+    "The group chat with 47 messages and 0 bookings",
+    "The game theory of waiting, played with you in it",
+    "Meerkat sentinels, and the half-second delay that nearly opened a back door into the internet",
+    "Four ways to change the game, not the people"
+  ],
+  "chapter_titles": {
+    "s01-cold-open": "Cold open: the smoke-filled room",
+    "s02-dilemma": "The Volunteer's Dilemma",
+    "s03-streetlight": "The streetlight",
+    "s04-maths": "The maths of waiting",
+    "s05-nature": "Nature's version",
+    "s06-internet": "The internet's version",
+    "s07-why-volunteer": "Why anyone volunteers",
+    "s08-not-apathy": "It isn't that nobody cares",
+    "s09-steps-forward": "The one who steps forward"
+  },
+  "links": [],
+  "footer": "Essay: https://reckoningself.substack.com/p/everyone-wants-it-done-nobody-wants\nFootage: Pexels (free licence). Archive pictures: public domain or CC0, credited on screen.",
+  "hashtags": [
+    "#volunteersdilemma",
+    "#bystandereffect",
+    "#gametheory"
+  ],
+  "tags": [
+    "volunteer's dilemma",
+    "bystander effect",
+    "game theory",
+    "diffusion of responsibility",
+    "collective action problem",
+    "smoke filled room experiment",
+    "Latane and Darley",
+    "xz utils backdoor",
+    "Heartbleed",
+    "open source maintainers",
+    "meerkat sentinel",
+    "psychology explained",
+    "why nobody helps",
+    "group behaviour",
+    "Reckoning Self"
+  ],
+  "pinned_comment": "Who's the person in your life who always books the table? Tag them, or tell us what they quietly hold up.",
+  "category": "Education",
+  "playlist": ""
+}

@@ -1,0 +1,1174 @@
+{
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "source_id": "src-thomas-2005",
+      "title": "Penny Wise and Pound Foolish: The Left-Digit Effect in Price Cognition",
+      "authors": [
+        "Manoj Thomas",
+        "Vicki Morwitz"
+      ],
+      "publisher": "Journal of Consumer Research 32(1), 54-64",
+      "url": "https://w4.stern.nyu.edu/sternbusiness/fall_2005/pennySaved.html",
+      "archive_id": null,
+      "identifier": "doi:10.1086/429600",
+      "published_date": "2005-06-01",
+      "accessed_date": "2026-12-01",
+      "source_type": "journal_article",
+      "classification": "primary",
+      "supported_claim_ids": [],
+      "excerpts": [],
+      "reliability_notes": "",
+      "verification_status": "unchecked",
+      "citation_text": "",
+      "usage_notes": "Checked 2026-12-01 by Claude: Study 1: pens compared against a $4.00 pen; $2.99 judged cheaper than $3.00, but $3.59 not cheaper than $3.60. Abstract: effect only when leftmost digits differ. Full text paywalled; magnitudes not checked."
+    },
+    {
+      "source_id": "src-shampanier-2007",
+      "title": "Zero as a Special Price: The True Value of Free Products",
+      "authors": [
+        "Kristina Shampanier",
+        "Nina Mazar",
+        "Dan Ariely"
+      ],
+      "publisher": "Marketing Science 26(6), 742-757",
+      "url": "https://people.duke.edu/~dandan/webfiles/PapersPI/Zero%20as%20a%20Special%20Price.pdf",
+      "archive_id": null,
+      "identifier": "doi:10.1287/mksc.1060.0254",
+      "published_date": "2007-11-01",
+      "accessed_date": "2026-12-01",
+      "source_type": "journal_article",
+      "classification": "primary",
+      "supported_claim_ids": [],
+      "excerpts": [],
+      "reliability_notes": "",
+      "verification_status": "unchecked",
+      "citation_text": "",
+      "usage_notes": "Checked 2026-12-01 by Claude: Experiment 2, MIT student centre, 398 people: 15c Lindt vs 1c Kiss -> Lindt 73%; 14c vs free -> Kiss 69%. Percentages exclude people who took nothing."
+    },
+    {
+      "source_id": "src-baumeister-2001",
+      "title": "Bad Is Stronger Than Good",
+      "authors": [
+        "Roy F. Baumeister",
+        "Ellen Bratslavsky",
+        "Catrin Finkenauer",
+        "Kathleen D. Vohs"
+      ],
+      "publisher": "Review of General Psychology 5(4), 323-370",
+      "url": "https://fbaum.unc.edu/teaching/articles/Baumeister_2001.pdf",
+      "archive_id": null,
+      "identifier": "doi:10.1037/1089-2680.5.4.323",
+      "published_date": "2001-12-01",
+      "accessed_date": "2026-12-01",
+      "source_type": "journal_article",
+      "classification": "primary",
+      "supported_claim_ids": [],
+      "excerpts": [],
+      "reliability_notes": "",
+      "verification_status": "unchecked",
+      "citation_text": "",
+      "usage_notes": "Checked 2026-12-01 by Claude: Narrative review. Quotes Gottman: good interactions must outnumber bad by at least five to one in stable couples (Gottman 1994, rule of thumb)."
+    },
+    {
+      "source_id": "src-redelmeier-1999",
+      "title": "Why cars in the next lane seem to go faster",
+      "authors": [
+        "Donald A. Redelmeier",
+        "Robert J. Tibshirani"
+      ],
+      "publisher": "Nature 401, 35",
+      "url": "https://people.brandeis.edu/~moshep/Projects/DoTheyReallyMoveFaster/133.redelmeier.pdf",
+      "archive_id": null,
+      "identifier": "doi:10.1038/43360",
+      "published_date": "1999-09-02",
+      "accessed_date": "2026-12-01",
+      "source_type": "journal_article",
+      "classification": "primary",
+      "supported_claim_ids": [],
+      "excerpts": [],
+      "reliability_notes": "",
+      "verification_status": "unchecked",
+      "citation_text": "",
+      "usage_notes": "Checked 2026-12-01 by Claude: Simulation plus a 4-min rush-hour video in which the next lane was slightly slower; 120 driving students: 70% said next lane faster, 65% would have changed lanes (stated intention). Details in Chance 13(3), 2000."
+    },
+    {
+      "source_id": "src-rothberg-2010",
+      "title": "Phantom vibration syndrome among medical staff: a cross sectional survey",
+      "authors": [
+        "Michael B. Rothberg",
+        "et al."
+      ],
+      "publisher": "BMJ 341:c6914",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21159761/",
+      "archive_id": null,
+      "identifier": "doi:10.1136/bmj.c6914",
+      "published_date": "2010-12-15",
+      "accessed_date": "2026-12-01",
+      "source_type": "journal_article",
+      "classification": "primary",
+      "supported_claim_ids": [],
+      "excerpts": [],
+      "reliability_notes": "",
+      "verification_status": "unchecked",
+      "citation_text": "",
+      "usage_notes": "Checked 2026-12-01 by Claude: 115 of 169 = 68% of staff at one Massachusetts academic medical centre (Baystate). Self-report."
+    },
+    {
+      "source_id": "src-drouin-2012",
+      "title": "Phantom vibrations among undergraduates: Prevalence and associated psychological characteristics",
+      "authors": [
+        "Michelle Drouin",
+        "Daren H. Kaiser",
+        "Daniel A. Miller"
+      ],
+      "publisher": "Computers in Human Behavior 28(4), 1490-1496",
+      "url": "https://doi.org/10.1016/j.chb.2012.03.013",
+      "archive_id": null,
+      "identifier": "doi:10.1016/j.chb.2012.03.013",
+      "published_date": "2012-07-01",
+      "accessed_date": "2026-12-01",
+      "source_type": "journal_article",
+      "classification": "primary",
+      "supported_claim_ids": [],
+      "excerpts": [],
+      "reliability_notes": "",
+      "verification_status": "unchecked",
+      "citation_text": "",
+      "usage_notes": "Checked 2026-12-01 by Claude: 89% of 290 undergraduates; on average about once every two weeks; few bothered. Checked via a quoted abstract (publisher page blocked)."
+    },
+    {
+      "source_id": "src-cherry-1953",
+      "title": "Some experiments on the recognition of speech, with one and with two ears",
+      "authors": [
+        "E. Colin Cherry"
+      ],
+      "publisher": "J. Acoustical Society of America 25(5), 975-979",
+      "url": "https://doi.org/10.1121/1.1907229",
+      "archive_id": null,
+      "identifier": "doi:10.1121/1.1907229",
+      "published_date": "1953-09-01",
+      "accessed_date": "2026-12-01",
+      "source_type": "journal_article",
+      "classification": "primary",
+      "supported_claim_ids": [],
+      "excerpts": [],
+      "reliability_notes": "",
+      "verification_status": "unchecked",
+      "citation_text": "",
+      "usage_notes": "Checked 2026-12-01 by Claude: Shadowing one of two messages; little recalled of the other. Cherry did not report the own-name finding."
+    },
+    {
+      "source_id": "src-moray-1959",
+      "title": "Attention in dichotic listening: Affective cues and the influence of instructions",
+      "authors": [
+        "Neville Moray"
+      ],
+      "publisher": "Quarterly Journal of Experimental Psychology 11(1), 56-60",
+      "url": "https://memory.psych.missouri.edu/assets/doc/articles/2001/conway-et-al-pbr-2001.pdf",
+      "archive_id": null,
+      "identifier": "doi:10.1080/17470215908416289",
+      "published_date": "1959-02-01",
+      "accessed_date": "2026-12-01",
+      "source_type": "journal_article",
+      "classification": "primary",
+      "supported_claim_ids": [],
+      "excerpts": [],
+      "reliability_notes": "",
+      "verification_status": "unchecked",
+      "citation_text": "",
+      "usage_notes": "Checked 2026-12-01 by Claude: Own name noticed in the unattended ear by about 33% (as reported by Conway, Cowan & Bunting 2001); Wood & Cowan 1995 found 34.6%. Small sample."
+    },
+    {
+      "source_id": "src-buehler-1994",
+      "title": "Exploring the planning fallacy: Why people underestimate their task completion times",
+      "authors": [
+        "Roger Buehler",
+        "Dale Griffin",
+        "Michael Ross"
+      ],
+      "publisher": "JPSP 67(3), 366-381",
+      "url": "https://bear.warrington.ufl.edu/brenner/mar7588/Papers/buehler-et-al-1994.pdf",
+      "archive_id": null,
+      "identifier": "doi:10.1037/0022-3514.67.3.366",
+      "published_date": "1994-09-01",
+      "accessed_date": "2026-12-01",
+      "source_type": "journal_article",
+      "classification": "primary",
+      "supported_claim_ids": [],
+      "excerpts": [],
+      "reliability_notes": "",
+      "verification_status": "unchecked",
+      "citation_text": "",
+      "usage_notes": "Checked 2026-12-01 by Claude: Study 1, 37 thesis students: predicted 33.9 days, took 55.5; 29.7% finished by prediction; worst-case estimate 48.6 days, only 48.7% finished by it."
+    },
+    {
+      "source_id": "src-langer-1975",
+      "title": "The illusion of control",
+      "authors": [
+        "Ellen J. Langer"
+      ],
+      "publisher": "JPSP 32(2), 311-328",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9292938/",
+      "archive_id": null,
+      "identifier": "doi:10.1037/0022-3514.32.2.311",
+      "published_date": "1975-08-01",
+      "accessed_date": "2026-12-01",
+      "source_type": "journal_article",
+      "classification": "primary",
+      "supported_claim_ids": [],
+      "excerpts": [],
+      "reliability_notes": "",
+      "verification_status": "unchecked",
+      "citation_text": "",
+      "usage_notes": "Checked 2026-12-01 by Claude: Study 2: $1 lottery tickets in two offices; resale asking price mean $8.67 (chose) vs $1.96 (assigned). Checked via Clark & Wohl (2022) review. Small sample; later work questions the mechanism."
+    },
+    {
+      "source_id": "src-tversky-1974",
+      "title": "Judgment under Uncertainty: Heuristics and Biases",
+      "authors": [
+        "Amos Tversky",
+        "Daniel Kahneman"
+      ],
+      "publisher": "Science 185(4157), 1124-1131",
+      "url": "https://sites.stat.washington.edu/peter/498.Sp16/Tversky.pdf",
+      "archive_id": null,
+      "identifier": "doi:10.1126/science.185.4157.1124",
+      "published_date": "1974-09-27",
+      "accessed_date": "2026-12-01",
+      "source_type": "journal_article",
+      "classification": "primary",
+      "supported_claim_ids": [],
+      "excerpts": [],
+      "reliability_notes": "",
+      "verification_status": "unchecked",
+      "citation_text": "",
+      "usage_notes": "Checked 2026-12-01 by Claude: Wheel of fortune 10 or 65; median estimates of % African countries in the UN 25 and 45. Medians."
+    },
+    {
+      "source_id": "src-wood-2002",
+      "title": "Habits in everyday life: Thought, emotion, and action",
+      "authors": [
+        "Wendy Wood",
+        "Jeffrey M. Quinn",
+        "Deborah A. Kashy"
+      ],
+      "publisher": "JPSP 83(6), 1281-1297",
+      "url": "https://dornsife.usc.edu/wendy-wood/wp-content/uploads/sites/183/2023/10/Wood.Quinn_.Kashy_.2002_Habits_in_everyday_life.pdf",
+      "archive_id": null,
+      "identifier": "doi:10.1037/0022-3514.83.6.1281",
+      "published_date": "2002-12-01",
+      "accessed_date": "2026-12-01",
+      "source_type": "journal_article",
+      "classification": "primary",
+      "supported_claim_ids": [],
+      "excerpts": [],
+      "reliability_notes": "",
+      "verification_status": "unchecked",
+      "citation_text": "",
+      "usage_notes": "Checked 2026-12-01 by Claude: Hourly diaries; Study 2 (209 students): 43% of behaviours habitual (almost daily, same place), Study 1: 35%. During habits people often thought about unrelated things."
+    },
+    {
+      "source_id": "src-essay-ymnb",
+      "title": "You Might Not Be Who You Think You Are",
+      "authors": [
+        "Reckoning Self"
+      ],
+      "publisher": "Reckoning Self (Substack)",
+      "url": "https://reckoningself.substack.com/p/you-might-not-be-who-you-think-you",
+      "archive_id": null,
+      "identifier": null,
+      "published_date": "2026-11-19",
+      "accessed_date": "2026-12-02",
+      "source_type": "website",
+      "classification": "tertiary",
+      "supported_claim_ids": [],
+      "excerpts": [],
+      "reliability_notes": "",
+      "verification_status": "unchecked",
+      "citation_text": "",
+      "usage_notes": "Checked 2026-12-02 by Claude: The channel's essay; R06, R08 and R09 adapt its ideas (body ownership, feelings vs facts, what stays)."
+    },
+    {
+      "source_id": "src-botvinick-1998",
+      "title": "Rubber hands 'feel' touch that eyes see",
+      "authors": [
+        "Matthew Botvinick",
+        "Jonathan Cohen"
+      ],
+      "publisher": "Nature 391, 756",
+      "url": "https://webapps.pni.princeton.edu/ncc/publications/1998/BotvinickCohen1998Nature.pdf",
+      "archive_id": null,
+      "identifier": "doi:10.1038/35784",
+      "published_date": "1998-02-19",
+      "accessed_date": "2026-12-02",
+      "source_type": "journal_article",
+      "classification": "primary",
+      "supported_claim_ids": [],
+      "excerpts": [],
+      "reliability_notes": "",
+      "verification_status": "unchecked",
+      "citation_text": "",
+      "usage_notes": "Checked 2026-12-02 by Claude: 10 subjects; after ten minutes of synchronous brushing, questionnaire agreement with feeling the touch on the rubber hand; 8 of 10 spontaneously used ownership words. Drift in a separate 30-min experiment (eyes-closed reaches). Very small N; later work (Lush 2020) on suggestibility."
+    },
+    {
+      "source_id": "src-ehrsson-2004",
+      "title": "That's my hand! Activity in premotor cortex reflects feeling of ownership of a limb",
+      "authors": [
+        "H. Henrik Ehrsson",
+        "Charles Spence",
+        "Richard E. Passingham"
+      ],
+      "publisher": "Science 305, 875-877",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2018.00588/full",
+      "archive_id": null,
+      "identifier": "doi:10.1126/science.1097011",
+      "published_date": "2004-08-06",
+      "accessed_date": "2026-12-02",
+      "source_type": "journal_article",
+      "classification": "primary",
+      "supported_claim_ids": [],
+      "excerpts": [],
+      "reliability_notes": "",
+      "verification_status": "unchecked",
+      "citation_text": "",
+      "usage_notes": "Checked 2026-12-02 by Claude: Average illusion onset 11.3 s (SD 7.0), confirmed via Kalckert 2018 commentary; paper paywalled."
+    },
+    {
+      "source_id": "src-spalding-2005",
+      "title": "Retrospective birth dating of cells in humans",
+      "authors": [
+        "Kirsty L. Spalding",
+        "Ratan D. Bhardwaj",
+        "Bruce A. Buchholz",
+        "Henrik Druid",
+        "Jonas Frisen"
+      ],
+      "publisher": "Cell 122(1), 133-143",
+      "url": "https://www.osti.gov/biblio/877846",
+      "archive_id": null,
+      "identifier": "doi:10.1016/j.cell.2005.04.028",
+      "published_date": "2005-07-15",
+      "accessed_date": "2026-12-02",
+      "source_type": "journal_article",
+      "classification": "primary",
+      "supported_claim_ids": [],
+      "excerpts": [],
+      "reliability_notes": "",
+      "verification_status": "unchecked",
+      "citation_text": "",
+      "usage_notes": "Checked 2026-12-02 by Claude: Bomb-test carbon-14 dating; occipital cortex neurons as old as the individual (neocortex: Bhardwaj et al. 2006 PNAS)."
+    },
+    {
+      "source_id": "src-wade-2005",
+      "title": "Your Body Is Younger Than You Think",
+      "authors": [
+        "Nicholas Wade"
+      ],
+      "publisher": "The New York Times",
+      "url": "https://www.nytimes.com/2005/08/02/science/your-body-is-younger-than-you-think.html",
+      "archive_id": null,
+      "identifier": null,
+      "published_date": "2005-08-02",
+      "accessed_date": "2026-12-02",
+      "source_type": "news",
+      "classification": "secondary",
+      "supported_claim_ids": [],
+      "excerpts": [],
+      "reliability_notes": "",
+      "verification_status": "unchecked",
+      "citation_text": "",
+      "usage_notes": "Checked 2026-12-02 by Claude: Frisen estimate: average age of all cells in an adult body may be as young as seven to 10 years. An estimate, not a measurement. Checked via reprints."
+    },
+    {
+      "source_id": "src-thiagarajan-2021",
+      "title": "How Do Red Blood Cells Die?",
+      "authors": [
+        "Perumal Thiagarajan",
+        "Charles J. Parker",
+        "Josef T. Prchal"
+      ],
+      "publisher": "Frontiers in Physiology",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8006275",
+      "archive_id": null,
+      "identifier": "doi:10.3389/fphys.2021.655393",
+      "published_date": "2021-03-15",
+      "accessed_date": "2026-12-02",
+      "source_type": "journal_article",
+      "classification": "secondary",
+      "supported_claim_ids": [],
+      "excerpts": [],
+      "reliability_notes": "",
+      "verification_status": "unchecked",
+      "citation_text": "",
+      "usage_notes": "Checked 2026-12-02 by Claude: Average life span about 120 days."
+    },
+    {
+      "source_id": "src-palikuqi-2022",
+      "title": "Intestinal epithelial renewal (review)",
+      "authors": [
+        "Brisa Palikuqi",
+        "Jeremie Rispal",
+        "Ophir Klein"
+      ],
+      "publisher": "Cold Spring Harbor Perspectives in Biology 14(5): a040865",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9159262",
+      "archive_id": null,
+      "identifier": "doi:10.1101/cshperspect.a040865",
+      "published_date": "2022-05-01",
+      "accessed_date": "2026-12-02",
+      "source_type": "journal_article",
+      "classification": "secondary",
+      "supported_claim_ids": [],
+      "excerpts": [],
+      "reliability_notes": "",
+      "verification_status": "unchecked",
+      "citation_text": "",
+      "usage_notes": "Checked 2026-12-02 by Claude: Intestinal epithelium normally renews every 3 to 5 days (surface lining)."
+    },
+    {
+      "source_id": "src-dutton-1974",
+      "title": "Some evidence for heightened sexual attraction under conditions of high anxiety",
+      "authors": [
+        "Donald G. Dutton",
+        "Arthur P. Aron"
+      ],
+      "publisher": "JPSP 30(4), 510-517",
+      "url": "https://cejsh.icm.edu.pl/cejsh/element/bwmeta1.element.desklight-9bc6f4e9-5c97-449e-bb73-e08a4a0ea0d6/c/05_Attraction_at_First_Fright_What_Datton___Aron_R.pdf",
+      "archive_id": null,
+      "identifier": "doi:10.1037/h0037031",
+      "published_date": "1974-10-01",
+      "accessed_date": "2026-12-02",
+      "source_type": "journal_article",
+      "classification": "primary",
+      "supported_claim_ids": [],
+      "excerpts": [],
+      "reliability_notes": "",
+      "verification_status": "unchecked",
+      "citation_text": "",
+      "usage_notes": "Checked 2026-12-02 by Claude: Via Szczucka 2012 reanalysis: Capilano bridge 230 ft above river; 9 of 18 vs 2 of 16 called (female interviewer). Self-selection confound; Kenrick et al. 1979 four failures to replicate."
+    },
+    {
+      "source_id": "src-quoidbach-2013",
+      "title": "The end of history illusion",
+      "authors": [
+        "Jordi Quoidbach",
+        "Daniel T. Gilbert",
+        "Timothy D. Wilson"
+      ],
+      "publisher": "Science 339(6115), 96-98",
+      "url": "https://midus.wisc.edu/wp-content/uploads/2024/04/1256.pdf",
+      "archive_id": null,
+      "identifier": "doi:10.1126/science.1229294",
+      "published_date": "2013-01-04",
+      "accessed_date": "2026-12-02",
+      "source_type": "journal_article",
+      "classification": "primary",
+      "supported_claim_ids": [],
+      "excerpts": [],
+      "reliability_notes": "",
+      "verification_status": "unchecked",
+      "citation_text": "",
+      "usage_notes": "Checked 2026-12-02 by Claude: 19,312 people aged 18-68 across six samples; cross-sectional (predictions at age a vs other people's reports at a+10). Concert study N=170: $129 vs $80 (61% more)."
+    },
+    {
+      "source_id": "src-schandry-1981",
+      "title": "Heart beat perception and emotional experience",
+      "authors": [
+        "Rainer Schandry"
+      ],
+      "publisher": "Psychophysiology 18(4), 483-488",
+      "url": "https://doi.org/10.1111/j.1469-8986.1981.tb02486.x",
+      "archive_id": null,
+      "identifier": "doi:10.1111/j.1469-8986.1981.tb02486.x",
+      "published_date": "1981-07-01",
+      "accessed_date": "2026-12-02",
+      "source_type": "journal_article",
+      "classification": "primary",
+      "supported_claim_ids": [],
+      "excerpts": [],
+      "reliability_notes": "",
+      "verification_status": "unchecked",
+      "citation_text": "",
+      "usage_notes": "Checked 2026-12-02 by Claude: The heartbeat counting task."
+    },
+    {
+      "source_id": "src-zamariola-2018",
+      "title": "Interoceptive accuracy scores from the heartbeat counting task are problematic",
+      "authors": [
+        "Giorgia Zamariola",
+        "et al."
+      ],
+      "publisher": "Biological Psychology 137, 12-17",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29944964/",
+      "archive_id": null,
+      "identifier": "doi:10.1016/j.biopsycho.2018.06.006",
+      "published_date": "2018-09-01",
+      "accessed_date": "2026-12-02",
+      "source_type": "journal_article",
+      "classification": "primary",
+      "supported_claim_ids": [],
+      "excerpts": [],
+      "reliability_notes": "",
+      "verification_status": "unchecked",
+      "citation_text": "",
+      "usage_notes": "Checked 2026-12-02 by Claude: N=572; scores overwhelmingly (>95%) reflect under-reports; counted vs actual r=.16."
+    },
+    {
+      "source_id": "src-desmedt-2018",
+      "title": "Heartbeat counting instructions",
+      "authors": [
+        "Olivier Desmedt",
+        "et al."
+      ],
+      "publisher": "Biological Psychology 138, 185-188",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30218689/",
+      "archive_id": null,
+      "identifier": "doi:10.1016/j.biopsycho.2018.09.004",
+      "published_date": "2018-10-01",
+      "accessed_date": "2026-12-02",
+      "source_type": "journal_article",
+      "classification": "primary",
+      "supported_claim_ids": [],
+      "excerpts": [],
+      "reliability_notes": "",
+      "verification_status": "unchecked",
+      "citation_text": "",
+      "usage_notes": "Checked 2026-12-02 by Claude: Counting only felt beats: accuracy scores drastically reduced (about 50%)."
+    },
+    {
+      "source_id": "src-williams-2000",
+      "title": "Cyberostracism: Effects of being ignored over the Internet",
+      "authors": [
+        "Kipling D. Williams",
+        "Christopher K. T. Cheung",
+        "Wilma Choi"
+      ],
+      "publisher": "JPSP 79(5), 748-762",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11079239/",
+      "archive_id": null,
+      "identifier": "doi:10.1037/0022-3514.79.5.748",
+      "published_date": "2000-11-01",
+      "accessed_date": "2026-12-02",
+      "source_type": "journal_article",
+      "classification": "primary",
+      "supported_claim_ids": [],
+      "excerpts": [],
+      "reliability_notes": "",
+      "verification_status": "unchecked",
+      "citation_text": "",
+      "usage_notes": "Checked 2026-12-02 by Claude: 1,486 participants from 62 countries; more exclusion, worse mood, less control and belonging."
+    },
+    {
+      "source_id": "src-zadro-2004",
+      "title": "How low can you go? Ostracism by a computer is sufficient to lower self-reported levels of belonging, control, self-esteem, and meaningful existence",
+      "authors": [
+        "Lisa Zadro",
+        "Kipling D. Williams",
+        "Rick Richardson"
+      ],
+      "publisher": "JESP 40(4), 560-567",
+      "url": "https://doi.org/10.1016/j.jesp.2003.11.006",
+      "archive_id": null,
+      "identifier": "doi:10.1016/j.jesp.2003.11.006",
+      "published_date": "2004-07-01",
+      "accessed_date": "2026-12-02",
+      "source_type": "journal_article",
+      "classification": "primary",
+      "supported_claim_ids": [],
+      "excerpts": [],
+      "reliability_notes": "",
+      "verification_status": "unchecked",
+      "citation_text": "",
+      "usage_notes": "Checked 2026-12-02 by Claude: Effect held when told the players were computers."
+    },
+    {
+      "source_id": "src-beecher-1956",
+      "title": "Relationship of significance of wound to pain experienced",
+      "authors": [
+        "Henry K. Beecher"
+      ],
+      "publisher": "JAMA 161(17), 1609-1613",
+      "url": "https://doi.org/10.1001/jama.1956.02970170005002",
+      "archive_id": null,
+      "identifier": "doi:10.1001/jama.1956.02970170005002",
+      "published_date": "1956-08-25",
+      "accessed_date": "2026-12-02",
+      "source_type": "journal_article",
+      "classification": "primary",
+      "supported_claim_ids": [],
+      "excerpts": [],
+      "reliability_notes": "",
+      "verification_status": "unchecked",
+      "citation_text": "",
+      "usage_notes": "Checked 2026-12-02 by Claude: 32% of wounded soldiers vs 83% of civilian surgical patients wanted narcotics; unmatched comparison (era, setting). Earlier: Beecher 1946 Ann Surg, 215 wounded men."
+    },
+    {
+      "source_id": "src-kross-2014",
+      "title": "Self-talk as a regulatory mechanism: How you do it matters",
+      "authors": [
+        "Ethan Kross",
+        "et al."
+      ],
+      "publisher": "JPSP 106(2), 304-324",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24467424/",
+      "archive_id": null,
+      "identifier": "doi:10.1037/a0035173",
+      "published_date": "2014-02-01",
+      "accessed_date": "2026-12-02",
+      "source_type": "journal_article",
+      "classification": "primary",
+      "supported_claim_ids": [],
+      "excerpts": [],
+      "reliability_notes": "",
+      "verification_status": "unchecked",
+      "citation_text": "",
+      "usage_notes": "Checked 2026-12-02 by Claude: Study 3, n=89: name/'you' self-reflection before a 5-min speech -> less shame, rated better by blind coders. Anxiety measured in Study 2, not the speech."
+    },
+    {
+      "source_id": "src-tedeschi-1996",
+      "title": "The Posttraumatic Growth Inventory",
+      "authors": [
+        "Richard G. Tedeschi",
+        "Lawrence G. Calhoun"
+      ],
+      "publisher": "Journal of Traumatic Stress 9(3), 455-471",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8827649/",
+      "archive_id": null,
+      "identifier": "doi:10.1007/BF02103658",
+      "published_date": "1996-07-01",
+      "accessed_date": "2026-12-02",
+      "source_type": "journal_article",
+      "classification": "primary",
+      "supported_claim_ids": [],
+      "excerpts": [],
+      "reliability_notes": "",
+      "verification_status": "unchecked",
+      "citation_text": "",
+      "usage_notes": "Checked 2026-12-02 by Claude: 21-item scale, five domains."
+    },
+    {
+      "source_id": "src-wu-2019",
+      "title": "The prevalence of moderate-to-high posttraumatic growth: A systematic review and meta-analysis",
+      "authors": [
+        "Xiangyu Wu",
+        "et al."
+      ],
+      "publisher": "Journal of Affective Disorders 243, 408-415",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30268956/",
+      "archive_id": null,
+      "identifier": "doi:10.1016/j.jad.2018.09.023",
+      "published_date": "2019-01-15",
+      "accessed_date": "2026-12-02",
+      "source_type": "journal_article",
+      "classification": "primary",
+      "supported_claim_ids": [],
+      "excerpts": [],
+      "reliability_notes": "",
+      "verification_status": "unchecked",
+      "citation_text": "",
+      "usage_notes": "Checked 2026-12-02 by Claude: 26 studies; pooled 52.58% report moderate-to-high PTG; high heterogeneity."
+    },
+    {
+      "source_id": "src-frazier-2009",
+      "title": "Does self-reported posttraumatic growth reflect genuine positive change?",
+      "authors": [
+        "Patricia Frazier",
+        "et al."
+      ],
+      "publisher": "Psychological Science 20(7), 912-919",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19515115/",
+      "archive_id": null,
+      "identifier": "doi:10.1111/j.1467-9280.2009.02381.x",
+      "published_date": "2009-07-01",
+      "accessed_date": "2026-12-02",
+      "source_type": "journal_article",
+      "classification": "primary",
+      "supported_claim_ids": [],
+      "excerpts": [],
+      "reliability_notes": "",
+      "verification_status": "unchecked",
+      "citation_text": "",
+      "usage_notes": "Checked 2026-12-02 by Claude: PTGI scores generally unrelated to actual pre-post change (n=122)."
+    },
+    {
+      "source_id": "src-jinarajadasa-1921",
+      "title": "First Principles of Theosophy",
+      "authors": [
+        "C. Jinarajadasa"
+      ],
+      "publisher": "Theosophical Publishing House, Adyar",
+      "url": "https://archive.org/details/dli.ernet.237113",
+      "archive_id": null,
+      "identifier": null,
+      "published_date": "1921-06-01",
+      "accessed_date": "2026-12-02",
+      "source_type": "book",
+      "classification": "primary",
+      "supported_claim_ids": [],
+      "excerpts": [],
+      "reliability_notes": "",
+      "verification_status": "unchecked",
+      "citation_text": "",
+      "usage_notes": "Checked 2026-12-02 by Claude: Fig. 28 'The Vehicles of the Soul': physical (act), astral (feel), mental (think), causal (evolve). Checked for the long video 2026-11-22."
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "c-r01-left-digit",
+      "text": "In Thomas & Morwitz (2005), a $2.99 pen was judged much cheaper than a $3.00 pen, but $3.59 was not judged cheaper than $3.60.",
+      "claim_type": "factual",
+      "importance": "critical",
+      "source_ids": [
+        "src-thomas-2005"
+      ],
+      "verification_status": "unverified",
+      "caveats": [
+        "Compared against a $4.00 pen."
+      ],
+      "counter_evidence": [],
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "",
+      "evidence_basis": [],
+      "origin": "human"
+    },
+    {
+      "claim_id": "c-r02-zero-price",
+      "text": "At an MIT stall, 73% chose a 15-cent Lindt truffle over a 1-cent Hershey's Kiss; at 14 cents vs free, 69% chose the Kiss.",
+      "claim_type": "factual",
+      "importance": "critical",
+      "source_ids": [
+        "src-shampanier-2007"
+      ],
+      "verification_status": "unverified",
+      "caveats": [
+        "Shares of people who took a chocolate."
+      ],
+      "counter_evidence": [],
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "",
+      "evidence_basis": [],
+      "origin": "human"
+    },
+    {
+      "claim_id": "c-r03-bad-stronger",
+      "text": "A 2001 review by Baumeister and colleagues concluded that bad is stronger than good across many areas of psychology.",
+      "claim_type": "factual",
+      "importance": "critical",
+      "source_ids": [
+        "src-baumeister-2001"
+      ],
+      "verification_status": "unverified",
+      "caveats": [
+        "Review, not one experiment."
+      ],
+      "counter_evidence": [],
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "",
+      "evidence_basis": [],
+      "origin": "human"
+    },
+    {
+      "claim_id": "c-r03-gottman-5-1",
+      "text": "Gottman found stable couples have about five good interactions for every bad one.",
+      "claim_type": "factual",
+      "importance": "critical",
+      "source_ids": [
+        "src-baumeister-2001"
+      ],
+      "verification_status": "unverified",
+      "caveats": [
+        "Rule of thumb, as cited in the review."
+      ],
+      "counter_evidence": [],
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "",
+      "evidence_basis": [],
+      "origin": "human"
+    },
+    {
+      "claim_id": "c-r04-next-lane",
+      "text": "Shown a rush-hour video in which the next lane was slightly slower, 70% of 120 driving students said it was faster and 65% said they would have changed lanes.",
+      "claim_type": "factual",
+      "importance": "critical",
+      "source_ids": [
+        "src-redelmeier-1999"
+      ],
+      "verification_status": "unverified",
+      "caveats": [
+        "Stated intention; one video."
+      ],
+      "counter_evidence": [],
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "",
+      "evidence_basis": [],
+      "origin": "human"
+    },
+    {
+      "claim_id": "c-r05-phantom",
+      "text": "68% of staff at one Massachusetts hospital reported phantom vibrations; 89% of 290 undergraduates did, about once every two weeks on average.",
+      "claim_type": "factual",
+      "importance": "critical",
+      "source_ids": [
+        "src-rothberg-2010",
+        "src-drouin-2012"
+      ],
+      "verification_status": "unverified",
+      "caveats": [
+        "Self-report."
+      ],
+      "counter_evidence": [],
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "",
+      "evidence_basis": [],
+      "origin": "human"
+    },
+    {
+      "claim_id": "c-r06-own-name",
+      "text": "Cherry (1953) had people repeat one of two messages; Moray (1959) found about a third noticed their own name in the ignored message.",
+      "claim_type": "factual",
+      "importance": "critical",
+      "source_ids": [
+        "src-cherry-1953",
+        "src-moray-1959"
+      ],
+      "verification_status": "unverified",
+      "caveats": [
+        "Small samples; replication 34.6%. 'Switched language' detail: Cherry reported listeners often failed to notice a change of language in the rejected ear - check before narration."
+      ],
+      "counter_evidence": [],
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "",
+      "evidence_basis": [],
+      "origin": "human"
+    },
+    {
+      "claim_id": "c-r07-planning",
+      "text": "Thesis students predicted 34 days on average and took 56; even their worst-case estimate was too early for most.",
+      "claim_type": "factual",
+      "importance": "critical",
+      "source_ids": [
+        "src-buehler-1994"
+      ],
+      "verification_status": "unverified",
+      "caveats": [
+        "Rounded from 33.9 and 55.5; 37 students."
+      ],
+      "counter_evidence": [],
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "",
+      "evidence_basis": [],
+      "origin": "human"
+    },
+    {
+      "claim_id": "c-r08-illusion-control",
+      "text": "People who chose their own lottery ticket asked about $8.67 to resell it; those handed one asked about $1.96.",
+      "claim_type": "factual",
+      "importance": "critical",
+      "source_ids": [
+        "src-langer-1975"
+      ],
+      "verification_status": "unverified",
+      "caveats": [
+        "Means; small sample."
+      ],
+      "counter_evidence": [],
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "",
+      "evidence_basis": [],
+      "origin": "human"
+    },
+    {
+      "claim_id": "c-r09-anchoring",
+      "text": "After a wheel showed 10 or 65, median estimates of the share of African UN members were 25% and 45%.",
+      "claim_type": "factual",
+      "importance": "critical",
+      "source_ids": [
+        "src-tversky-1974"
+      ],
+      "verification_status": "unverified",
+      "caveats": [
+        "Medians."
+      ],
+      "counter_evidence": [],
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "",
+      "evidence_basis": [],
+      "origin": "human"
+    },
+    {
+      "claim_id": "c-r10-habits",
+      "text": "In one diary study, about 43% of students' daily behaviours were habits done almost daily in the same place, often while thinking of something else.",
+      "claim_type": "factual",
+      "importance": "critical",
+      "source_ids": [
+        "src-wood-2002"
+      ],
+      "verification_status": "unverified",
+      "caveats": [
+        "Other study: 35%."
+      ],
+      "counter_evidence": [],
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "",
+      "evidence_basis": [],
+      "origin": "human"
+    },
+    {
+      "claim_id": "c-r06-rubber-hand",
+      "text": "In Botvinick & Cohen (1998), after ten minutes of synchronous brushing most of 10 people felt the touch on the rubber hand, and 8 of 10 spontaneously called it their hand.",
+      "claim_type": "factual",
+      "importance": "critical",
+      "source_ids": [
+        "src-botvinick-1998",
+        "src-essay-ymnb"
+      ],
+      "verification_status": "unverified",
+      "caveats": [
+        "Very small sample."
+      ],
+      "counter_evidence": [],
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "",
+      "evidence_basis": [],
+      "origin": "human"
+    },
+    {
+      "claim_id": "c-r06-onset",
+      "text": "In a 2004 brain-scan study the rubber hand illusion started after about 11 seconds on average.",
+      "claim_type": "factual",
+      "importance": "critical",
+      "source_ids": [
+        "src-ehrsson-2004"
+      ],
+      "verification_status": "unverified",
+      "caveats": [
+        "SD 7 s; not everyone gets it."
+      ],
+      "counter_evidence": [],
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "",
+      "evidence_basis": [],
+      "origin": "human"
+    },
+    {
+      "claim_id": "c-r08-bridge",
+      "text": "Men interviewed on a high suspension bridge called the interviewer more often (9 of 18) than men on a low solid bridge (2 of 16).",
+      "claim_type": "factual",
+      "importance": "critical",
+      "source_ids": [
+        "src-dutton-1974",
+        "src-essay-ymnb"
+      ],
+      "verification_status": "unverified",
+      "caveats": [
+        "Small study, mixed replications; said on screen."
+      ],
+      "counter_evidence": [],
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "",
+      "evidence_basis": [],
+      "origin": "human"
+    },
+    {
+      "claim_id": "c-r09-gut-rbc",
+      "text": "The gut lining renews every 3 to 5 days; red blood cells live about 120 days.",
+      "claim_type": "factual",
+      "importance": "critical",
+      "source_ids": [
+        "src-palikuqi-2022",
+        "src-thiagarajan-2021"
+      ],
+      "verification_status": "unverified",
+      "caveats": [
+        "Surface lining only."
+      ],
+      "counter_evidence": [],
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "",
+      "evidence_basis": [],
+      "origin": "human"
+    },
+    {
+      "claim_id": "c-r09-cell-age",
+      "text": "Using bomb-test carbon-14, Frisen's team dated human cells; Frisen estimated the average adult cell may be 7 to 10 years old, while cortical neurons are as old as the person.",
+      "claim_type": "factual",
+      "importance": "critical",
+      "source_ids": [
+        "src-spalding-2005",
+        "src-wade-2005",
+        "src-essay-ymnb"
+      ],
+      "verification_status": "unverified",
+      "caveats": [
+        "An estimate; many tissues are older."
+      ],
+      "counter_evidence": [],
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "",
+      "evidence_basis": [],
+      "origin": "human"
+    },
+    {
+      "claim_id": "c-e01-end-of-history",
+      "text": "In a 2013 Science study of over 19,000 people, every age group expected to change less in the next ten years than people ten years older reported having changed; people would pay $129 to see their current favourite band in ten years vs $80 to see their old favourite next week.",
+      "claim_type": "factual",
+      "importance": "critical",
+      "source_ids": [
+        "src-quoidbach-2013",
+        "src-essay-ymnb"
+      ],
+      "verification_status": "unverified",
+      "caveats": [
+        "Cross-sectional comparison."
+      ],
+      "counter_evidence": [],
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "",
+      "evidence_basis": [],
+      "origin": "human"
+    },
+    {
+      "claim_id": "c-e04-heartbeat",
+      "text": "In the heartbeat counting task (since 1981), errors are overwhelmingly undercounts (N=572), and counting only felt beats roughly halves scores.",
+      "claim_type": "factual",
+      "importance": "critical",
+      "source_ids": [
+        "src-schandry-1981",
+        "src-zamariola-2018",
+        "src-desmedt-2018",
+        "src-essay-ymnb"
+      ],
+      "verification_status": "unverified",
+      "caveats": [
+        "The task itself is debated."
+      ],
+      "counter_evidence": [],
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "",
+      "evidence_basis": [],
+      "origin": "human"
+    },
+    {
+      "claim_id": "c-e06-cyberball",
+      "text": "In an online ball-toss game played by 1,486 people from 62 countries, being left out lowered mood, control and belonging; it still hurt when told the others were computers.",
+      "claim_type": "factual",
+      "importance": "critical",
+      "source_ids": [
+        "src-williams-2000",
+        "src-zadro-2004",
+        "src-essay-ymnb"
+      ],
+      "verification_status": "unverified",
+      "caveats": [
+        "Short-term self-report."
+      ],
+      "counter_evidence": [],
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "",
+      "evidence_basis": [],
+      "origin": "human"
+    },
+    {
+      "claim_id": "c-e07-beecher",
+      "text": "Beecher reported that 32% of wounded soldiers vs 83% of civilian surgical patients wanted narcotics, explaining it by what the wound meant.",
+      "claim_type": "factual",
+      "importance": "critical",
+      "source_ids": [
+        "src-beecher-1956",
+        "src-essay-ymnb"
+      ],
+      "verification_status": "unverified",
+      "caveats": [
+        "Unmatched comparison; said on screen."
+      ],
+      "counter_evidence": [],
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "",
+      "evidence_basis": [],
+      "origin": "human"
+    },
+    {
+      "claim_id": "c-e08-self-talk",
+      "text": "In Kross et al. (2014), people who reflected using their name or 'you' before a stressful speech felt less shame and were rated better.",
+      "claim_type": "factual",
+      "importance": "critical",
+      "source_ids": [
+        "src-kross-2014",
+        "src-essay-ymnb"
+      ],
+      "verification_status": "unverified",
+      "caveats": [
+        "n=89."
+      ],
+      "counter_evidence": [],
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "",
+      "evidence_basis": [],
+      "origin": "human"
+    },
+    {
+      "claim_id": "c-e09-ptg",
+      "text": "Post-traumatic growth was named by Tedeschi & Calhoun (1996); a 2019 review of 26 studies found about half of survivors report moderate-to-high growth, but reported growth may not match measured change.",
+      "claim_type": "factual",
+      "importance": "critical",
+      "source_ids": [
+        "src-tedeschi-1996",
+        "src-wu-2019",
+        "src-frazier-2009",
+        "src-essay-ymnb"
+      ],
+      "verification_status": "unverified",
+      "caveats": [
+        "Self-report; said on screen."
+      ],
+      "counter_evidence": [],
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "",
+      "evidence_basis": [],
+      "origin": "human"
+    },
+    {
+      "claim_id": "c-e10-four-vehicles",
+      "text": "The Vehicles of the Soul (Jinarajadasa, 1921) describes physical, astral, mental and causal bodies.",
+      "claim_type": "factual",
+      "importance": "critical",
+      "source_ids": [
+        "src-jinarajadasa-1921",
+        "src-essay-ymnb"
+      ],
+      "verification_status": "unverified",
+      "caveats": [
+        "A tradition, not evidence; said on screen."
+      ],
+      "counter_evidence": [],
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "",
+      "evidence_basis": [],
+      "origin": "human"
+    }
+  ]
+}

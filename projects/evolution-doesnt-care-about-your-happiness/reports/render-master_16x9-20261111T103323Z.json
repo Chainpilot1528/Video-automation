@@ -1,0 +1,522 @@
+{
+  "schema_version": "1.0",
+  "project_id": "evolution-doesnt-care-about-your-happiness",
+  "profile": "master_16x9",
+  "status": "failed",
+  "started_at": "2026-11-11T10:19:27Z",
+  "finished_at": "2026-11-11T10:33:23Z",
+  "pipeline_version": "0.1.0",
+  "ffmpeg_version": "ffmpeg version 9.0.2 Copyright (c) 2000-2026 the FFmpeg developers",
+  "commands": [],
+  "settings": {
+    "width": 3840,
+    "height": 2160,
+    "fps": 30.0,
+    "preset": "slow",
+    "crf": 14,
+    "audio_bitrate": "192k",
+    "audio_sample_rate": 48000,
+    "burn_captions": false,
+    "placeholders": 0,
+    "timeline_fingerprint": "9fa11eb3edd7c2a799d9c7c3e56de4b9a788e0a58a9444b739e2143ade84abb8"
+  },
+  "inputs": [
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/narration/s01-cold-open/4ec4154633bea437.wav",
+      "sha256": "3b9f05e2c6559cbc6dda5b96879b37d57c2598c95b4f6055cff475b04fbda8c5",
+      "role": "narration",
+      "scene_id": "s01-cold-open"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/art-dehooch-visit.jpg",
+      "sha256": "de19f5dd0ce794947ba7431520aa589b1989b20825ce7292175f179e15d7e7cc",
+      "role": "visual:layer",
+      "scene_id": "s01-cold-open"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/clip-promotion.mp4",
+      "sha256": "2788173eefc39d0e6298f74328a1d9aa702909ce8633a8a47840538dbcb729b1",
+      "role": "visual:layer",
+      "scene_id": "s01-cold-open"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/clip-bank.mp4",
+      "sha256": "8244e7eb4f3c9062069d0fd8f82d011bb65ae3eb788332570e9e8dcce927cbf5",
+      "role": "visual:layer",
+      "scene_id": "s01-cold-open"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/clip-key-door.mp4",
+      "sha256": "8fdc4ddff729312e4cc0e084aa086f8a1e70b8e4279c252cee7a543b6d54189b",
+      "role": "visual:layer",
+      "scene_id": "s01-cold-open"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/clip-couple.mp4",
+      "sha256": "a70c316703eeac32e1d2ea176137def7d2f6234624e0eef3bd82c201587723ae",
+      "role": "visual:layer",
+      "scene_id": "s01-cold-open"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/clip-toast.mp4",
+      "sha256": "bc94f9dc73804b646e8f024b91d42159354456cf273e852dc1d54b980e9f6d14",
+      "role": "visual:layer",
+      "scene_id": "s01-cold-open"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/art-moneychanger.jpg",
+      "sha256": "c48d0ebdd95917f622514d5bf298d24b6b301a64e6bc55b848ccecfb9b0fcc97",
+      "role": "visual:layer",
+      "scene_id": "s01-cold-open"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/art-hammershoi-strandgade.jpg",
+      "sha256": "17f47181fbfef442a5dc2d8fb7c0ff6fc7cb6ec7390168a65e8dd478f0e30e62",
+      "role": "visual:layer",
+      "scene_id": "s01-cold-open"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/clip-keys-table.mp4",
+      "sha256": "2176092f2c787cafd2b2c6ce7d69a1afe208d9c57eabcdda759b1f5393845416",
+      "role": "visual:layer",
+      "scene_id": "s01-cold-open"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/clip-chart.mp4",
+      "sha256": "cae05fea087cf4314a484588b89ad68ce67f4e6e7a4ba9ed3ed288d2a35e6777",
+      "role": "visual:layer",
+      "scene_id": "s01-cold-open"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/clip-phone-dark.mp4",
+      "sha256": "bf21a36465a3abfe5e1041cfff97f41f30ec890c8a8dc20214e162aa77313e59",
+      "role": "visual:layer",
+      "scene_id": "s01-cold-open"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/art-hammershoi-dust.jpg",
+      "sha256": "92734034ab61f672ae817e9b5a4e3a19909f80c98b3e749e052bf2eeb49cbd0a",
+      "role": "visual:layer",
+      "scene_id": "s01-cold-open"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/art-israels-alone.jpg",
+      "sha256": "0d7be2fd64e3a77a8493ef00cb3010e691005e4a4a60e71361c94cebad8267b6",
+      "role": "visual:layer",
+      "scene_id": "s01-cold-open"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/art-wanderer.jpg",
+      "sha256": "e03e5b8c19cc9928592659f98834e568d3de11a93e031ab8093f5c3ef117f21d",
+      "role": "visual:layer",
+      "scene_id": "s01-cold-open"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/art-cole-savage.jpg",
+      "sha256": "6e4ba8ab19b8116775a7c2e344f24a98e79726af99c58b10e515b8b67c02c8fa",
+      "role": "visual:layer",
+      "scene_id": "s01-cold-open"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/art-friedrich-window.jpg",
+      "sha256": "175bc4602d23df994ed5fc47d282a64e0e335e4f114711d47c68e34a137d6682",
+      "role": "visual:layer",
+      "scene_id": "s01-cold-open"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/art-cole-desolation.jpg",
+      "sha256": "058f2e179f195524b8f580c6f145290c657877e19792fa35650ca2379af04b12",
+      "role": "visual:layer",
+      "scene_id": "s01-cold-open"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/art-fildes-doctor.jpg",
+      "sha256": "a2fa0ae91f13ad0d92637ed8b8f084b01b0170ef73154a65895e9ef33674f49d",
+      "role": "visual:layer",
+      "scene_id": "s01-cold-open"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/art-vermeer-lacemaker.jpg",
+      "sha256": "fcf7a03714da2fe59c0d3476b4fa5f918a464ff5eaac8eb3f1bb1e41cbd7627e",
+      "role": "visual:layer",
+      "scene_id": "s01-cold-open"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/art-bruegel-hunters.jpg",
+      "sha256": "4879c3e9fcd53890574f4bb9470ecc3f4e4c1d384f9cc22ead9a50c93c668052",
+      "role": "visual:layer",
+      "scene_id": "s01-cold-open"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/art-darwin-tree.jpg",
+      "sha256": "1a321c6c0850cd301cf06b0ba64c1290da5722416d815c2d448ea55f7e80265a",
+      "role": "visual:layer",
+      "scene_id": "s01-cold-open"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/art-frith-derby.jpg",
+      "sha256": "f7518cdcdc329c4822f822a16b5e4f457976234a852247b4938c7d6162210df5",
+      "role": "visual:layer",
+      "scene_id": "s01-cold-open"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/art-millet-angelus.jpg",
+      "sha256": "b3948e4d5d4502beeee74f70192a8072087e002eef750f24d9f52e5b84c27f7f",
+      "role": "visual:layer",
+      "scene_id": "s01-cold-open"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/art-homer-gulf.jpg",
+      "sha256": "67fd3b2bb4e07f41dc1991c0e538981ba187ab6e3c08722636f6c347f0611b70",
+      "role": "visual:layer",
+      "scene_id": "s01-cold-open"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/art-turner-storm.jpg",
+      "sha256": "c17a0e2d74fafc132e79658e37e53869b15dcc503b34dbbf666d68984b96a907",
+      "role": "visual:layer",
+      "scene_id": "s01-cold-open"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/narration/s02-finish-line/c10386599ea81e82.wav",
+      "sha256": "4aa5c02fecc298cd8f1dac96f276f74d7d78b8142fe953ec789a401735a49289",
+      "role": "narration",
+      "scene_id": "s02-finish-line"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/clip-emptyflat.mp4",
+      "sha256": "7edd20dc8dd1a333db011a52f898c162db6271443cc5acf36869d6552f6590c4",
+      "role": "visual:layer",
+      "scene_id": "s02-finish-line"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/clip-unboxing.mp4",
+      "sha256": "af46026da192de84904bc0668d86a249d1e96e26970564fcd11afeaae84e1968",
+      "role": "visual:layer",
+      "scene_id": "s02-finish-line"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/art-chardin-goblet.jpg",
+      "sha256": "22be9dd79563a09219bd3f37f6c16f72258efb91620377b688603a691332037d",
+      "role": "visual:layer",
+      "scene_id": "s02-finish-line"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/clip-payslip.mp4",
+      "sha256": "fdbff828d281a80fe950ff85f0b519825d89351ac518a8cadad026db22a8efee",
+      "role": "visual:layer",
+      "scene_id": "s02-finish-line"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/clip-bags.mp4",
+      "sha256": "52d39c6a7b8dce70e17a219e28883294bf6f41adaeb869adfb26965be08afbba",
+      "role": "visual:layer",
+      "scene_id": "s02-finish-line"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/clip-trophy.mp4",
+      "sha256": "b007bd5781b0c3f8c08f01a6863d472ec96d97b160f57b2b5f51bd3b5345814c",
+      "role": "visual:layer",
+      "scene_id": "s02-finish-line"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/art-prison-treadmill.jpg",
+      "sha256": "4dc3ee264c4bdd5f276a20bc290224cdc31748120f69a4741cfd982339a99c64",
+      "role": "visual:layer",
+      "scene_id": "s02-finish-line"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/clip-gymtread.mp4",
+      "sha256": "fee52416740f87c2f286c411e48279e13e92e723f29d08b4a9f0b53c405b9193",
+      "role": "visual:layer",
+      "scene_id": "s02-finish-line"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/art-frith-railway.jpg",
+      "sha256": "b9ef4f45c08a6b47bc5b2a01629cf556b1a78e148638952d80b5bfba0c282f1b",
+      "role": "visual:layer",
+      "scene_id": "s02-finish-line"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/art-tantalus.jpg",
+      "sha256": "aff3129308026d1bd6627d5a495be2cb7e6655e015083bff2013863b179f2026",
+      "role": "visual:layer",
+      "scene_id": "s02-finish-line"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/narration/s03-wanting/9f7fea6c383d8cea.wav",
+      "sha256": "50ca9f41395bbdfa2c5bc93df502767707ee61c8b05f7e88218c5ef61aeb2410",
+      "role": "narration",
+      "scene_id": "s03-wanting"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/art-vermeer-letter.jpg",
+      "sha256": "21492b4433ff80fc0e128a73c73f66cf68b83ce7dd4f969783f7f68918233cca",
+      "role": "visual:layer",
+      "scene_id": "s03-wanting"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/clip-notify.mp4",
+      "sha256": "ebefdfd827b85b4a45ec3bf39695f8df877120faa60d7a74a31e8455db9f6678",
+      "role": "visual:layer",
+      "scene_id": "s03-wanting"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/art-vermeer-lute.jpg",
+      "sha256": "95a5413c7d7a0a84f592b467da8949596308942ec8681ea0426b732a5c3f9016",
+      "role": "visual:layer",
+      "scene_id": "s03-wanting"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/art-wright-academy.jpg",
+      "sha256": "0d68bce3d653f3d63c99a7b8dcd77b8cbac6a00e107ab94d386a68da45f987df",
+      "role": "visual:layer",
+      "scene_id": "s03-wanting"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/clip-sugar.mp4",
+      "sha256": "b0763410be14ef652fb491a3c3adbf0b63adc51ebb0c5dd19f1d0c3e5e81b091",
+      "role": "visual:layer",
+      "scene_id": "s03-wanting"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/clip-reviews.mp4",
+      "sha256": "d1fc6748a367782b0d831b40768b78d294967aebb4e5367806739182431b6358",
+      "role": "visual:layer",
+      "scene_id": "s03-wanting"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/clip-pocket.mp4",
+      "sha256": "1ee0c27860bb4363ff28b2c2dd4d76cc17a9a733f07abccfa1775af0eb57c9b8",
+      "role": "visual:layer",
+      "scene_id": "s03-wanting"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/clip-scroll-feed.mp4",
+      "sha256": "8a26d2198e5e1ea1c42afd30d88dd264ec3d929317bad6b7a0da73b3b8dc501a",
+      "role": "visual:layer",
+      "scene_id": "s03-wanting"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/art-piero-hunt.jpg",
+      "sha256": "de2a9e24c349c536dd27e9bb00452ac22cfaa5972f4a6434d880ae88b0c9b374",
+      "role": "visual:layer",
+      "scene_id": "s03-wanting"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/narration/s04-ancestors/6408b5efb839ef06.wav",
+      "sha256": "b17ecd0b806daf6989e896cec3d7edb8d501f9306609fc0e4bd168795eb5ce92",
+      "role": "narration",
+      "scene_id": "s04-ancestors"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/clip-emptywallet.mp4",
+      "sha256": "90e893bd31d432e2fc2d25c044636947a55fc17510319aa6f13930dcc4a1f196",
+      "role": "visual:layer",
+      "scene_id": "s04-ancestors"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/clip-emptychair.mp4",
+      "sha256": "6da60b83d91dbbc012bc11f0495679513a1bf9cbb9b875c0b222a564eb934044",
+      "role": "visual:layer",
+      "scene_id": "s04-ancestors"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/clip-phoneoff.mp4",
+      "sha256": "34a12af85dd2d4614a420fe510ce7ca61b3d7ff1fdf1c1800cafae3e2c1fbb82",
+      "role": "visual:layer",
+      "scene_id": "s04-ancestors"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/art-stubbs-lion.jpg",
+      "sha256": "a5465732d7171d1aa61229f8aa991046140f7fd20defddd52a5e8de6b66e3a26",
+      "role": "visual:layer",
+      "scene_id": "s04-ancestors"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/clip-groupfire.mp4",
+      "sha256": "0c1e232e53dbbfe392cf000fae4555a75e36a80e50c26d35b4249114c1f69e2b",
+      "role": "visual:layer",
+      "scene_id": "s04-ancestors"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/art-bruegel-harvest.jpg",
+      "sha256": "3d2a611f7787bee1a38ba1e9976535ea5497c2e4a26cd52ae2142c5f74dc6a49",
+      "role": "visual:layer",
+      "scene_id": "s04-ancestors"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/clip-campfire2.mp4",
+      "sha256": "9483cdf0a3ecabb0ab25da126688dd7ee8eca7c0cd4b4d06a1ce2cc0ad6cff36",
+      "role": "visual:layer",
+      "scene_id": "s04-ancestors"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/art-darwin-cameron.jpg",
+      "sha256": "0c7961fdb563b073b7adf706be430ab09c0fd4bfc54ae9dcb6b0415a874bcfaf",
+      "role": "visual:layer",
+      "scene_id": "s04-ancestors"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/art-gould-finches.jpg",
+      "sha256": "031197cb402d34912f6337cccd335a0ec353ae6d9fe86070c5d5b5a2dfac2acc",
+      "role": "visual:layer",
+      "scene_id": "s04-ancestors"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/art-bruegel-wedding.jpg",
+      "sha256": "bee94483b06581cd90c85dad195d7577b117fdc7aab63a2ecce1639639aed45d",
+      "role": "visual:layer",
+      "scene_id": "s04-ancestors"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/art-fildes-casual.jpg",
+      "sha256": "b6ce98f4a13793852bd9f42937a94f1f0713e6d043063107e2b1fcc6c78f41d6",
+      "role": "visual:layer",
+      "scene_id": "s04-ancestors"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/art-fragonard-swing.jpg",
+      "sha256": "6557a88fb65f065e60180b98e8c7a5d3a97f37042f5e7623f1c8c7b327679f2e",
+      "role": "visual:layer",
+      "scene_id": "s04-ancestors"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/art-cole-consummation.jpg",
+      "sha256": "0f48a79e30c093633a33786a36c7ec228a8a2f7e0b94b0f76424a1d7bcd98f45",
+      "role": "visual:layer",
+      "scene_id": "s04-ancestors"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/clip-neonstore.mp4",
+      "sha256": "b335419b744a80073e2ef75596e322c3e84223197dd6b13c2ac1a622ac4b9dc1",
+      "role": "visual:layer",
+      "scene_id": "s04-ancestors"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/narration/s05-mismatch/f241d7080cf75d00.wav",
+      "sha256": "e071feae0897946c6bd708fa3689ef24270fdc27deceddf6ce8a052feef16133",
+      "role": "narration",
+      "scene_id": "s05-mismatch"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/art-millet-gleaners.jpg",
+      "sha256": "44728bd667b97466604e02134ea589b4c8ca8f7cb15cd9714935dddd157decb8",
+      "role": "visual:layer",
+      "scene_id": "s05-mismatch"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/art-bruegel-village.jpg",
+      "sha256": "1b684b84ac2d13f630d06b06b2fd06516db3e34ede9fb2e1df65df8ff6fd6534",
+      "role": "visual:layer",
+      "scene_id": "s05-mismatch"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/clip-delivery.mp4",
+      "sha256": "6a48c5fc84d9370daf75b540003ccbdce6f1136db721d554f263c4ed6f5ebe93",
+      "role": "visual:layer",
+      "scene_id": "s05-mismatch"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/clip-binge.mp4",
+      "sha256": "00c19e49783b27b4e64b9011cdc2b44ddb5bf9cc610156fc44dce96f331215b4",
+      "role": "visual:layer",
+      "scene_id": "s05-mismatch"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/clip-photos-phone.mp4",
+      "sha256": "0284350a05ded7a212ae165145061b29a17698ade76b67d1f662191d8020238b",
+      "role": "visual:layer",
+      "scene_id": "s05-mismatch"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/art-hogarth-tete.jpg",
+      "sha256": "f3d246a6f147652d1309ffe36fa605a4efe05404cfdae18c53e44492481af53e",
+      "role": "visual:layer",
+      "scene_id": "s05-mismatch"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/art-steen-feast.jpg",
+      "sha256": "bf5f362d8565cbd5312ee58f2402a29453674bfd4a88bc42fd4291f07bc6da5f",
+      "role": "visual:layer",
+      "scene_id": "s05-mismatch"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/art-hogarth-beer.jpg",
+      "sha256": "b3fa4dd5bd4bd2a0696972874e6fabc9992d0d020b7f8a55a412c480a714ea38",
+      "role": "visual:layer",
+      "scene_id": "s05-mismatch"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/clip-crowd.mp4",
+      "sha256": "293811af5a55f9e8a6d653ee9585b600d5c3bec66d632aeea9c85543ac8150e9",
+      "role": "visual:layer",
+      "scene_id": "s05-mismatch"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/narration/s06-two-happiness/0fdfd08230543e4a.wav",
+      "sha256": "0ef467207576e44ee4457e239c2540033632a75b390fcf48cb64066b64e16345",
+      "role": "narration",
+      "scene_id": "s06-two-happiness"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/art-chardin-lesson.jpg",
+      "sha256": "90f2ba33a039f8fd91e3f05777874a843b437da2ce9d2e2a8afafa1f2e686ea0",
+      "role": "visual:layer",
+      "scene_id": "s06-two-happiness"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/art-cassatt-mother.jpg",
+      "sha256": "b6780f595521fba396d69c286bf12c467682c29063f193513bd6eae6dcc0cd63",
+      "role": "visual:layer",
+      "scene_id": "s06-two-happiness"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/clip-woodwork.mp4",
+      "sha256": "2c3ee88f724f1d6ba3099653f8c29c9cf2cbe12e2a11ba8c1415a73f822f05f7",
+      "role": "visual:layer",
+      "scene_id": "s06-two-happiness"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/clip-piano.mp4",
+      "sha256": "ed04b69cef36694d86f9b17e24b7ae3e8e54a750c844052419104514269311f6",
+      "role": "visual:layer",
+      "scene_id": "s06-two-happiness"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/assets/originals/clip-pottery.mp4",
+      "sha256": "6fa15daa6e1e68891d9680d680ac142ee330ac4dbad3b9e3c8b411d651809379",
+      "role": "visual:layer",
+      "scene_id": "s06-two-happiness"
+    },
+    {
+      "path": "/Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/narration/s07-bottom/ebd5b04dedd32f36.wav",
+      "sha256": "361f8b3babb6e4bb34abc7d94dc12c9102f7351600696d106f6ad3ec72a863ff",
+      "role": "narration",
+      "scene_id": "s07-bottom"
+    }
+  ],
+  "output": null,
+  "warnings": [
+    "v-s01-cold-open-b16: quote reveal: the quote isn't read in this scene; its words are paced evenly",
+    "v-s01-cold-open-b17: quote reveal: the quote isn't read in this scene; its words are paced evenly",
+    "v-s03-wanting-b03: quote reveal: the quote isn't read in this scene; its words are paced evenly",
+    "v-s03-wanting-b08: quote reveal: the quote isn't read in this scene; its words are paced evenly",
+    "v-s03-wanting-b13: quote reveal: the quote isn't read in this scene; its words are paced evenly",
+    "v-s03-wanting-b17: quote reveal: the quote isn't read in this scene; its words are paced evenly",
+    "v-s03-wanting-b18: quote reveal: the quote isn't read in this scene; its words are paced evenly",
+    "v-s04-ancestors-b15: quote reveal: the quote isn't read in this scene; its words are paced evenly",
+    "v-s04-ancestors-b19: quote reveal: the quote isn't read in this scene; its words are paced evenly",
+    "v-s04-ancestors-b26: quote reveal: the quote isn't read in this scene; its words are paced evenly",
+    "v-s05-mismatch-b27: quote reveal: the quote isn't read in this scene; its words are paced evenly",
+    "v-s05-mismatch-b28: quote reveal: the quote isn't read in this scene; its words are paced evenly",
+    "v-s06-two-happiness-b03: quote reveal: the quote isn't read in this scene; its words are paced evenly",
+    "v-s06-two-happiness-b09: quote reveal: the quote isn't read in this scene; its words are paced evenly",
+    "v-s06-two-happiness-b10: quote reveal: the quote isn't read in this scene; its words are paced evenly",
+    "v-s07-bottom-b14: quote reveal: the quote isn't read in this scene; its words are paced evenly",
+    "v-s07-bottom-b16: quote reveal: the quote isn't read in this scene; its words are paced evenly"
+  ],
+  "errors": [
+    "v-s01-cold-open-b20: composition: FFmpeg could not run (Command '['/opt/local/bin/ffmpeg', '-nostdin', '-hide_banner', '-loglevel', 'warning', '-y', '-f', 'lavfi', '-i', 'color=c=0x0b0b0d:s=3840x2160:r=30:d=3.458', '-loop', '1', '-framerate', '30', '-t', '3.458', '-i', 'layer-5f3e8a71427e.png', '-loop', '1', '-framerate', '30', '-t', '3.458', '-i', 'layer-86398f06e208.png', '-loop', '1', '-framerate', '30', '-t', '3.458', '-i', 'layer-e182cd7170c0.png', '-loop', '1', '-framerate', '30', '-t', '3.458', '-i', 'layer-32de70261656.png', '-loop', '1', '-framerate', '30', '-t', '3.458', '-i', 'layer-a037d4d130ce.png', '-loop', '1', '-framerate', '30', '-t', '3.458', '-i', 'layer-910c35bd07bd.png', '-loop', '1', '-framerate', '30', '-t', '3.458', '-i', 'layer-ec229969a50f.png', '-loop', '1', '-framerate', '30', '-t', '3.458', '-i', 'layer-381630edc62c.png', '-filter_complex', \"[1:v]format=rgba,scale=w='trunc(iw*(1.12+(-0.1)*(clip((t-0)/0.18,0,1))*(clip((t-0)/0.18,0,1))*(3-2*(clip((t-0)/0.18,0,1))))/1.12/2)*2':h='trunc(ih*(1.12+(-0.1)*(clip((t-0)/0.18,0,1))*(clip((t-0)/0.18,0,1))*(3-2*(clip((t-0)/0.18,0,1))))/1.12/2)*2':eval=frame[l1];[0:v][l1]overlay=x='(0.5+(0)*(clip((t-0)/0.18,0,1))*(clip((t-0)/0.18,0,1))*(3-2*(clip((t-0)/0.18,0,1))))*3840-w/2':y='(0.5+(0)*(clip((t-0)/0.18,0,1))*(clip((t-0)/0.18,0,1))*(3-2*(clip((t-0)/0.18,0,1))))*2160-h/2':eval=frame:format=auto:enable='between(t,0,0.18)'[c1];[2:v]format=rgba,scale=w='trunc(iw*(1+(0.1)*(clip((t-0.18)/0.18,0,1))*(clip((t-0.18)/0.18,0,1))*(3-2*(clip((t-0.18)/0.18,0,1))))/1.1/2)*2':h='trunc(ih*(1+(0.1)*(clip((t-0.18)/0.18,0,1))*(clip((t-0.18)/0.18,0,1))*(3-2*(clip((t-0.18)/0.18,0,1))))/1.1/2)*2':eval=frame[l2];[c1][l2]overlay=x='(0.5+(0)*(clip((t-0.18)/0.18,0,1))*(clip((t-0.18)/0.18,0,1))*(3-2*(clip((t-0.18)/0.18,0,1))))*3840-w/2':y='(0.5+(0)*(clip((t-0.18)/0.18,0,1))*(clip((t-0.18)/0.18,0,1))*(3-2*(clip((t-0.18)/0.18,0,1))))*2160-h/2':eval=frame:format=auto:enable='between(t,0.18,0.36)'[c2];[3:v]format=rgba,scale=w='trunc(iw*(1.12+(-0.1)*(clip((t-0.36)/0.18,0,1))*(clip((t-0.36)/0.18,0,1))*(3-2*(clip((t-0.36)/0.18,0,1))))/1.12/2)*2':h='trunc(ih*(1.12+(-0.1)*(clip((t-0.36)/0.18,0,1))*(clip((t-0.36)/0.18,0,1))*(3-2*(clip((t-0.36)/0.18,0,1))))/1.12/2)*2':eval=frame[l3];[c2][l3]overlay=x='(0.5+(0)*(clip((t-0.36)/0.18,0,1))*(clip((t-0.36)/0.18,0,1))*(3-2*(clip((t-0.36)/0.18,0,1))))*3840-w/2':y='(0.5+(0)*(clip((t-0.36)/0.18,0,1))*(clip((t-0.36)/0.18,0,1))*(3-2*(clip((t-0.36)/0.18,0,1))))*2160-h/2':eval=frame:format=auto:enable='between(t,0.36,0.54)'[c3];[4:v]format=rgba,scale=w='trunc(iw*(1+(0.1)*(clip((t-0.54)/0.18,0,1))*(clip((t-0.54)/0.18,0,1))*(3-2*(clip((t-0.54)/0.18,0,1))))/1.1/2)*2':h='trunc(ih*(1+(0.1)*(clip((t-0.54)/0.18,0,1))*(clip((t-0.54)/0.18,0,1))*(3-2*(clip((t-0.54)/0.18,0,1))))/1.1/2)*2':eval=frame[l4];[c3][l4]overlay=x='(0.5+(0)*(clip((t-0.54)/0.18,0,1))*(clip((t-0.54)/0.18,0,1))*(3-2*(clip((t-0.54)/0.18,0,1))))*3840-w/2':y='(0.5+(0)*(clip((t-0.54)/0.18,0,1))*(clip((t-0.54)/0.18,0,1))*(3-2*(clip((t-0.54)/0.18,0,1))))*2160-h/2':eval=frame:format=auto:enable='between(t,0.54,0.72)'[c4];[5:v]format=rgba,scale=w='trunc(iw*(1.12+(-0.1)*(clip((t-0.72)/0.18,0,1))*(clip((t-0.72)/0.18,0,1))*(3-2*(clip((t-0.72)/0.18,0,1))))/1.12/2)*2':h='trunc(ih*(1.12+(-0.1)*(clip((t-0.72)/0.18,0,1))*(clip((t-0.72)/0.18,0,1))*(3-2*(clip((t-0.72)/0.18,0,1))))/1.12/2)*2':eval=frame[l5];[c4][l5]overlay=x='(0.5+(0)*(clip((t-0.72)/0.18,0,1))*(clip((t-0.72)/0.18,0,1))*(3-2*(clip((t-0.72)/0.18,0,1))))*3840-w/2':y='(0.5+(0)*(clip((t-0.72)/0.18,0,1))*(clip((t-0.72)/0.18,0,1))*(3-2*(clip((t-0.72)/0.18,0,1))))*2160-h/2':eval=frame:format=auto:enable='between(t,0.72,0.9)'[c5];[6:v]format=rgba,scale=w='trunc(iw*(1+(0.1)*(clip((t-0.9)/0.18,0,1))*(clip((t-0.9)/0.18,0,1))*(3-2*(clip((t-0.9)/0.18,0,1))))/1.1/2)*2':h='trunc(ih*(1+(0.1)*(clip((t-0.9)/0.18,0,1))*(clip((t-0.9)/0.18,0,1))*(3-2*(clip((t-0.9)/0.18,0,1))))/1.1/2)*2':eval=frame[l6];[c5][l6]overlay=x='(0.5+(0)*(clip((t-0.9)/0.18,0,1))*(clip((t-0.9)/0.18,0,1))*(3-2*(clip((t-0.9)/0.18,0,1))))*3840-w/2':y='(0.5+(0)*(clip((t-0.9)/0.18,0,1))*(clip((t-0.9)/0.18,0,1))*(3-2*(clip((t-0.9)/0.18,0,1))))*2160-h/2':eval=frame:format=auto:enable='between(t,0.9,1.08)'[c6];[7:v]format=rgba,scale=w='trunc(iw*(1.12+(-0.1)*(clip((t-1.08)/0.18,0,1))*(clip((t-1.08)/0.18,0,1))*(3-2*(clip((t-1.08)/0.18,0,1))))/1.12/2)*2':h='trunc(ih*(1.12+(-0.1)*(clip((t-1.08)/0.18,0,1))*(clip((t-1.08)/0.18,0,1))*(3-2*(clip((t-1.08)/0.18,0,1))))/1.12/2)*2':eval=frame[l7];[c6][l7]overlay=x='(0.5+(0)*(clip((t-1.08)/0.18,0,1))*(clip((t-1.08)/0.18,0,1))*(3-2*(clip((t-1.08)/0.18,0,1))))*3840-w/2':y='(0.5+(0)*(clip((t-1.08)/0.18,0,1))*(clip((t-1.08)/0.18,0,1))*(3-2*(clip((t-1.08)/0.18,0,1))))*2160-h/2':eval=frame:format=auto:enable='between(t,1.08,1.26)'[c7];[8:v]format=rgba,scale=w='trunc(iw*(1+(0.1)*(clip((t-1.26)/2.198,0,1))*(clip((t-1.26)/2.198,0,1))*(3-2*(clip((t-1.26)/2.198,0,1))))/1.1/2)*2':h='trunc(ih*(1+(0.1)*(clip((t-1.26)/2.198,0,1))*(clip((t-1.26)/2.198,0,1))*(3-2*(clip((t-1.26)/2.198,0,1))))/1.1/2)*2':eval=frame[l8];[c7][l8]overlay=x='(0.5+(0)*(clip((t-1.26)/2.198,0,1))*(clip((t-1.26)/2.198,0,1))*(3-2*(clip((t-1.26)/2.198,0,1))))*3840-w/2':y='(0.5+(0)*(clip((t-1.26)/2.198,0,1))*(clip((t-1.26)/2.198,0,1))*(3-2*(clip((t-1.26)/2.198,0,1))))*2160-h/2':eval=frame:format=auto:enable='between(t,1.26,3.458)'[c8];[c8]format=yuv420p,trim=duration=3.458,setpts=PTS-STARTPTS[vout]\", '-map', '[vout]', '-an', '-c:v', 'libx264', '-preset', 'slow', '-crf', '12', '-x264-params', 'aq-mode=3:aq-strength=0.9:deblock=-1,-1', '-pix_fmt', 'yuv420p', '-r', '30', '-t', '3.458', 'comp-v-s01-cold-open-b20-8797c1ff1ffa.partial.mp4']' timed out after 829.9200000000001 seconds); see /Users/nikhiltalla/Desktop/Video/projects/evolution-doesnt-care-about-your-happiness/renders/master_16x9/logs/s01-cold-open-compose.log"
+  ]
+}

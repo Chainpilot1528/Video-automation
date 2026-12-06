@@ -49,6 +49,14 @@ SAGE_MATCH_EQ = ("highpass=f=60,"
                  "highshelf=f=3000:g=5")
 VOICE_STYLES["sage"] = SAGE_MATCH_EQ + "," + _DOC[_SPLIT:]
 
+# A milder warmth for "observer" (from the 2026-10-26 voice audition brief: warmth 6/10, texture 5/10,
+# mid-low but not forced deep): about half of sage's low shelf and presence lift, same dynamics.
+OBSERVER_EQ = ("highpass=f=60,"
+               "lowshelf=f=170:g=3,"
+               "equalizer=f=1000:t=o:w=0.7:g=-1.5,"
+               "highshelf=f=3000:g=3")
+VOICE_STYLES["observer"] = OBSERVER_EQ + "," + _DOC[_SPLIT:]
+
 
 @dataclass(frozen=True)
 class VoicePreset:
@@ -80,9 +88,23 @@ _SAGE = VoicePreset(
                  "CustomVoice 0.6B preset voice Ryan (Apache-2.0), humanized, with a style instruction; "
                  "not a clone of any narrator. About 10x slower than real time on this Mac."),
 )
+# Blend A ("The Intellectual Observer") from the 2026-10-26 audition, chosen by ear over Reckoner and two other
+# Qwen Ryan blends. The instruction describes qualities only; it never names a real narrator.
+OBSERVER_INSTRUCT = ("Speak as a curious, composed documentary narrator. Measured and fluid, intellectually warm, "
+                     "as if quietly discovering something fascinating alongside the listener. Natural and "
+                     "conversational, never theatrical.")
+_OBSERVER = VoicePreset(
+    name="observer", provider="voicebox", voice="qwen_custom_voice:Ryan", speed=1.0, style="observer",
+    humanize=True, instruct=OBSERVER_INSTRUCT,
+    description=("Curious, composed documentary narration with intellectual warmth: mid-low (not forced deep), "
+                 "measured and conversational, humanized sentence by sentence, light warmth EQ. Qwen3-TTS "
+                 "CustomVoice 0.6B preset voice Ryan (Apache-2.0) with a delivery instruction; not a clone of "
+                 "any narrator. About 10x slower than real time on this Mac."),
+)
 VOICE_PRESETS: dict[str, VoicePreset] = {
     "reckoner": _RECKONER,
     "sage": _SAGE,
+    "observer": _OBSERVER,
     "annt": replace(_RECKONER, name="annt", description="Alias of 'reckoner'. " + _RECKONER.description),
 }
 

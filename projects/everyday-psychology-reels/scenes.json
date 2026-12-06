@@ -1,0 +1,357 @@
+{
+  "schema_version": "1.0",
+  "scenes": [
+    {
+      "scene_id": "r01-end-of-history",
+      "order": 1,
+      "purpose": "Reel R01 (from the essay You Might Not Be Who You Think You Are)",
+      "narration_text": "Think about who you were ten years ago. You've changed a lot, right? In twenty thirteen, psychologists including Daniel Gilbert asked more than nineteen thousand people about change. People of every age expected to change very little in the next ten years. But people ten years older said they'd changed a lot. They even tested it with music. People would pay a hundred and twenty-nine dollars to see their favourite band in ten years. But only eighty dollars to see the band they loved ten years ago, next week. They called it the end of history illusion. We see how far we've come, and assume we've arrived. So the person you are now? Probably not the final version. Comment who you were ten years ago.",
+      "visual_strategy": "Pocket; see reels/VISUALS.md",
+      "asset_ids": [],
+      "source_ids": [],
+      "claim_ids": [],
+      "planned_duration_seconds": 51.3,
+      "actual_narration_duration_seconds": 40.465,
+      "final_duration_seconds": null,
+      "narration_asset_id": "narr-r01-end-of-history",
+      "caption_status": "none",
+      "approval_status": "pending",
+      "transition_in": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "transition_out": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "music_cue": null,
+      "on_screen_text": [],
+      "notes": "Narration spoken form; captions restore digits via reels/spoken.json.",
+      "render_status": "not_started",
+      "input_fingerprint": null,
+      "narration_speed": null,
+      "hold_after_seconds": null,
+      "lead_in_seconds": null
+    },
+    {
+      "scene_id": "r02-younger-body",
+      "order": 2,
+      "purpose": "Reel R02 (from the essay You Might Not Be Who You Think You Are)",
+      "narration_text": "The average cell in your body may be less than ten years old. The lining of your gut renews every three to five days. Your red blood cells last about four months. In two thousand and five, a team in Sweden led by Jonas Frisén dated human cells using carbon left in the air by nuclear bomb tests. Frisén estimated the average adult cell may be just seven to ten years old. But not all of you. The neurons in your cortex are as old as you are. So most of the stuff you're made of wasn't there ten years ago. And yet you wake up every morning, sure you're the same person. So what stays? Comment what you think.",
+      "visual_strategy": "Pocket; see reels/VISUALS.md",
+      "asset_ids": [],
+      "source_ids": [],
+      "claim_ids": [],
+      "planned_duration_seconds": 50.9,
+      "actual_narration_duration_seconds": 35.441,
+      "final_duration_seconds": null,
+      "narration_asset_id": "narr-r02-younger-body",
+      "caption_status": "none",
+      "approval_status": "pending",
+      "transition_in": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "transition_out": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "music_cue": null,
+      "on_screen_text": [],
+      "notes": "Narration spoken form; captions restore digits via reels/spoken.json.",
+      "render_status": "not_started",
+      "input_fingerprint": null,
+      "narration_speed": null,
+      "hold_after_seconds": null,
+      "lead_in_seconds": null
+    },
+    {
+      "scene_id": "r03-fake-hand",
+      "order": 3,
+      "purpose": "Reel R03 (from the essay You Might Not Be Who You Think You Are)",
+      "narration_text": "In ten minutes, your brain can be convinced that a rubber hand is yours. In nineteen ninety-eight, two scientists, Matthew Botvinick and Jonathan Cohen, hid a person's real hand behind a screen. In front of them, they put a rubber hand. Then they stroked both with a paintbrush, at the same time. After ten minutes, most said they felt the brush on the rubber hand. Eight of the ten called it \"my hand\" without being asked. Later brain scans found the illusion can start in about eleven seconds. So the feeling that your body is yours, the most obvious thing in the world, is something your brain builds. And a paintbrush can rebuild it. Send this to someone who'd want to try it.",
+      "visual_strategy": "Pocket; see reels/VISUALS.md",
+      "asset_ids": [],
+      "source_ids": [],
+      "claim_ids": [],
+      "planned_duration_seconds": 53.0,
+      "actual_narration_duration_seconds": 40.514,
+      "final_duration_seconds": null,
+      "narration_asset_id": "narr-r03-fake-hand",
+      "caption_status": "none",
+      "approval_status": "pending",
+      "transition_in": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "transition_out": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "music_cue": null,
+      "on_screen_text": [],
+      "notes": "Narration spoken form; captions restore digits via reels/spoken.json.",
+      "render_status": "not_started",
+      "input_fingerprint": null,
+      "narration_speed": null,
+      "hold_after_seconds": null,
+      "lead_in_seconds": null
+    },
+    {
+      "scene_id": "r04-heartbeat",
+      "order": 4,
+      "purpose": "Reel R04 (from the essay You Might Not Be Who You Think You Are)",
+      "narration_text": "Try this. Count your heartbeats for thirty seconds, without touching your pulse. Done? You probably counted too few. Scientists have used this exact test since nineteen eighty-one. In one study of five hundred and seventy-two people, almost all the mistakes were too few beats, not too many. And when people counted only the beats they truly felt, scores fell by about half. So many of us aren't feeling our heart at all. We're guessing. Your body sends signals all day: your heartbeat, your breath, your hunger. Sensing them is called interoception, and it shapes your emotions and your sense of self. So how well do you know the body you live in? Comment how many beats you counted.",
+      "visual_strategy": "Pocket; see reels/VISUALS.md",
+      "asset_ids": [],
+      "source_ids": [],
+      "claim_ids": [],
+      "planned_duration_seconds": 49.6,
+      "actual_narration_duration_seconds": 40.049,
+      "final_duration_seconds": null,
+      "narration_asset_id": "narr-r04-heartbeat",
+      "caption_status": "none",
+      "approval_status": "pending",
+      "transition_in": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "transition_out": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "music_cue": null,
+      "on_screen_text": [],
+      "notes": "Narration spoken form; captions restore digits via reels/spoken.json.",
+      "render_status": "not_started",
+      "input_fingerprint": null,
+      "narration_speed": null,
+      "hold_after_seconds": null,
+      "lead_in_seconds": null
+    },
+    {
+      "scene_id": "r05-shaky-bridge",
+      "order": 5,
+      "purpose": "Reel R05 (from the essay You Might Not Be Who You Think You Are)",
+      "narration_text": "Heart pounding on a first date? It might not be the person. In nineteen seventy-four, two psychologists sent a woman to interview men on two bridges in Canada. One was a narrow suspension bridge, swaying seventy metres above a river. The other, low and solid. After a few questions, she gave each man her phone number. From the solid bridge, two of sixteen called her. From the shaky bridge, nine of eighteen. Their hearts were racing from the bridge. Their brains decided it was her. It was a small study, and later repeats had mixed results. But the lesson holds: a feeling is real. The story about where it came from might not be. Tag the friend who mistakes nerves for love.",
+      "visual_strategy": "Pocket; see reels/VISUALS.md",
+      "asset_ids": [],
+      "source_ids": [],
+      "claim_ids": [],
+      "planned_duration_seconds": 52.6,
+      "actual_narration_duration_seconds": 42.063,
+      "final_duration_seconds": null,
+      "narration_asset_id": "narr-r05-shaky-bridge",
+      "caption_status": "none",
+      "approval_status": "pending",
+      "transition_in": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "transition_out": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "music_cue": null,
+      "on_screen_text": [],
+      "notes": "Narration spoken form; captions restore digits via reels/spoken.json.",
+      "render_status": "not_started",
+      "input_fingerprint": null,
+      "narration_speed": null,
+      "hold_after_seconds": null,
+      "lead_in_seconds": null
+    },
+    {
+      "scene_id": "r06-left-out",
+      "order": 6,
+      "purpose": "Reel R06 (from the essay You Might Not Be Who You Think You Are)",
+      "narration_text": "Seen. No reply. And suddenly you feel rejected. In two thousand, psychologist Kipling Williams built a simple online game: three players tossing a ball. fourteen hundred and eighty-six people from sixty-two countries played. Some were quietly left out. The ball just stopped coming. The more they were left out, the worse they felt. Less control. Less belonging. Later studies went further. It still hurt when people were told the other players were computers. The feeling of rejection is real. What it means is another question. Sometimes the other side isn't even a person. Send this to someone waiting for a reply.",
+      "visual_strategy": "Pocket; see reels/VISUALS.md",
+      "asset_ids": [],
+      "source_ids": [],
+      "claim_ids": [],
+      "planned_duration_seconds": 42.2,
+      "actual_narration_duration_seconds": 35.812,
+      "final_duration_seconds": null,
+      "narration_asset_id": "narr-r06-left-out",
+      "caption_status": "none",
+      "approval_status": "pending",
+      "transition_in": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "transition_out": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "music_cue": null,
+      "on_screen_text": [],
+      "notes": "Narration spoken form; captions restore digits via reels/spoken.json.",
+      "render_status": "not_started",
+      "input_fingerprint": null,
+      "narration_speed": null,
+      "hold_after_seconds": null,
+      "lead_in_seconds": null
+    },
+    {
+      "scene_id": "r07-same-wound",
+      "order": 7,
+      "purpose": "Reel R07 (from the essay You Might Not Be Who You Think You Are)",
+      "narration_text": "Two people. Similar wounds. One barely asks for painkillers. In World War Two, a surgeon named Henry Beecher noticed something strange. Many badly wounded soldiers said they felt little pain. Years later, he compared them with civilians after surgery. Thirty-two percent of the soldiers wanted strong painkillers. Eighty-three percent of the civilians did. It wasn't a perfect comparison. But Beecher had an explanation. For a soldier, the wound meant getting out of the war alive. For a civilian, it meant the start of trouble. Same body. Different meaning. Different pain. Send this to someone who's hurting right now.",
+      "visual_strategy": "Pocket; see reels/VISUALS.md",
+      "asset_ids": [],
+      "source_ids": [],
+      "claim_ids": [],
+      "planned_duration_seconds": 42.6,
+      "actual_narration_duration_seconds": 36.209,
+      "final_duration_seconds": null,
+      "narration_asset_id": "narr-r07-same-wound",
+      "caption_status": "none",
+      "approval_status": "pending",
+      "transition_in": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "transition_out": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "music_cue": null,
+      "on_screen_text": [],
+      "notes": "Narration spoken form; captions restore digits via reels/spoken.json.",
+      "render_status": "not_started",
+      "input_fingerprint": null,
+      "narration_speed": null,
+      "hold_after_seconds": null,
+      "lead_in_seconds": null
+    },
+    {
+      "scene_id": "r08-say-your-name",
+      "order": 8,
+      "purpose": "Reel R08 (from the essay You Might Not Be Who You Think You Are)",
+      "narration_text": "One trick for anger: use your own name. When anger rises, you become the anger. In twenty fourteen, psychologist Ethan Kross gave eighty-nine people a stressful task: a five-minute speech, with almost no time to prepare. First, they thought about their feelings. Half used \"I\". Why am I so nervous? The other half used their own name, or \"you\". Why is Sam so nervous? The name group felt less shame afterwards. And judges rated their speeches better. Talking to yourself like a friend puts a little distance between you and the feeling. You have the emotion. You don't become it. Try it next time, then comment if it worked.",
+      "visual_strategy": "Pocket; see reels/VISUALS.md",
+      "asset_ids": [],
+      "source_ids": [],
+      "claim_ids": [],
+      "planned_duration_seconds": 47.0,
+      "actual_narration_duration_seconds": 35.875,
+      "final_duration_seconds": null,
+      "narration_asset_id": "narr-r08-say-your-name",
+      "caption_status": "none",
+      "approval_status": "pending",
+      "transition_in": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "transition_out": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "music_cue": null,
+      "on_screen_text": [],
+      "notes": "Narration spoken form; captions restore digits via reels/spoken.json.",
+      "render_status": "not_started",
+      "input_fingerprint": null,
+      "narration_speed": null,
+      "hold_after_seconds": null,
+      "lead_in_seconds": null
+    },
+    {
+      "scene_id": "r09-bitter-or-kinder",
+      "order": 9,
+      "purpose": "Reel R09 (from the essay You Might Not Be Who You Think You Are)",
+      "narration_text": "Same hardship. One person becomes bitter. Another becomes kinder. In nineteen ninety-six, psychologists Richard Tedeschi and Lawrence Calhoun gave it a name: post-traumatic growth. People who'd been through the worst said they'd changed for the better. Closer relationships. New priorities. More strength than they knew they had. A twenty nineteen review of twenty-six studies found about half of survivors reported moderate to high growth. There's a catch. That's what people say about themselves. One study found reported growth didn't always match real change. But the question still matters. The event didn't decide who they became. What they made of it might. Send this to someone who's going through it.",
+      "visual_strategy": "Pocket; see reels/VISUALS.md",
+      "asset_ids": [],
+      "source_ids": [],
+      "claim_ids": [],
+      "planned_duration_seconds": 46.5,
+      "actual_narration_duration_seconds": 38.42,
+      "final_duration_seconds": null,
+      "narration_asset_id": "narr-r09-bitter-or-kinder",
+      "caption_status": "none",
+      "approval_status": "pending",
+      "transition_in": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "transition_out": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "music_cue": null,
+      "on_screen_text": [],
+      "notes": "Narration spoken form; captions restore digits via reels/spoken.json.",
+      "render_status": "not_started",
+      "input_fingerprint": null,
+      "narration_speed": null,
+      "hold_after_seconds": null,
+      "lead_in_seconds": null
+    },
+    {
+      "scene_id": "r10-four-bodies",
+      "order": 10,
+      "purpose": "Reel R10 (from the essay You Might Not Be Who You Think You Are)",
+      "narration_text": "A diagram from nineteen twenty-one says you have four bodies. Who drew it? C. Jinarajadasa, in a book on Theosophy. He called it The Vehicles of the Soul. One: the physical body acts. Two: the astral body feels. Three: the mental body thinks. Four: the causal body, the part that's meant to last. Is any of it science? No. There's no evidence for astral or causal bodies. So why does it still matter? Because you're not only a body. You're what you feel, what you think, and what you become. Which of the four is really you? Comment your answer. The full video is on the channel.",
+      "visual_strategy": "Pocket; see reels/VISUALS.md",
+      "asset_ids": [],
+      "source_ids": [],
+      "claim_ids": [],
+      "planned_duration_seconds": 46.1,
+      "actual_narration_duration_seconds": 42.776,
+      "final_duration_seconds": null,
+      "narration_asset_id": "narr-r10-four-bodies",
+      "caption_status": "none",
+      "approval_status": "pending",
+      "transition_in": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "transition_out": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "music_cue": null,
+      "on_screen_text": [],
+      "notes": "Narration spoken form; captions restore digits via reels/spoken.json.",
+      "render_status": "not_started",
+      "input_fingerprint": null,
+      "narration_speed": null,
+      "hold_after_seconds": null,
+      "lead_in_seconds": null
+    },
+    {
+      "scene_id": "r01-left-digit",
+      "order": 99,
+      "purpose": "PARKED: ₹999 reel (not essay content; Indian visuals)",
+      "narration_text": "Nine ninety-nine rupees feels a lot cheaper than a thousand. The difference is one rupee. In 2005, two researchers, Manoj Thomas and Vicki Morwitz, tested why. They asked people to compare pens against a four-dollar pen. A pen at two ninety-nine felt much cheaper than one at three dollars. But three fifty-nine against three sixty? No difference at all. Same one-cent gap. Only one of them changed the first digit. Your brain reads a price from the left, and the first digit sets the feeling. That's why almost nothing in a shop costs exactly a thousand. Send this to the friend who falls for every nine ninety-nine.",
+      "visual_strategy": "Pocket; see reels/VISUALS.md",
+      "asset_ids": [],
+      "source_ids": [],
+      "claim_ids": [],
+      "planned_duration_seconds": 39.6,
+      "actual_narration_duration_seconds": 44.712,
+      "final_duration_seconds": null,
+      "narration_asset_id": "narr-r01-left-digit",
+      "caption_status": "none",
+      "approval_status": "pending",
+      "transition_in": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "transition_out": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "music_cue": null,
+      "on_screen_text": [],
+      "notes": "Narration is written as spoken words; on-screen captions use reels/scripts (symbols and digits).",
+      "render_status": "not_started",
+      "input_fingerprint": null,
+      "narration_speed": null,
+      "hold_after_seconds": null,
+      "lead_in_seconds": null
+    }
+  ]
+}

@@ -88,6 +88,10 @@ def test_sage_preset_and_style():
     chain = style_filters("sage")
     assert chain.startswith("highpass=f=60,lowshelf=f=170:g=7") and chain.index("lowshelf") < chain.index("deesser")
     assert not get_preset("reckoner").humanize and get_preset("reckoner").instruct == ""
+    o = get_preset("observer")  # blend A from the voice audition
+    assert (o.voice, o.style, o.humanize, o.speed) == ("qwen_custom_voice:Ryan", "observer", True, 1.0)
+    assert "curious, composed" in o.instruct and "not a clone" in o.description
+    assert style_filters("observer").startswith("highpass=f=60,lowshelf=f=170:g=3")
 
 
 # --- Qwen3 CustomVoice through Voicebox -------------------------------------------

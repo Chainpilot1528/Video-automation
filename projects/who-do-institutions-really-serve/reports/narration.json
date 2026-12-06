@@ -1,0 +1,993 @@
+{
+  "schema_version": "1.0",
+  "project_id": "who-do-institutions-really-serve",
+  "built_at": "2026-11-19T20:44:28Z",
+  "provider": null,
+  "voice": null,
+  "chunks": [
+    {
+      "scene_id": "s01-cold-open",
+      "asset_id": "narr-s01-cold-open",
+      "route": "imported",
+      "path": "narration/s01-cold-open/1278ac4a0695bce2.wav",
+      "sha256": "6581d69c3b1dca46dd87e31a3a350f90265c01087d91822f9e5bc23a89e3d3c6",
+      "fingerprint": "1278ac4a0695bce2a34d9ce4699f2675732d751f631571c91a94ec69f846bafc",
+      "cached": true,
+      "duration_seconds": 45.205,
+      "sample_rate": 48000,
+      "channels": 1,
+      "integrated_lufs": -19.7,
+      "true_peak_dbtp": -3.1,
+      "leading_silence_seconds": 0.0,
+      "trailing_silence_seconds": 0.0,
+      "sentences": [
+        {
+          "text": "If this institution disappeared tomorrow…",
+          "start": 0.0,
+          "end": 2.571
+        },
+        {
+          "text": "what would we actually lose?",
+          "start": 3.137,
+          "end": 4.698
+        },
+        {
+          "text": "Think of the ones you depend on.",
+          "start": 5.736,
+          "end": 7.271
+        },
+        {
+          "text": "The hospital. The school.",
+          "start": 7.959,
+          "end": 10.823
+        },
+        {
+          "text": "The office that issues your certificate.",
+          "start": 11.408,
+          "end": 13.4
+        },
+        {
+          "text": "The court.",
+          "start": 14.136,
+          "end": 15.61
+        },
+        {
+          "text": "We build them to serve people.",
+          "start": 16.648,
+          "end": 18.315
+        },
+        {
+          "text": "So why do people so often end up serving them?",
+          "start": 18.74,
+          "end": 21.592
+        },
+        {
+          "text": "A hospital. An Indian district office.",
+          "start": 22.629,
+          "end": 26.292
+        },
+        {
+          "text": "A British post office. An American veterans' hospital.",
+          "start": 26.811,
+          "end": 30.521
+        },
+        {
+          "text": "Four places where the machinery kept running…",
+          "start": 30.832,
+          "end": 32.983
+        },
+        {
+          "text": "and the people it was built for became an afterthought.",
+          "start": 33.455,
+          "end": 36.397
+        },
+        {
+          "text": "And by the end, you'll see why nobody had to decide for it to happen.",
+          "start": 37.341,
+          "end": 41.242
+        },
+        {
+          "text": "So let's start somewhere familiar: a hospital waiting room.",
+          "start": 42.138,
+          "end": 45.206
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "scene_id": "s02-waiting-room",
+      "asset_id": "narr-s02-waiting-room",
+      "route": "imported",
+      "path": "narration/s02-waiting-room/77d3c161dbf96ec4.wav",
+      "sha256": "2293f91196c51372c1ce8722d1f65660a30fcfdfed4cc3019023f458b8c7f4cc",
+      "fingerprint": "77d3c161dbf96ec4f8e92e646a9f1a119cc260d54a39bb1db70546ee4a3d64e4",
+      "cached": true,
+      "duration_seconds": 104.444,
+      "sample_rate": 48000,
+      "channels": 1,
+      "integrated_lufs": -19.9,
+      "true_peak_dbtp": -3.1,
+      "leading_silence_seconds": 0.0,
+      "trailing_silence_seconds": 0.0,
+      "sentences": [
+        {
+          "text": "How much of your life is really up to you?",
+          "start": 0.0,
+          "end": 2.59
+        },
+        {
+          "text": "We usually talk about a better life as a personal job.",
+          "start": 3.627,
+          "end": 6.508
+        },
+        {
+          "text": "Discipline, ambition, education, effort. And rightly so.",
+          "start": 7.027,
+          "end": 13.06
+        },
+        {
+          "text": "But effort always works inside circumstances.",
+          "start": 13.957,
+          "end": 16.289
+        },
+        {
+          "text": "And institutions help shape those circumstances.",
+          "start": 16.874,
+          "end": 19.706
+        },
+        {
+          "text": "What happens when the school you depend on can't teach?",
+          "start": 20.743,
+          "end": 24.065
+        },
+        {
+          "text": "When healthcare depends on how much money you have?",
+          "start": 25.008,
+          "end": 27.686
+        },
+        {
+          "text": "When an ordinary citizen spends months chasing something they're legally entitled to?",
+          "start": 28.629,
+          "end": 32.702
+        },
+        {
+          "text": "Imagine walking into a hospital.",
+          "start": 33.74,
+          "end": 35.761
+        },
+        {
+          "text": "Someone in your family needs urgent care, and you expect the hospital to do what it was built to do: look after people.",
+          "start": 36.28,
+          "end": 45.833
+        },
+        {
+          "text": "Instead: registration. Approvals.",
+          "start": 46.776,
+          "end": 50.041
+        },
+        {
+          "text": "Forms. Another department.",
+          "start": 51.003,
+          "end": 53.79
+        },
+        {
+          "text": "Nobody seems responsible for your problem.",
+          "start": 54.686,
+          "end": 56.932
+        },
+        {
+          "text": "Everyone is following a procedure.",
+          "start": 57.404,
+          "end": 59.408
+        },
+        {
+          "text": "The hospital is working. The reports are being written.",
+          "start": 59.833,
+          "end": 62.811
+        },
+        {
+          "text": "But somewhere in all that activity, the patient has become an afterthought.",
+          "start": 63.849,
+          "end": 68.222
+        },
+        {
+          "text": "Not because the staff don't care.",
+          "start": 69.024,
+          "end": 71.077
+        },
+        {
+          "text": "Many are doing their best in hard conditions.",
+          "start": 71.389,
+          "end": 74.807
+        },
+        {
+          "text": "The real question is whether the system itself has made following the process more important than the outcome.",
+          "start": 75.75,
+          "end": 81.397
+        },
+        {
+          "text": "An institution can grow, hire, digitise and publish glowing reports…",
+          "start": 82.293,
+          "end": 87.535
+        },
+        {
+          "text": "and still drift away from the people it exists to serve.",
+          "start": 88.007,
+          "end": 91.758
+        },
+        {
+          "text": "Its survival becomes a priority.",
+          "start": 92.182,
+          "end": 93.983
+        },
+        {
+          "text": "Its reputation becomes something to defend.",
+          "start": 94.379,
+          "end": 96.477
+        },
+        {
+          "text": "Its procedures become hard to question.",
+          "start": 96.996,
+          "end": 99.035
+        },
+        {
+          "text": "So where do systems like this come from?",
+          "start": 100.073,
+          "end": 102.216
+        },
+        {
+          "text": "Let's start in India.",
+          "start": 103.32,
+          "end": 104.44
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "scene_id": "s03-old-machine",
+      "asset_id": "narr-s03-old-machine",
+      "route": "imported",
+      "path": "narration/s03-old-machine/9cc0b0c14a6aaa10.wav",
+      "sha256": "03acb9c3c7a088b6ecf2bd031c61bab5652e1078e58b61e811c2a15a6c9c3c94",
+      "fingerprint": "9cc0b0c14a6aaa10bd6cdff71e194a79e75f206bc171b4a720b19c610ed60d04",
+      "cached": true,
+      "duration_seconds": 110.992,
+      "sample_rate": 48000,
+      "channels": 1,
+      "integrated_lufs": -20.3,
+      "true_peak_dbtp": -3.1,
+      "leading_silence_seconds": 0.0,
+      "trailing_silence_seconds": 0.0,
+      "sentences": [
+        {
+          "text": "Now think about an ordinary citizen trying to get something from a government office.",
+          "start": 0.0,
+          "end": 4.155
+        },
+        {
+          "text": "A document corrected. A certificate issued.",
+          "start": 4.721,
+          "end": 7.528
+        },
+        {
+          "text": "A benefit that should reach someone who's eligible.",
+          "start": 8.047,
+          "end": 10.396
+        },
+        {
+          "text": "It can turn into several offices, repeated paperwork, and visits that go nowhere.",
+          "start": 11.292,
+          "end": 16.245
+        },
+        {
+          "text": "That isn't everyone's experience. India has made real progress in putting public services online.",
+          "start": 17.283,
+          "end": 22.879
+        },
+        {
+          "text": "But why do administrative systems so often struggle to deliver what governments promise?",
+          "start": 23.54,
+          "end": 27.914
+        },
+        {
+          "text": "In 2023, Rashmi Sharma of the Centre for Policy Research studied India's field administration, including a district in Madhya Pradesh.",
+          "start": 28.952,
+          "end": 37.18
+        },
+        {
+          "text": "One historical detail stands out.",
+          "start": 38.124,
+          "end": 40.403
+        },
+        {
+          "text": "Much of India's district machinery has colonial roots.",
+          "start": 40.799,
+          "end": 44.009
+        },
+        {
+          "text": "The district collector, and the offices around him, grew up in a system built for three jobs: collecting land revenue, keeping order, and holding control.",
+          "start": 44.528,
+          "end": 52.807
+        },
+        {
+          "text": "After Independence, the state's job changed completely: education, healthcare, development, welfare.",
+          "start": 53.703,
+          "end": 60.502
+        },
+        {
+          "text": "But the old architecture was largely kept, with new departments layered on top.",
+          "start": 61.162,
+          "end": 65.352
+        },
+        {
+          "text": "A system built for one set of jobs was asked to deliver an entirely different one.",
+          "start": 66.39,
+          "end": 70.913
+        },
+        {
+          "text": "Like changing what a factory makes…",
+          "start": 71.385,
+          "end": 73.16
+        },
+        {
+          "text": "without ever redesigning the machine.",
+          "start": 73.632,
+          "end": 75.493
+        },
+        {
+          "text": "Sharma's paper points to problems in the structure, the staffing, and the organisational culture.",
+          "start": 76.295,
+          "end": 81.642
+        },
+        {
+          "text": "So the problem isn't simply who runs the system.",
+          "start": 82.586,
+          "end": 85.129
+        },
+        {
+          "text": "It's how the system is designed, what it rewards…",
+          "start": 85.441,
+          "end": 88.156
+        },
+        {
+          "text": "and how hard it is to change.",
+          "start": 88.627,
+          "end": 90.199
+        },
+        {
+          "text": "You can change the government.",
+          "start": 91.095,
+          "end": 92.401
+        },
+        {
+          "text": "Announce a new policy. Appoint new people.",
+          "start": 92.873,
+          "end": 96.19
+        },
+        {
+          "text": "But if the incentives stay the same, the old problems find their way back in.",
+          "start": 96.85,
+          "end": 101.155
+        },
+        {
+          "text": "The names on the doors change.",
+          "start": 102.192,
+          "end": 103.807
+        },
+        {
+          "text": "The experience of the person standing outside often doesn't.",
+          "start": 104.325,
+          "end": 107.494
+        },
+        {
+          "text": "But in Britain, a machine did something worse.",
+          "start": 108.296,
+          "end": 110.975
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "scene_id": "s04-cant-be-wrong",
+      "asset_id": "narr-s04-cant-be-wrong",
+      "route": "imported",
+      "path": "narration/s04-cant-be-wrong/0f1012ac0722530a.wav",
+      "sha256": "4c3f0806f8ac80ee700c6d5e987d034c686f2b6a6892cef9ac421e15c55e8c19",
+      "fingerprint": "0f1012ac0722530a26585cbf78bff30b958eccc81e39b3e64b6c609e7aa47470",
+      "cached": true,
+      "duration_seconds": 124.564,
+      "sample_rate": 48000,
+      "channels": 1,
+      "integrated_lufs": -20.1,
+      "true_peak_dbtp": -3.1,
+      "leading_silence_seconds": 0.0,
+      "trailing_silence_seconds": 0.0,
+      "sentences": [
+        {
+          "text": "Now consider an organisation that refused to believe the people it served.",
+          "start": 0.0,
+          "end": 4.495
+        },
+        {
+          "text": "For years, people who ran local Post Office branches in Britain were accused of stealing from their own businesses.",
+          "start": 5.392,
+          "end": 11.562
+        },
+        {
+          "text": "Ordinary people. Some had put their life savings into their branch.",
+          "start": 12.081,
+          "end": 16.069
+        },
+        {
+          "text": "The Post Office had brought in a computer accounting system called Horizon, built by Fujitsu.",
+          "start": 17.107,
+          "end": 22.443
+        },
+        {
+          "text": "It worked out how much cash and stock every branch should hold.",
+          "start": 23.028,
+          "end": 27.119
+        },
+        {
+          "text": "When the numbers didn't match, sub-postmasters had to make up the shortfall themselves.",
+          "start": 27.477,
+          "end": 32.143
+        },
+        {
+          "text": "But the software could produce errors.",
+          "start": 32.945,
+          "end": 34.994
+        },
+        {
+          "text": "Sub-postmasters reported discrepancies. They questioned the numbers.",
+          "start": 35.938,
+          "end": 40.366
+        },
+        {
+          "text": "They insisted the system was wrong.",
+          "start": 40.762,
+          "end": 42.429
+        },
+        {
+          "text": "The Post Office kept treating the system's records as evidence against them.",
+          "start": 42.948,
+          "end": 47.019
+        },
+        {
+          "text": "Over fifteen years, the Post Office prosecuted more than seven hundred sub-postmasters.",
+          "start": 47.915,
+          "end": 53.184
+        },
+        {
+          "text": "Hundreds were convicted. Some went to prison.",
+          "start": 53.769,
+          "end": 56.804
+        },
+        {
+          "text": "Many lost their savings, their livelihoods and their good names.",
+          "start": 57.162,
+          "end": 61.208
+        },
+        {
+          "text": "The Criminal Cases Review Commission calls it the biggest single series of wrongful convictions in British legal history.",
+          "start": 62.245,
+          "end": 69.009
+        },
+        {
+          "text": "And it didn't happen overnight.",
+          "start": 69.811,
+          "end": 71.635
+        },
+        {
+          "text": "Concerns about Horizon were public by 2009.",
+          "start": 72.031,
+          "end": 75.514
+        },
+        {
+          "text": "It took a group of sub-postmasters fighting through the courts, investigative journalists, and years of legal action to expose it.",
+          "start": 76.033,
+          "end": 82.513
+        },
+        {
+          "text": "In 2024, a new law quashed the convictions.",
+          "start": 82.825,
+          "end": 86.25
+        },
+        {
+          "text": "Compensation is still being argued over in Parliament.",
+          "start": 86.835,
+          "end": 89.84
+        },
+        {
+          "text": "Think about where they stood.",
+          "start": 90.783,
+          "end": 92.663
+        },
+        {
+          "text": "The organisation had the money, the technical data, the lawyers, and the authority.",
+          "start": 93.135,
+          "end": 97.78
+        },
+        {
+          "text": "And yet the people living with the problem were the ones who had to prove the system was wrong.",
+          "start": 98.676,
+          "end": 104.347
+        },
+        {
+          "text": "That's the unsettling part. Self-preservation rarely looks like a decision to harm someone.",
+          "start": 105.385,
+          "end": 111.085
+        },
+        {
+          "text": "More often, it looks like an organisation refusing to question something it has already decided must be correct.",
+          "start": 111.887,
+          "end": 118.238
+        },
+        {
+          "text": "Next, across the Atlantic, the same instinct took a different shape: protecting the numbers.",
+          "start": 119.181,
+          "end": 124.551
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "scene_id": "s05-number-game",
+      "asset_id": "narr-s05-number-game",
+      "route": "imported",
+      "path": "narration/s05-number-game/bb1710e83cf2d3e6.wav",
+      "sha256": "1a9752d6b1659310e6238d68a22df2fe75aaf8413ecf8b94a7298758788bc652",
+      "fingerprint": "bb1710e83cf2d3e69f027f28a09b91b708f2a1f57a007af5cc391fe93439052b",
+      "cached": true,
+      "duration_seconds": 95.467,
+      "sample_rate": 48000,
+      "channels": 1,
+      "integrated_lufs": -19.9,
+      "true_peak_dbtp": -3.1,
+      "leading_silence_seconds": 0.0,
+      "trailing_silence_seconds": 0.0,
+      "sentences": [
+        {
+          "text": "In 2014, the US Department of Veterans Affairs faced a scandal over delays in care.",
+          "start": 0.0,
+          "end": 5.608
+        },
+        {
+          "text": "The patients were veterans: people who had served their country, now depending on the system built to look after them.",
+          "start": 6.175,
+          "end": 12.477
+        },
+        {
+          "text": "At the VA hospital in Phoenix, investigators found patients on unofficial waiting lists.",
+          "start": 13.374,
+          "end": 18.748
+        },
+        {
+          "text": "About seventeen hundred veterans were waiting for care without being on the official list at all.",
+          "start": 19.786,
+          "end": 24.413
+        },
+        {
+          "text": "Why?",
+          "start": 25.215,
+          "end": 25.749
+        },
+        {
+          "text": "Facilities were judged on how quickly patients got appointments, and those figures mattered to management.",
+          "start": 26.787,
+          "end": 32.362
+        },
+        {
+          "text": "Phoenix had reported an average wait of twenty-four days for a first appointment.",
+          "start": 33.306,
+          "end": 37.08
+        },
+        {
+          "text": "When the inspector general checked a sample of veterans, the average was a hundred and fifteen.",
+          "start": 37.505,
+          "end": 42.407
+        },
+        {
+          "text": "A number is supposed to represent reality.",
+          "start": 43.303,
+          "end": 45.452
+        },
+        {
+          "text": "Not replace it.",
+          "start": 46.348,
+          "end": 47.346
+        },
+        {
+          "text": "There's a name for this, from the economist Charles Goodhart.",
+          "start": 48.384,
+          "end": 51.49
+        },
+        {
+          "text": "It's usually quoted in the anthropologist Marilyn Strathern's words: \"When a measure becomes a target, it ceases to be a good measure.\"",
+          "start": 52.075,
+          "end": 59.665
+        },
+        {
+          "text": "A school measures exam scores.",
+          "start": 60.467,
+          "end": 62.171
+        },
+        {
+          "text": "Soon, teaching revolves around exam scores.",
+          "start": 62.642,
+          "end": 65.48
+        },
+        {
+          "text": "A company counts tasks completed.",
+          "start": 65.905,
+          "end": 69.1
+        },
+        {
+          "text": "People get better at completing tasks…",
+          "start": 69.496,
+          "end": 71.4
+        },
+        {
+          "text": "not at meaningful work. A hospital measures waiting times.",
+          "start": 71.872,
+          "end": 76.349
+        },
+        {
+          "text": "It gets better at reporting waiting times…",
+          "start": 76.66,
+          "end": 78.99
+        },
+        {
+          "text": "not at reducing them.",
+          "start": 79.461,
+          "end": 80.922
+        },
+        {
+          "text": "And the people the system was meant to serve are left living in the gap between what's reported and what actually happens.",
+          "start": 81.865,
+          "end": 88.386
+        },
+        {
+          "text": "So how do organisations full of people who want to do good work keep producing the opposite of their purpose?",
+          "start": 89.282,
+          "end": 95.476
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "scene_id": "s06-nobody-decided",
+      "asset_id": "narr-s06-nobody-decided",
+      "route": "imported",
+      "path": "narration/s06-nobody-decided/566205c800fbe8d3.wav",
+      "sha256": "dc4eb358a5f253ecc798c6df14d3640600bfe09861c0d87385e5226523c32c87",
+      "fingerprint": "566205c800fbe8d3e1dc18bc18bdb2a1c938f3178794d9f2c7361982a29bc75b",
+      "cached": true,
+      "duration_seconds": 113.957,
+      "sample_rate": 48000,
+      "channels": 1,
+      "integrated_lufs": -20.0,
+      "true_peak_dbtp": -3.1,
+      "leading_silence_seconds": 0.0,
+      "trailing_silence_seconds": 0.0,
+      "sentences": [
+        {
+          "text": "The answer may be simpler than it looks.",
+          "start": 0.0,
+          "end": 2.277
+        },
+        {
+          "text": "Maybe we should stop seeing institutions as single things with a single intention.",
+          "start": 2.843,
+          "end": 7.442
+        },
+        {
+          "text": "They're made of people. People who want to protect their careers, avoid embarrassment, get promoted, be recognised.",
+          "start": 7.961,
+          "end": 15.384
+        },
+        {
+          "text": "Ordinary motives.",
+          "start": 16.073,
+          "end": 17.169
+        },
+        {
+          "text": "Imagine you're a manager. You discover that a long-standing policy isn't working.",
+          "start": 18.065,
+          "end": 22.689
+        },
+        {
+          "text": "Fixing it means admitting earlier decisions were wrong.",
+          "start": 23.047,
+          "end": 26.352
+        },
+        {
+          "text": "It might mean conflict with your bosses.",
+          "start": 26.824,
+          "end": 28.784
+        },
+        {
+          "text": "It could hurt your review.",
+          "start": 29.208,
+          "end": 30.79
+        },
+        {
+          "text": "You can raise it, and risk being tied to the failure.",
+          "start": 31.827,
+          "end": 34.723
+        },
+        {
+          "text": "Or you can keep following the process.",
+          "start": 35.242,
+          "end": 37.779
+        },
+        {
+          "text": "Now imagine hundreds of people making that same choice, year after year.",
+          "start": 38.581,
+          "end": 42.81
+        },
+        {
+          "text": "Nobody needs to sit in a room and agree to protect the organisation at all costs.",
+          "start": 43.754,
+          "end": 48.979
+        },
+        {
+          "text": "It emerges on its own, from what gets rewarded, who holds authority, and how criticism is received.",
+          "start": 49.338,
+          "end": 55.847
+        },
+        {
+          "text": "What makes sense for one employee doesn't always make sense for the organisation.",
+          "start": 56.319,
+          "end": 61.51
+        },
+        {
+          "text": "And what makes sense for the organisation doesn't always serve the public.",
+          "start": 61.935,
+          "end": 66.299
+        },
+        {
+          "text": "Over time, an institution gathers things to protect.",
+          "start": 67.195,
+          "end": 70.192
+        },
+        {
+          "text": "Its reputation. Its authority.",
+          "start": 71.089,
+          "end": 73.814
+        },
+        {
+          "text": "Its funding. Its way of doing things.",
+          "start": 74.125,
+          "end": 76.838
+        },
+        {
+          "text": "There's nothing wrong with wanting to survive.",
+          "start": 77.875,
+          "end": 79.828
+        },
+        {
+          "text": "A hospital needs funding. A court needs independence.",
+          "start": 80.187,
+          "end": 84.478
+        },
+        {
+          "text": "The problem starts when survival stops being a means…",
+          "start": 84.95,
+          "end": 87.766
+        },
+        {
+          "text": "and becomes the end.",
+          "start": 88.238,
+          "end": 89.34
+        },
+        {
+          "text": "Think of a tree. Its purpose isn't to protect its branches.",
+          "start": 90.142,
+          "end": 94.451
+        },
+        {
+          "text": "If it pours everything into saving damaged branches and neglects its roots, it can look impressive for a while…",
+          "start": 94.97,
+          "end": 101.358
+        },
+        {
+          "text": "while it slowly loses the very thing that keeps it alive.",
+          "start": 101.83,
+          "end": 105.073
+        },
+        {
+          "text": "And the most dangerous part is that nobody has to decide for this to happen.",
+          "start": 106.016,
+          "end": 110.437
+        },
+        {
+          "text": "But before we go on, there's something we owe you.",
+          "start": 111.333,
+          "end": 113.955
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "scene_id": "s07-honest-part",
+      "asset_id": "narr-s07-honest-part",
+      "route": "imported",
+      "path": "narration/s07-honest-part/bcd13c11e871ed00.wav",
+      "sha256": "099617e6907ae720eb9b4e9a978de1806ec6f3c2ea2bfb1eddad297e103dc349",
+      "fingerprint": "bcd13c11e871ed00809f33d9b1e8d0ad449078b3a6d25f068427d502e6666202",
+      "cached": true,
+      "duration_seconds": 29.026,
+      "sample_rate": 48000,
+      "channels": 1,
+      "integrated_lufs": -19.6,
+      "true_peak_dbtp": -3.1,
+      "leading_silence_seconds": 0.0,
+      "trailing_silence_seconds": 0.0,
+      "sentences": [
+        {
+          "text": "Three stories aren't proof that every institution fails.",
+          "start": 0.0,
+          "end": 2.839
+        },
+        {
+          "text": "Many work. Many people inside them care.",
+          "start": 3.405,
+          "end": 6.94
+        },
+        {
+          "text": "And each of these did change, eventually.",
+          "start": 7.458,
+          "end": 9.699
+        },
+        {
+          "text": "The Post Office was challenged in court, in Parliament and in a public inquiry.",
+          "start": 10.01,
+          "end": 14.497
+        },
+        {
+          "text": "The VA reformed its scheduling and oversight.",
+          "start": 15.082,
+          "end": 17.577
+        },
+        {
+          "text": "India has brought in time-bound guarantees for public services.",
+          "start": 17.936,
+          "end": 21.509
+        },
+        {
+          "text": "What these cases show is a pattern of incentives, not a law of nature.",
+          "start": 21.981,
+          "end": 26.834
+        },
+        {
+          "text": "So where does that leave us?",
+          "start": 27.73,
+          "end": 29.017
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "scene_id": "s08-question",
+      "asset_id": "narr-s08-question",
+      "route": "imported",
+      "path": "narration/s08-question/88bc79ee6577e85e.wav",
+      "sha256": "e10befaa2614ba220727f47ae502daa4636c6e0477b1559c17a36a5f9e8d0e0a",
+      "fingerprint": "88bc79ee6577e85eda4d274e736a15421d182ae81c4ab69016011df11c8b327a",
+      "cached": true,
+      "duration_seconds": 85.78,
+      "sample_rate": 48000,
+      "channels": 1,
+      "integrated_lufs": -19.7,
+      "true_peak_dbtp": -3.1,
+      "leading_silence_seconds": 0.0,
+      "trailing_silence_seconds": 0.0,
+      "sentences": [
+        {
+          "text": "We can't do without institutions.",
+          "start": 0.0,
+          "end": 2.688
+        },
+        {
+          "text": "We need hospitals, courts, regulators and public offices.",
+          "start": 3.254,
+          "end": 6.455
+        },
+        {
+          "text": "Even markets depend on rules and trust.",
+          "start": 6.974,
+          "end": 9.747
+        },
+        {
+          "text": "So the question isn't whether we need them.",
+          "start": 10.058,
+          "end": 12.582
+        },
+        {
+          "text": "It's whether they stay accountable to the people whose lives they shape.",
+          "start": 13.167,
+          "end": 16.825
+        },
+        {
+          "text": "Real reform takes more than a new policy or new people at the top.",
+          "start": 17.722,
+          "end": 22.459
+        },
+        {
+          "text": "It takes places where people can question how things are done without being punished.",
+          "start": 22.931,
+          "end": 27.001
+        },
+        {
+          "text": "Systems that reward finding problems…",
+          "start": 27.425,
+          "end": 29.482
+        },
+        {
+          "text": "not just looking successful.",
+          "start": 29.954,
+          "end": 32.185
+        },
+        {
+          "text": "Maybe the most uncomfortable moment in an institution's life isn't when it makes a mistake.",
+          "start": 33.223,
+          "end": 38.172
+        },
+        {
+          "text": "It's when admitting the mistake becomes more threatening than letting it continue.",
+          "start": 38.483,
+          "end": 42.999
+        },
+        {
+          "text": "Because then it isn't only failing its purpose.",
+          "start": 43.801,
+          "end": 46.27
+        },
+        {
+          "text": "It may be protecting itself from the very people it was created to serve.",
+          "start": 46.628,
+          "end": 51.017
+        },
+        {
+          "text": "So the next time you deal with one (a government department, a company, a university, a hospital), ask a simple question.",
+          "start": 51.96,
+          "end": 61.023
+        },
+        {
+          "text": "If this institution disappeared tomorrow, what would society actually lose?",
+          "start": 61.919,
+          "end": 66.262
+        },
+        {
+          "text": "Something essential?",
+          "start": 67.206,
+          "end": 68.157
+        },
+        {
+          "text": "Or an organisation that's become very good at justifying its own existence?",
+          "start": 69.1,
+          "end": 73.037
+        },
+        {
+          "text": "Institutions are meant to serve society.",
+          "start": 74.075,
+          "end": 76.303
+        },
+        {
+          "text": "Society was never meant to exist to preserve institutions.",
+          "start": 76.888,
+          "end": 80.305
+        },
+        {
+          "text": "Leave a comment: which institution in your life would you ask that question about?",
+          "start": 81.107,
+          "end": 85.769
+        }
+      ],
+      "warnings": []
+    }
+  ],
+  "missing": [],
+  "warnings": []
+}

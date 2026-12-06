@@ -90,6 +90,8 @@ class ProjectManifest(Record):
     updated_at: AwareDatetime = Field(default_factory=utcnow)
     tool_versions: dict[str, str] = Field(default_factory=dict)
     music: MusicSettings | None = None
+    theme: Literal["descent", "editorial", "signal", "collage", "vellum", "vellum_light"] = "descent"
+    # descent: near-black canvas, serif and glowing red · editorial: the brand look (docs: warm paper, ink, coral)
 
     @field_validator("frame_rate")
     @classmethod

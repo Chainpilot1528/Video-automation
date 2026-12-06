@@ -1,0 +1,96 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Test and Compare thumbnails</title>
+<!-- Three thumbnails each for YouTube's Test & Compare, in the yellow collage look (Assets/thumbnails/collage.html).
+     Open as tests.html?v=a1 … c3. Pictures in img/, made by prep.py (public domain / Pexels).
+     a = Everyone Wants It Done (volunteer's dilemma), b = Evolution, c = Who Am I. -->
+<style>
+@font-face{font-family:Shoulders;src:url("../../../src/reckoning_pipeline/render/fonts/BigShouldersDisplay[wght].ttf");font-weight:100 900}
+@font-face{font-family:Inter;src:url("../../../src/reckoning_pipeline/render/fonts/Inter[opsz,wght].ttf");font-weight:100 900}
+:root{--bg:#F4C20D;--hot:#E2261C;--ink:#111;--paper:#F3EBDD}
+html,body{margin:0;width:1280px;height:720px;overflow:hidden;background:var(--bg);font-family:Inter;position:relative}
+.grain{position:absolute;inset:0;background:radial-gradient(circle,rgba(0,0,0,.10) 1px,transparent 1.4px) 0 0/7px 7px}
+.dots{position:absolute;inset:0;mix-blend-mode:multiply;background:radial-gradient(circle,rgba(0,0,0,.45) 1.1px,transparent 1.7px) 0 0/5px 5px}
+.smoke{position:absolute;inset:0;mix-blend-mode:screen;background:url(img/smoke.jpg) center/cover;opacity:.9;-webkit-mask-image:linear-gradient(to top,#000 0%,#000 25%,transparent 60%)}
+.sun{position:absolute;border-radius:50%;background:var(--hot)}
+.pic{position:absolute;overflow:hidden;background-repeat:no-repeat;box-shadow:8px 10px 0 rgba(0,0,0,.85)}
+.torn{clip-path:polygon(2% 3%,22% 0,48% 4%,74% 1%,98% 4%,100% 30%,97% 58%,100% 86%,96% 100%,64% 97%,36% 100%,8% 97%,0 70%,3% 40%)}
+.t{position:absolute;font-family:Shoulders;font-weight:900;text-transform:uppercase;line-height:.84;letter-spacing:-2px;color:var(--ink);white-space:nowrap}
+.red{display:inline-block;background:var(--hot);color:var(--paper);padding:12px 20px 0 16px;transform:rotate(-2deg)}
+.tag{position:absolute;font-family:Shoulders;font-weight:800;font-size:46px;letter-spacing:2px;background:var(--ink);color:var(--bg);padding:4px 16px 0;line-height:1.05;white-space:nowrap}
+.hot{background:var(--hot);color:var(--paper)}
+.ring{position:absolute;border:12px solid var(--hot);border-radius:50%;box-shadow:4px 5px 0 rgba(0,0,0,.6)}
+.stat{position:absolute;font-family:Shoulders;font-weight:900;color:var(--ink);line-height:.8;white-space:nowrap}
+.stat small{display:block;font-weight:800;font-size:44px;letter-spacing:1px;margin-bottom:8px}
+</style></head>
+<body>
+<script>
+const v = new URLSearchParams(location.search).get('v') || 'a1';
+const add = (cls, html = '', css = {}) => { const d = document.createElement('div'); d.className = cls; d.innerHTML = html;
+  Object.assign(d.style, css); document.body.appendChild(d); return d; };
+const pic = (img, css, extra = '') => add('pic', extra + '<div class="dots"></div>', {backgroundImage: `url(img/${img})`, ...css});
+const bleed = {top: '0', height: '720px', boxShadow: 'none', clipPath: 'polygon(7% 0,100% 0,100% 100%,0 100%,4% 55%)'};
+
+switch (v) {
+// ---- a: Everyone Wants It Done -------------------------------------------------------------
+case 'a1':   // the smoke-room scene: people keep writing while smoke pours in
+  pic('exam.jpg', {...bleed, left: '600px', width: '680px', backgroundSize: '1500px auto', backgroundPosition: '-140px -60px'}, '<div class="smoke"></div>');
+  add('tag hot', 'THE ROOM FILLED WITH SMOKE', {left: '650px', top: '610px', transform: 'rotate(-2deg)'});
+  add('t', 'Nobody<br><span class="red">moved.</span>', {left: '40px', top: '160px', fontSize: '185px'});
+  break;
+case 'a2':   // the numbers: 75% alone vs 10% with two strangers
+  add('sun', '', {left: '880px', top: '140px', width: '460px', height: '460px'});
+  pic('exam.jpg', {left: '850px', top: '110px', width: '390px', height: '480px', transform: 'rotate(3deg)', backgroundSize: '1050px auto', backgroundPosition: '-130px -30px'}, '<div class="smoke"></div>');
+  add('stat', '<small>ALONE</small>75%', {left: '50px', top: '50px', fontSize: '230px'});
+  add('stat', '<small>WITH 2 STRANGERS</small><span class="red" style="padding:14px 22px 0">10%</span>', {left: '380px', top: '300px', fontSize: '230px'});
+  add('tag', 'REPORTED THE SMOKE', {left: '50px', top: '625px', transform: 'rotate(-2deg)'});
+  break;
+case 'a3':   // the crowd, one person ringed
+  add('sun', '', {left: '760px', top: '80px', width: '560px', height: '560px'});
+  pic('crowd.jpg', {left: '650px', top: '110px', width: '590px', height: '500px', transform: 'rotate(2deg)', backgroundSize: '720px auto', backgroundPosition: '-70px -50px', clipPath: 'polygon(2% 3%,22% 0,48% 4%,74% 1%,98% 4%,100% 30%,97% 58%,100% 86%,96% 100%,64% 97%,36% 100%,8% 97%,0 70%,3% 40%)'});
+  add('ring', '', {left: '935px', top: '370px', width: '150px', height: '150px'});
+  add('tag hot', 'YOU?', {left: '1060px', top: '510px', transform: 'rotate(-3deg)'});
+  add('t', 'Who goes<br><span class="red">first?</span>', {left: '40px', top: '190px', fontSize: '160px'});
+  break;
+// ---- b: Evolution --------------------------------------------------------------------------
+case 'b1':   // Tantalus reaching for fruit he can never reach
+  add('sun', '', {left: '700px', top: '40px', width: '620px', height: '620px'});
+  pic('tantalus.jpg', {left: '610px', top: '190px', width: '640px', height: '320px', transform: 'rotate(2deg)', backgroundSize: '946px auto', backgroundPosition: '-169px 0',
+    clipPath: 'polygon(2% 3%,22% 0,48% 4%,74% 1%,98% 4%,100% 30%,97% 58%,100% 86%,96% 100%,64% 97%,36% 100%,8% 97%,0 70%,3% 40%)'});
+  add('tag hot', 'ALWAYS ONE MORE', {left: '700px', top: '540px', transform: 'rotate(-2deg)'});
+  add('t', 'Never<br><span class="red">enough.</span>', {left: '40px', top: '160px', fontSize: '185px'});
+  break;
+case 'b2':   // the trophy: you got it, and then?
+  pic('trophy.jpg', {...bleed, left: '620px', width: '660px', backgroundSize: 'auto 720px', backgroundPosition: '-310px 0'});
+  add('t', 'Got it.<br><span class="red">Now what?</span>', {left: '40px', top: '180px', fontSize: '158px'});
+  add('tag', 'WHY IT FADES SO FAST', {left: '44px', top: '590px', transform: 'rotate(-2deg)'});
+  break;
+case 'b3':   // the Victorian prison treadmill: the hedonic treadmill
+  add('sun', '', {left: '740px', top: '60px', width: '580px', height: '580px'});
+  pic('treadmill.jpg', {left: '680px', top: '170px', width: '570px', height: '380px', transform: 'rotate(-3deg)', backgroundSize: '660px auto', backgroundPosition: '-10px -5px', clipPath: 'polygon(2% 3%,22% 0,48% 4%,74% 1%,98% 4%,100% 30%,97% 58%,100% 86%,96% 100%,64% 97%,36% 100%,8% 97%,0 70%,3% 40%)'});
+  add('tag', 'THE HEDONIC TREADMILL', {left: '700px', top: '585px', transform: 'rotate(-3deg)'});
+  add('t', 'Built to<br><span class="red">want more</span>', {left: '40px', top: '200px', fontSize: '150px'});
+  break;
+// ---- c: Who Am I ---------------------------------------------------------------------------
+case 'c1':   // a face broken across mirrors
+  pic('mirrors.jpg', {...bleed, left: '650px', width: '630px', backgroundSize: 'auto 760px', backgroundPosition: '-450px -20px'});
+  add('t', 'Which one<br><span class="red">is you?</span>', {left: '40px', top: '180px', fontSize: '160px'});
+  add('tag', 'BODY · FEELINGS · THOUGHTS', {left: '44px', top: '590px', transform: 'rotate(-2deg)'});
+  break;
+case 'c2':   // the 1921 diagram: four bodies as nested rings around a face
+  [560, 450, 340].forEach((s, i) => add('ring', '', {left: 965 - s / 2 + 'px', top: 360 - s / 2 + 'px', width: s + 'px', height: s + 'px',
+    borderColor: i % 2 ? 'var(--ink)' : 'var(--hot)'}));
+  add('pic', '<div class="dots"></div>', {left: '855px', top: '250px', width: '220px', height: '220px', borderRadius: '50%',
+    backgroundImage: 'url(img/lebrun.jpg)', backgroundSize: '620px auto', backgroundPosition: '-200px -330px'});
+  add('tag hot', 'A 1921 DIAGRAM', {left: '700px', top: '30px', transform: 'rotate(-3deg)'});
+  add('t', 'You have<br><span class="red">4 bodies?</span>', {left: '40px', top: '170px', fontSize: '180px'});
+  break;
+case 'c3':   // the X-ray hand: is this you?
+  add('sun', '', {left: '740px', top: '70px', width: '580px', height: '580px'});
+  pic('xray.jpg', {left: '790px', top: '40px', width: '420px', height: '620px', transform: 'rotate(4deg)', backgroundSize: '560px auto', backgroundPosition: '-70px -110px'});
+  add('t', 'Is this<br><span class="red">you?</span>', {left: '50px', top: '150px', fontSize: '220px'});
+  add('tag', 'OR IS THIS?', {left: '820px', top: '600px', transform: 'rotate(-3deg)', display: 'none'});
+  break;
+}
+add('grain');
+</script>
+</body></html>

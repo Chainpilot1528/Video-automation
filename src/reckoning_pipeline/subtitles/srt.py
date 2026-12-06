@@ -79,23 +79,43 @@ def _wrap(text: str, width: int = MAX_LINE_CHARS) -> list[str]:
     return lines
 
 
+def _fits(text: str) -> bool:
+    """True when the text wraps to MAX_LINES lines or fewer (a character count alone can wrap to three)."""
+    return len(_wrap(text)) <= MAX_LINES
+
+
+def _split_balanced(text: str) -> list[str]:
+    """Split text with no clause break into cues of similar length, so no word is left on its own."""
+    if _fits(text):
+        return [text]
+    words = text.split()
+    best = None
+    for i in range(1, len(words)):
+        left, right = " ".join(words[:i]), " ".join(words[i:])
+        score = abs(len(left) - len(right))
+        if best is None or score < best[0]:
+            best = (score, left, right)
+    if best is None:
+        return [text]
+    return _split_balanced(best[1]) + _split_balanced(best[2])
+
+
 def _split_long(piece: str) -> list[str]:
-    if len(piece) <= MAX_CUE_CHARS:
+    if _fits(piece):
         return [piece]
     parts, out = _CLAUSE_RE.split(piece), []
     buf = ""
     for part in parts:
         candidate = f"{buf} {part}".strip()
-        if len(candidate) <= MAX_CUE_CHARS:
+        if _fits(candidate):
             buf = candidate
             continue
         if buf:
             out.append(buf)
-        if len(part) <= MAX_CUE_CHARS:
+        if _fits(part):
             buf = part
-        else:  # no usable clause break: fall back to two-line word wrapping
-            lines = _wrap(part)
-            out += [" ".join(lines[i:i + MAX_LINES]) for i in range(0, len(lines), MAX_LINES)]
+        else:  # no usable clause break: split at the word that best balances the halves
+            out += _split_balanced(part)
             buf = ""
     if buf:
         out.append(buf)
@@ -112,11 +132,11 @@ def _merge_tiny(pieces: list[str]) -> list[str]:
     while i < len(pieces):
         p = pieces[i]
         if len(p.split()) <= TINY_CUE_WORDS:
-            if i + 1 < len(pieces) and len(p) + 1 + len(pieces[i + 1]) <= MAX_CUE_CHARS:
+            if i + 1 < len(pieces) and _fits(f"{p} {pieces[i + 1]}"):
                 pieces[i + 1] = f"{p} {pieces[i + 1]}"
                 i += 1
                 continue
-            if out and len(out[-1]) + 1 + len(p) <= MAX_CUE_CHARS:
+            if out and _fits(f"{out[-1]} {p}"):
                 out[-1] = f"{out[-1]} {p}"
                 i += 1
                 continue

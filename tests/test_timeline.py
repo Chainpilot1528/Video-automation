@@ -86,6 +86,14 @@ def test_fades_are_inside_scenes_and_clamped(demo):
     assert plan.total_duration == pytest.approx(sum(x.duration for x in plan.scenes))  # no overlaps
 
 
+def test_video_opens_on_the_picture_not_black(demo):
+    edit_json(demo / "scenes.json", lambda d: d["scenes"][0].update(
+        transition_in={"type": "fade", "duration_seconds": 1.0}))
+    plan = plan_for(demo)
+    assert plan.scenes[0].fade_in == 0.0
+    assert plan.scenes[1].fade_in > 0.0          # later scenes keep their transitions
+
+
 def test_beats_split_evenly_or_follow_offsets(demo):
     def two_beats(d):
         d["beats"].append({"beat_id": "v01b", "scene_id": "s01-cold-open", "order": 2, "takeaway": "t",

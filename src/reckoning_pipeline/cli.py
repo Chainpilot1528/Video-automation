@@ -11,6 +11,7 @@ Exit codes:
 from __future__ import annotations
 
 import json
+import re
 from datetime import date
 from pathlib import Path
 
@@ -59,7 +60,16 @@ from .schemas.approval import ApprovalKind
 from .schemas.asset import AssetRoot, AssetType, CommercialUse, CreationMethod
 from .schemas.research import ClaimStatus
 from .script import ScriptError, approve_script, check_script, revoke_script_approval
+from .script.retention import WORDS_PER_SECOND as RETENTION_WPS
+from .script.retention import check_retention
+from .script.retention import format_report as format_retention
+from .qa.posting import format_posting
+from .qa.posting import judge as judge_posting
+from .qa.posting import measure as measure_posting
+from .visuals.pace import format_pace, pace_from_timeline, pace_from_video
 from .utils.fs import safe_resolve, write_text_atomic
+from .youtube import INPUT_FILE as SEO_INPUT_FILE
+from .youtube import SeoError, build_seo
 
 EXIT_OK = 0
 EXIT_FAILED = 1
@@ -80,11 +90,13 @@ captions_app = typer.Typer(help="Build and check SRT captions.", no_args_is_help
 visuals_app = typer.Typer(help="Visual plan report, contact sheet and placeholders.", no_args_is_help=True)
 graphics_app = typer.Typer(help="Deterministic original graphics (SVG).", no_args_is_help=True)
 music_app = typer.Typer(help="Music beds: create, attach, remove.", no_args_is_help=True)
+templates_app = typer.Typer(help="The template bank: reusable scene designs.", no_args_is_help=True)
 qa_app = typer.Typer(help="Automated QA, warning waivers and human sign-off.", no_args_is_help=True)
 archive_app = typer.Typer(help="Public-domain museum images (The Met, Art Institute of Chicago; CC0).",
                           no_args_is_help=True)
 stock_app = typer.Typer(help="Search and add licensed stock media (contacts the provider's API).",
                         no_args_is_help=True)
+youtube_app = typer.Typer(help="Upload metadata: titles, description with chapters, tags.", no_args_is_help=True)
 app.add_typer(project_app, name="project")
 app.add_typer(render_app, name="render")
 app.add_typer(timeline_app, name="timeline")
@@ -99,7 +111,9 @@ app.add_typer(graphics_app, name="graphics")
 app.add_typer(stock_app, name="stock")
 app.add_typer(archive_app, name="archive")
 app.add_typer(music_app, name="music")
+app.add_typer(templates_app, name="templates")
 app.add_typer(qa_app, name="qa")
+app.add_typer(youtube_app, name="youtube")
 
 
 def _config(ctx: typer.Context) -> PipelineConfig:
@@ -643,12 +657,13 @@ def narration_build(
     rate: int = typer.Option(None, "--rate", min=80, max=300, help="TTS speaking rate (words/min), if supported."),
     speed: float = typer.Option(None, "--speed", min=0.5, max=2.0,
                                 help="Tempo for TTS output without changing pitch, e.g. 0.87 = 13% slower."),
-    style: str = typer.Option(None, "--style", help="Voice processing: none, documentary, annt or sage."),
+    style: str = typer.Option(None, "--style", help="Voice processing: none, documentary, annt, sage or observer."),
     humanize: bool = typer.Option(None, "--humanize/--no-humanize",
                                   help="TTS sentence by sentence with natural pauses and room tone."),
     instruct: str = typer.Option(None, "--instruct", help="Delivery instruction (Qwen3 CustomVoice voices)."),
-    preset: str = typer.Option(None, "--preset", help="Named voice preset: reckoner or sage (sets provider, voice, "
-                                                      "speed, style and delivery; explicit options win)."),
+    preset: str = typer.Option(None, "--preset", help="Named voice preset: reckoner, sage or observer (sets "
+                                                      "provider, voice, speed, style and delivery; explicit "
+                                                      "options win)."),
     scenes: list[str] = typer.Option([], "--scene", help="Only these scenes (repeatable)."),
     dry_run: bool = typer.Option(False, "--dry-run", help="Show what would be built."),
 ) -> None:
@@ -1096,6 +1111,54 @@ def script_draft(
     typer.echo("Edit it, copy what you keep into script/script.md, then run 'pipeline script validate'.")
 
 
+@templates_app.command("list")
+def templates_list(category: str = typer.Option(None, "--category", help="Only this category.")) -> None:
+    """List the template bank, by category."""
+    from .templates import CATEGORIES, TEMPLATES, names
+    for cat in CATEGORIES:
+        if category and cat != category:
+            continue
+        rows = [TEMPLATES[n] for n in names() if TEMPLATES[n].category == cat]
+        if rows:
+            typer.echo(f"\n{cat}")
+            for tpl in rows:
+                typer.echo(f"  {tpl.name:<20} {tpl.summary}")
+
+
+@templates_app.command("preview")
+def templates_preview(
+    ctx: typer.Context,
+    names_: list[str] = typer.Argument(..., metavar="NAME...", help="Template name(s), from 'templates list'."),
+    out: Path = typer.Option(Path("docs/templates"), "--out", help="Folder for the preview clips and poster frames."),
+    theme: str = typer.Option(None, "--theme", help="Draw in another theme (e.g. vellum_light); default: the template's own."),
+) -> None:
+    """Render each template's example on its own: a short silent 960x540 clip and a poster frame."""
+    from .templates.preview import PreviewError, preview_template
+    tools = _tools(ctx)
+    failed = 0
+    for name in names_:
+        try:
+            mp4, poster = preview_template(name, tools, out, theme=theme)
+            typer.echo(f"{name:<20} {mp4}")
+        except (PreviewError, Exception) as exc:  # one bad template shouldn't stop the rest
+            failed += 1
+            typer.echo(f"{name:<20} FAILED: {exc}", err=True)
+    if failed:
+        raise typer.Exit(1)
+
+
+@templates_app.command("gallery")
+def templates_gallery(
+    ctx: typer.Context,
+    out: Path = typer.Option(Path("docs/templates"), "--out", help="Folder for the clips, posters, contact sheet and index."),
+    render_missing: bool = typer.Option(True, "--render/--no-render", help="Render previews that don't exist yet."),
+) -> None:
+    """Render every template's preview, then write a labelled contact sheet and a Markdown index."""
+    from .templates.gallery import build_gallery
+    sheet, index = build_gallery(_tools(ctx), out, render_missing=render_missing, echo=typer.echo)
+    typer.echo(f"Contact sheet: {sheet}\nIndex: {index}")
+
+
 @music_app.command("pad")
 def music_pad(
     ctx: typer.Context,
@@ -1181,6 +1244,29 @@ def _qa_profile(name: str) -> str:
     if name not in _QA_PROFILES:
         _fail(f"unknown profile {name!r}; use master or preview")
     return _QA_PROFILES[name]
+
+
+@youtube_app.command("seo")
+def youtube_seo(
+    ctx: typer.Context,
+    path: Path = typer.Argument(..., help="Project folder"),
+    profile: str = typer.Option("master", "--profile", help="master or preview"),
+) -> None:
+    """Write youtube/seo.md: title options, description with real chapter times, tags, pinned comment."""
+    result = _load_valid(ctx, path)
+    try:
+        built = build_seo(result, profile=_qa_profile(profile))
+    except SeoError as exc:
+        _fail(str(exc))
+    if built.scaffolded:
+        typer.echo(f"Created {SEO_INPUT_FILE}; fill in titles, hook, tags and pinned_comment, then rerun.")
+    for w in built.warnings:
+        typer.echo(f"warning: {w}")
+    if built.errors:
+        for e in built.errors:
+            typer.echo(f"error: {e}", err=True)
+        raise typer.Exit(EXIT_FAILED)
+    typer.echo(f"Wrote {built.path} ({len(built.chapters)} chapters)")
 
 
 @qa_app.command("report")
@@ -1285,6 +1371,79 @@ def qa_revoke(
     except (QAError, ValueError) as exc:
         _fail(_error_text(exc))
     typer.echo(f"QA sign-off revoked by {event.by} ({event.event_id})")
+
+
+def _mode(mode: str | None) -> str | None:
+    if mode not in (None, "short", "long"):
+        _fail("--mode must be short or long")
+    return mode
+
+
+@script_app.command("retention")
+def script_retention(
+    ctx: typer.Context,
+    path: Path = typer.Argument(..., help="Project folder, or a .txt/.md script (one spoken line per line)"),
+    mode: str = typer.Option(None, "--mode", help="short or long (default: from the length)"),
+    title: str = typer.Option(None, "--title", help="Video title (default: the project's title)"),
+    wps: float = typer.Option(RETENTION_WPS, "--wps", help="Narrator's spoken words per second."),
+    strict: bool = typer.Option(False, "--strict", help="Exit 1 unless the script passes."),
+) -> None:
+    """Will people keep watching? Hook, a fresh reason to stay, chapter hand-offs, spoken lines, one ask."""
+    if path.is_dir():
+        result = _load_valid(ctx, path)
+        sections = [(s.scene_id, s.narration_text) for s in result.scenes.scenes]
+        title = title if title is not None else result.manifest.title
+    elif path.is_file():
+        text = path.read_text(encoding="utf-8")
+        parts = re.split(r"^##\s+(.+)$", text, flags=re.MULTILINE)
+        sections = [("script", parts[0])] + list(zip(parts[1::2], parts[2::2])) if len(parts) > 1 else [("script", text)]
+        sections = [(sid.strip(), body) for sid, body in sections if body.strip()]
+    else:
+        _fail(f"no such file or folder: {path}")
+    report = check_retention(sections, mode=_mode(mode), title=title or "", words_per_second=wps)
+    typer.echo(format_retention(report))
+    if strict and not report.passed:
+        raise typer.Exit(EXIT_FAILED)
+
+
+@visuals_app.command("pace")
+def visuals_pace(
+    ctx: typer.Context,
+    path: Path = typer.Argument(..., help="Project folder (its compiled timeline) or a finished video"),
+    mode: str = typer.Option(None, "--mode", help="short or long (default: from the length and shape)"),
+    profile: str = typer.Option("master_16x9", "--profile", help="Which compiled timeline: master_16x9 or preview"),
+    strict: bool = typer.Option(False, "--strict", help="Exit 1 if the pace is slow."),
+) -> None:
+    """How often something new appears on screen, and where the picture holds too long."""
+    if path.is_dir():
+        timeline = safe_resolve(path, f"reports/timeline-{profile}.json")
+        if not timeline.is_file():
+            _fail(f"no {timeline.name}; run 'pipeline timeline build {path} --profile {profile}' first")
+        report = pace_from_timeline(timeline, _mode(mode))
+    elif path.is_file():
+        tools = _tools(ctx)
+        report = pace_from_video(tools.ffmpeg, tools.ffprobe, path, _mode(mode))
+    else:
+        _fail(f"no such file or folder: {path}")
+    typer.echo(format_pace(report))
+    if strict and not report.passed:
+        raise typer.Exit(EXIT_FAILED)
+
+
+@qa_app.command("posting")
+def qa_posting(
+    ctx: typer.Context,
+    video: Path = typer.Argument(..., help="The finished video to post"),
+    mode: str = typer.Option(None, "--mode", help="short or long (default: from the shape and length)"),
+) -> None:
+    """Before posting: format, a moving first frame, the voice starting early, no dead air at the end, loudness."""
+    if not video.is_file():
+        _fail(f"no such file: {video}")
+    tools = _tools(ctx)
+    check = judge_posting(measure_posting(tools.ffmpeg, tools.ffprobe, video), _mode(mode))
+    typer.echo(format_posting(check))
+    if not check.passed:
+        raise typer.Exit(EXIT_FAILED)
 
 
 def main() -> None:

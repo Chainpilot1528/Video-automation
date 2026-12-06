@@ -40,6 +40,7 @@ class RenderProfile(Record):
     allow_placeholders: bool
     require_narration: bool
     x264_params: str = ""   # extra encoder tuning, e.g. aq-mode=3 (more bits for dark gradients)
+    theme: Literal["descent", "editorial", "signal", "collage", "vellum", "vellum_light"] = "descent"   # the look: dark canvas, or the brand's warm paper and ink
 
 
 class TimelineLayer(Layer):

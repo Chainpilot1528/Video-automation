@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "events": [
+    {
+      "event_id": "evt-0001",
+      "kind": "script_approved",
+      "by": "Channel owner",
+      "at": "2026-11-19T18:41:39Z",
+      "rationale": "Approved in chat on 2026-11-20 (draft 1), plus retention fixes (100/100) and the VA figure confirmed from the report. Goodhart wording credited to Strathern on screen.",
+      "fingerprint": "e825a6c19b1bee1bd09ccbc50ce33fc692279d566131c0f6c63ccbb24a878fdb",
+      "claim_id": null,
+      "asset_id": null,
+      "qa_check": null
+    }
+  ]
+}

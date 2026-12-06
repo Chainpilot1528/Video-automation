@@ -82,6 +82,17 @@ It warns about near-empty or silent audio, true peak above -1 dBTP, leading sile
 .venv/bin/pipeline narration build projects/my-film --preset sage
 ```
 
+- **`--preset observer`**: curious, composed documentary narration with intellectual warmth.
+  - It's blend A ("The Intellectual Observer") from the 2026-10-26 voice audition, chosen by ear over Reckoner and two other blends.
+  - It's shorthand for `--provider voicebox --voice qwen_custom_voice:Ryan --style observer --humanize --instruct "<curious, composed narrator>"`.
+  - The `observer` style is about half of sage's warmth (mid-low, not forced deep).
+  - The instruction describes qualities only and never names a real narrator.
+  - Same speed as sage: about 10× slower than real time on this Mac.
+
+```bash
+.venv/bin/pipeline narration build projects/my-film --preset observer
+```
+
 - If Voicebox answers `500` or "Broken pipe" for Qwen, its background server may be orphaned from an earlier session. Quit Voicebox, make sure no `voicebox-server` process is left (`pgrep -fl voicebox-server`), then reopen it.
 
 ### Per-scene pacing
@@ -355,3 +366,222 @@ The episode's structure as monumental stone steps, like a temple's stepped base,
 - Watch the master, work through the checklist, then `pipeline qa signoff <project> --by NAME --checklist-done`. The project becomes `publication_ready`. Upload it yourself; nothing is published automatically.
 - Details and thresholds: `docs/EDITORIAL_QA.md`.
 
+## Retention: shorts and full-length videos
+
+The same pattern for both, at two scales. Run these three checks on every new short and full-length video
+(the owner adopted this workflow on 2026-11-08, after reviewing the "viral-video-skills" folder; the checks are
+our own code, written from its ideas).
+
+| Rule | Short | Full-length video |
+|---|---|---|
+| Hook | a number or a name in the first sentence | the title's words heard in the first 30 s |
+| A fresh reason to keep watching (number, turn, question, time jump) | every 8 s or less | every 60 s or less |
+| Chapters | (one section) | each opens with a hook and ends with a line into the next |
+| Something new on screen | a new shot every 3.5 s or less, nothing held over 4 s | every 8 s or less, nothing held over 15 s |
+| Ending | one ask, end on the last word | one ask, then the end screen (up to 20 s) |
+| Writing | spoken lines; no filler, machine-sounding words, "not X but Y", announced twists | the same |
+
+1. **Before recording the narration:** `pipeline script retention <project>` (or a `.txt` script for a short:
+   one spoken line per line, `## chapter` headings optional). It flags lines and says why; the creator decides every
+   change, and the script approval stays the creator's. Passing is 90+ with no FAIL. The pace uses the narrator's
+   ~2.5 words a second (`--wps`). The voice is never sped up to fix pace: trim the words instead.
+2. **Before rendering:** `pipeline timeline build <project>`, then `pipeline visuals pace <project>`. It lists the
+   stretches where the picture holds too long. On a finished video file it counts shot cuts only.
+3. **Before posting:** `pipeline qa posting <video>`. It measures the format, a moving (not black) first frame,
+   when the voice starts, the time after the last word, and loudness, then lists the mute, eyes-closed and stranger
+   tests to do by hand.
+4. **After posting, at 3 days:** note the views and open the retention graph; the line where it drops is the one to
+   fix next time. 50K+ views: make variations of the format. Under 1K twice: drop the format.
+
+
+## The Descent: the levels style (paintings + real clips)
+
+"The Descent" is the house style for long videos from 2026-11-10, modelled on the pattern of a reference video the owner
+chose (a descent through levels of dreaming). It is faceless: no presenter on camera; the cloned voice runs over moving
+pictures the whole way. Pictures are public-domain paintings (image assets) and real clips (video assets, each with its
+licence recorded at intake).
+
+**Script shape** (check it with `pipeline script retention`):
+
+- **Cold open, no title yet.** 10-20 s of mood: one line typed on screen. The core question as on-screen text by about
+  0:40, then the promise ("the deeper you go, the stranger it gets") by about 1:10.
+- **Levels.** The body is 4-7 levels, each deeper and stranger than the last. Every level opens with a level card and
+  ends by pointing at the next one.
+- **Thinkers.** When a person is named, their portrait gets a gold-framed card.
+
+**Templates** (category `descent` in `pipeline templates list`, functions in `templates/bank.py`):
+
+| Template | Use it for |
+|---|---|
+| `descent_open` | the cold open: a moving picture, a light leak, one line typed on |
+| `descent_level` | each level's card: LEVEL N over a big title, the painting turning and sinking away behind |
+| `descent_keyline` | a line that matters, typed on in the middle of a darkened moving picture |
+| `descent_thinker` | a named person: gold-framed portrait sliding in, the name in capitals |
+| `descent_double` | a double exposure: two pictures drifting opposite ways, with a light leak |
+| `descent_burst` | a turning point or level change: a new picture every ~0.2 s, clips and paintings mixed |
+
+Pass `clip=True` (or `(asset_id, "clip")` in a burst) for a real clip; anything else is a painting, filled to the frame
+(`fit: "cover"`) and always moving. Two layer fields make the look: `opacity` (see-through layers for double exposures
+and light leaks) and `fit` (`cover` fills the box and crops the overflow).
+
+**Pace.** A new picture every 5-15 s in the body, with a burst every few minutes at a turning point; `pipeline visuals
+pace` should pass the long-video limits (8 s average, nothing held over 15 s).
+
+**Demo.** `docs/templates/descent-demo.mp4` shows the six templates on real paintings (37 s, no narration).
+
+## The Desk: the editorial brand look (paper, ink, one coral word)
+
+"The Desk" is the brand look of "Why Getting What You Want Never Feels Like Enough" (the 2K master, 2026-11), saved as
+a named style. It is the paper/ink/coral look from the brand bible: warm paper, deep ink, one coral accent (cobalt as
+the second colour in diagrams), set in Space Grotesk, DM Serif Display, Inter and IBM Plex Mono. Like The Descent it is
+faceless and can be told in levels; the difference is the surface. Pictures either fill the frame with a slow push, or
+lie on the desk as prints (white border, soft shadow, slight tilt), labelled in mono and annotated by hand.
+
+**Turn it on** with `"theme": "editorial"` in `project.json` (scenes then dip to paper, not black, and graphic beats sit
+on paper grain). The building blocks are in `templates/editorial.py`; the named templates below wrap them.
+
+**Templates** (category `desk` in `pipeline templates list`, functions in `templates/bank.py`):
+
+| Template | Use it for |
+|---|---|
+| `desk_full` | the everyday beat: a clip or painting full-bleed with a slow push (`crop` frames a detail) |
+| `desk_keyline` | a line that matters on a paper strip over footage |
+| `desk_print` | the cold open: one print on the desk, a mono label above, a caption below |
+| `desk_print_notes` | a print with a tag and short notes beside it (a caveat, an aside) |
+| `desk_compare` | before and after: two prints (Day 1 / Day 400), a hand-drawn loop, notes |
+| `desk_then_now` | two prints with a coral arrow between them, under a headline (a mismatch) |
+| `desk_prints_grid` | up to four prints dropping in a loose 2×2, each labelled as it is named |
+| `desk_level` | a level opener: LEVEL N, the title, every level down the right with this one marked |
+| `desk_map` | the promise: the line on the left, the levels on the right, marked as they're said |
+| `desk_question` | the open question, big, with a mono tag |
+| `desk_thought` | one to three reflective lines in the serif |
+| `desk_name_card` | a living researcher: name and note, never a photo |
+| `desk_curve` | a coral curve drawing on (adaptation, a reference point) |
+| `desk_bars` | two bars: cobalt long, coral short (wanting vs having) |
+| `desk_two_boxes` | two systems side by side, cobalt and coral |
+| `desk_venn` | two overlapping circles |
+| `desk_loop` | steps round a ring (a treadmill, a habit) |
+| `desk_verdicts` | does / doesn't, row by row with crosses and a tick |
+| `desk_cost_rows` | name → how it feels → what it does, row by row |
+| `desk_crowds` | a few dozen dots then, a huge grid now |
+| `desk_stack` | short lines stacked under a tag, one in coral |
+| `desk_columns` | up to three columns of tag + line |
+| `desk_end` | the closing question with a print, held under the end screen |
+
+**Rules of the look.** One coral word per screen. Dry asides stay away from serious lines. Diagrams only where a
+mechanism needs one; everything else is real footage or a painting. Pace as for The Descent (`pipeline visuals pace`).
+
+**Full example.** `projects/evolution-doesnt-care-about-your-happiness/tools/visuals_brand.py` is the whole video built
+in this look. Previews of each template are in `docs/templates/desk_*.mp4` / `.png`.
+
+## Paper & Signal: the Video Editing Bible look
+
+"Paper & Signal" is the look from the Reckoning Self Video Editing Bible (Vol. 01), first used for "Who Do Institutions
+Really Serve?" (2026-11). Its colours are Paper 2 `#F1F1EC`, Ink `#1B1815` and one signal red `#AD2012` (brightened to
+`#C8281A` on Ink). Words that must land are set in Big Shoulders Display; connectors and reflective lines are in Source
+Serif 4 italic (both SIL OFL, bundled in `render/fonts/`).
+
+**Turn it on** with `"theme": "signal"` in `project.json`. Scenes then dip to Ink between plates, and graphic beats sit on paper grain.
+
+**New renderer pieces**, usable from any theme:
+
+| Field / shape | What it does |
+|---|---|
+| `shape: "pen"` + `mark` | The Reckoning Mark: a marker-pen stroke (`underline`, `double`, `circle`, `strike`, `tick`, `bracket`), drawn on with `reveal: "draw"` |
+| `shape: "ledger"` | The Ledger Rule: a thin rule with ticks every 96 px (at 1080p) |
+| `edge: "rounded"` | A window on paper: rounded corners on an image |
+| `look: "grade"` | The bible's base grade on a picture or clip: saturation −15%, blacks lifted to Ink, whites warmed to Paper 2 |
+| `look: "signal"` | The Signal Pass: black and white with only the reds kept (ffmpeg `colorhold`), then the same grade |
+| `text_scale` | Text size relative to its style (Source Stamps, the wordmark) |
+| `color: "paper"` / `"dim"` on text | Light text on Ink cards or dark footage / quieter Ink 60 copy (paper themes) |
+
+**Templates** (category `signal`; previews in `docs/templates/signal_*`, all on one sheet in `signal-sheet.png`):
+
+| Template | Bible module | Use it for |
+|---|---|---|
+| `signal_ident` | M0 | the 2.5 s ident |
+| `signal_card` | M1 | connector words, one huge keyword, the Reckoning Mark |
+| `signal_ink_card` | M2 | heavier lines, Paper on Ink |
+| `signal_plate` | plate title | each chapter: graded footage, PLATE NN, the plate name, a stamp |
+| `signal_window` | M8 | footage in a rounded window, words landing one per beat |
+| `signal_numeral` | M6 | a number counting up, circled, stamped |
+| `signal_word_swap` | M11 | a fixed line with one changing word |
+| `signal_split` | M13 | footage beside an Ink panel, both sides stamped |
+| `signal_limit` | M5 | "The honest part" |
+| `signal_pass` | §7.7 | the drop to black and white with reds kept |
+| `signal_reading_room` | M3 | a still of a room with a screen; `framing` 1 / 1.6 / 2.4 for wide, medium, close |
+| `signal_proof` | M14 | a study's title page tilted, with a highlighter on the key line |
+| `signal_montage` | M4 | a burst of ~1 s shots, one word each |
+| `signal_layers` | M7 | new duties stacked on an old base (a layer diagram) |
+| `signal_bars` | M7 | reported vs found, as bars, with the Pill |
+| `signal_end` | M15 | the closing question, room left for the end screen |
+
+**Circles** (`mark="circle"` on `signal_card`, and on `signal_numeral`) are fitted to the keyword: sized from Big
+Shoulders' real letter widths, centred on the capitals and big enough to clear the word's corners (`_sig_ring` in
+`templates/bank.py`). Very long keywords get a taller loop rather than one that runs off the frame. `signal_reading_room`
+framing is capped at 1.5 by the layer schema.
+
+**Making another video in this style.** "Who Do Institutions Really Serve?" is the reference: copy
+`projects/who-do-institutions-really-serve/tools/` (`build_scenes.py`, `narrate.py`, `visuals_signal.py`) into the new
+project and repoint the paths. Write the script in `script/markup.md`, record the voice (`narrate.py plan` → `clone` →
+`assemble` → `faster` → `import 2 --faster`), then write the beat sheet with `SignalSheet`
+(`templates/signal_sheet.py`): `F` (full-frame picture with a line), `card`, `montage`, `swap`, `ink`, and `beat` for any
+other template, each pinned to the phrase it sits under. Then `visuals pace` and `render preview`.
+
+**Not built yet:** the per-word blur reveal (text rises and fades in phrase by phrase instead), M9 cut-out collages, M10
+text behind a subject, and M12 reverse builds.
+
+
+## The Vellum: layers of the self
+
+"The Vellum" was designed for "You Might Not Be Who You Think You Are" (2026-11). It shows translucent sheets of tracing paper
+stacked on deep indigo `#12142A`, with fine gold line work (`#CDAC62`) and cream type (`#F3EBD8`) in Cormorant Garamond
+(SIL OFL, bundled). Each layer of the self has its own colour: `ochre` (physical), `rose` (astral), `gold` (mental) and
+`sky` (causal).
+
+**Turn it on** with `"theme": "vellum"` in `project.json`. Scenes then dip to indigo, and graphic beats sit on faint light
+grain. **The light Vellum** (`"theme": "vellum_light"`) puts the same templates on warm paper `#F2EDE2`, with white sheets,
+indigo type `#1E2240`, a deeper gold `#9A7A34` and deeper layer colours. Gold-line drawings become gold ink on paper.
+Preview any template in it with `pipeline templates preview NAME --theme vellum_light`; the light sheet is
+`docs/templates/vellum-light-sheet.png`.
+
+**Dropping to dark:** on the light Vellum, `dark=True` on `vellum_chapter`, `vellum_picture`, `vellum_stamp`,
+`vellum_line`, `vellum_end`, `vellum_gallery` or `vellum_word_i` lays an indigo ground and draws every layer in the dark
+palette (`on_dark: true` on a layer does the same for one layer). "You Might Not Be Who You Think You Are" uses it for
+the causal chapter and the closing question: light throughout, then a drop to indigo for the ending.
+
+**See-through colours:** ffmpeg's SVG decoder returns premultiplied colour, so a translucent light fill used to land as
+grey. Vellum themes convert their shapes back to straight alpha (`svg_to_png_command(..., straight=True)`). Older themes
+are left as approved.
+
+**Renderer pieces**, usable from any theme:
+
+| Field / shape | What it does |
+|---|---|
+| `shape: "sheet"` | A sheet of vellum: a see-through fill in the layer's colour, a gold edge, and a shadow only outside it |
+| `peel` on a sheet | Folds the top-right corner back (a fraction of the shorter side, e.g. 0.22) |
+| `shape: "oval"` | A ring of a diagram: an ellipse filling its box, faintly filled and outlined |
+| `color: "ochre" / "rose" / "sky"` | The layer colours (with `gold`). On vellum text, a colour sets the whole line, or only the `highlight` |
+| `look: "duotone"` | Archive stills printed in two inks: indigo shadows and cream lights |
+| `look: "night"` | Footage cooled and quietened: blacks lifted to indigo, whites to cream |
+| `look: "goldline"` | A black-on-white drawing (Cajal, a diagram) turned to gold lines on indigo |
+
+**Templates** (category `vellum`; previews in `docs/templates/vellum_*`, all on one sheet in `vellum-sheet.png`):
+
+| Template | Use it for |
+|---|---|
+| `vellum_ident` | the 2.5 s ident |
+| `vellum_word_i` | sheets stacking one per spoken line, then the gold **I** (the cold open) |
+| `vellum_rings` | a layered model as nested rings, each named in its colour and glossed on the right (Vehicles of the Soul, the koshas) |
+| `vellum_peel` | a picture on a tinted sheet whose corner folds back to show the next layer underneath |
+| `vellum_chapter` | a layer's title card: number, name in its colour, its verb |
+| `vellum_picture` | one picture or clip, full frame or on a sheet, with a line in the italic |
+| `vellum_gallery` | two or three captioned pictures on one sheet, then a two-line thought |
+| `vellum_lists` | a picture with two word lists (concrete / abstract) |
+| `vellum_tabs` | a line drawing in gold beside a stack of named tabs |
+| `vellum_stamp` | a reflective line, then the boxed stamp **TRADITION, NOT EVIDENCE** |
+| `vellum_line` | the small gold I beside a line: turns and hand-offs |
+| `vellum_rubber_hand` | the rubber hand illusion as a diagram (hidden hand, screen, rubber hand, brush) |
+| `vellum_end` | the four coloured sheets stacked, the closing question, room for the end screen |
+
+**Honesty rule:** any claim that comes from a tradition rather than from evidence gets the stamp, or a spoken caveat.

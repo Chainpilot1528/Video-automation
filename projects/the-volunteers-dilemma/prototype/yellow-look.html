@@ -1,0 +1,99 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Yellow look mockups</title>
+<!-- "Everyone Wants It Done" in the Reckoning Self yellow / red / black collage look (same palette and fonts as
+     Assets/thumbnails/collage.html). Open as yellow-look.html?f=thumb | plate | dots | grid | chat.
+     Photo: Crowd on Wall Street before Trinity Church, New York (Library of Congress, public domain, via Wikimedia Commons). -->
+<style>
+@font-face{font-family:Shoulders;src:url("../../../src/reckoning_pipeline/render/fonts/BigShouldersDisplay[wght].ttf");font-weight:100 900}
+@font-face{font-family:Inter;src:url("../../../src/reckoning_pipeline/render/fonts/Inter[opsz,wght].ttf");font-weight:100 900}
+@font-face{font-family:Plex;src:url("../../../src/reckoning_pipeline/render/fonts/IBMPlexMono-Medium.ttf")}
+:root{--bg:#F4C20D;--hot:#E2261C;--ink:#111;--paper:#F3EBDD}
+html,body{margin:0;width:1280px;height:720px;overflow:hidden;background:var(--bg);font-family:Inter;position:relative}
+.grain{position:absolute;inset:0;background:radial-gradient(circle,rgba(0,0,0,.10) 1px,transparent 1.4px) 0 0/7px 7px;pointer-events:none}
+.abs{position:absolute}
+.ht{filter:grayscale(1) contrast(1.55) brightness(1.08)}
+.dots{position:absolute;inset:0;mix-blend-mode:multiply;background:radial-gradient(circle,rgba(0,0,0,.55) 1.1px,transparent 1.7px) 0 0/5px 5px}
+.photo{overflow:hidden;box-shadow:8px 10px 0 rgba(0,0,0,.85)}
+.photo .img{position:absolute;inset:0;background:url("../../../Assets/thumbnails/img/loc-wall-street-crowd.jpg") no-repeat}
+.torn{clip-path:polygon(1% 3%,22% 0,48% 3%,74% 0,99% 3%,100% 30%,98% 58%,100% 86%,97% 100%,64% 97%,36% 100%,6% 97%,0 70%,2% 40%)}
+.ring{border:9px solid var(--hot);border-radius:50%;box-shadow:0 0 0 3px var(--ink)}
+.brand{left:56px;top:44px;font-weight:700;font-size:21px;background:var(--ink);color:var(--bg);padding:7px 16px;border-radius:30px}
+.title{font-family:Shoulders;font-weight:900;color:var(--ink);line-height:.8;letter-spacing:-2px;text-transform:uppercase}
+.red{display:inline-block;background:var(--hot);color:var(--paper);padding:10px 18px 0 14px;transform:rotate(-2deg)}
+.sub{font-family:Shoulders;font-weight:800;text-transform:uppercase;color:var(--paper);background:var(--ink);line-height:1}
+.sub b{color:var(--hot)}
+.tag{font-family:Shoulders;font-weight:800;font-size:40px;letter-spacing:2px;background:var(--ink);color:var(--bg);padding:2px 14px 0;line-height:1.05;white-space:nowrap}
+.mono{font-family:Plex;color:var(--ink);letter-spacing:1px}
+.list span{display:block}.list span::before{content:"— "}
+.phone{background:var(--paper);border:10px solid #0c0c0c;border-radius:34px;box-shadow:8px 10px 0 rgba(0,0,0,.85);overflow:hidden}
+.bub{font:600 19px Inter;padding:9px 14px;border-radius:18px;margin:8px 12px;width:fit-content;max-width:75%}
+.l{background:#fff;color:var(--ink)}.r{background:var(--ink);color:var(--paper);margin-left:auto}
+.dot{position:absolute;width:64px;height:64px;border-radius:50%;background:var(--ink)}
+.cell{position:absolute;width:250px;height:170px;display:flex;align-items:center;justify-content:center;font-family:Shoulders;font-weight:900;font-size:92px}
+</style></head>
+<body>
+<script>
+const f = new URLSearchParams(location.search).get('f') || 'thumb';
+const el = (cls, html = '', st = {}) => { const d = document.createElement('div'); d.className = 'abs ' + cls; d.innerHTML = html; Object.assign(d.style, st); document.body.appendChild(d); return d; };
+const px = o => Object.fromEntries(Object.entries(o).map(([k, v]) => [k, typeof v === 'number' ? v + 'px' : v]));
+// halftone crop of the crowd photo (2000 x 1601 source): {x,y,w} in source pixels into a box
+function crowd(box, c, cls = 'torn', rot = 0) {
+  const [x, y, w, h] = box, s = w / c.w;
+  const d = el('photo ' + cls, '<div class="img ht"></div><div class="dots"></div>', px({left: x, top: y, width: w, height: h, transform: `rotate(${rot}deg)`}));
+  Object.assign(d.firstChild.style, {backgroundSize: `${2000 * s}px auto`, backgroundPosition: `${-c.x * s}px ${-c.y * s}px`});
+  return s;
+}
+function phone(x, y, w, h, rot, n) {
+  const msgs = [['l', 'yes!!'], ['r', 'so in'], ['l', 'whoever books, I\'m there'], ['l', '👍'], ['r', '👍'], ['l', '👍👍']].slice(0, n);
+  el('phone', msgs.map(([s, t]) => `<div class="bub ${s}">${t}</div>`).join('') +
+     '<div class="mono" style="position:absolute;bottom:0;left:0;right:0;background:var(--ink);color:var(--bg);font-size:14px;padding:10px 12px;white-space:nowrap">47 msgs · 9 👍 · <b style="color:var(--hot)">0 bookings</b></div>',
+     px({left: x, top: y, width: w, height: h, transform: `rotate(${rot}deg)`, paddingTop: 14, boxSizing: 'border-box'}));
+}
+
+if (f === 'thumb') {
+  el('', '', px({left: 700, top: 30, width: 600, height: 600, borderRadius: '50%', background: 'var(--hot)'}));
+  el('', '', px({left: 660, top: 520, width: 640, height: 220, background: 'var(--ink)'}));
+  const s = crowd([640, 70, 600, 400], {x: 560, y: 700, w: 1020}, 'torn', -2);
+  // the one man looking at the camera (source ~1050, 1215)
+  el('ring', '', px({left: 640 + (1050 - 560) * s - 62, top: 70 + (1215 - 700) * s - 75, width: 124, height: 140}));
+  el('tag', 'EVERYONE WAITS', px({left: 676, top: 40, transform: 'rotate(-3deg)'}));
+  el('tag', 'THE ONE?', px({left: 640 + (1050 - 560) * s + 70, top: 70 + (1215 - 700) * s - 30, transform: 'rotate(3deg)', background: 'var(--hot)', color: 'var(--paper)'}));
+  phone(1060, 470, 200, 240, 6, 3);
+  el('brand', 'Reckoning Self');
+  el('title', 'Nobody<br><span class="red">moves</span>', px({left: 50, top: 110, fontSize: 196}));
+  el('sub', 'Everyone wants it done. <b>Nobody</b> wants to do it.', px({left: 56, top: 540, width: 560, fontSize: 54, padding: '14px 20px 8px'}));
+}
+
+if (f === 'plate') {   // chapter title card
+  crowd([0, 0, 1280, 720], {x: 100, y: 300, w: 1800}, '', 0);
+  el('', '', px({left: 0, top: 0, width: 1280, height: 720, background: 'rgba(244,194,13,.55)', mixBlendMode: 'multiply'}));
+  el('mono', 'CHAPTER 01', px({left: 80, top: 330, fontSize: 24, background: 'var(--paper)', padding: '4px 10px'}));
+  el('sub', 'The volunteer\'s', px({left: 74, top: 380, fontSize: 110, padding: '14px 22px 4px'}));
+  el('title', '<span class="red">dilemma</span>', px({left: 80, top: 505, fontSize: 150}));
+}
+
+if (f === 'dots') {    // the recurring device: ten dots, one steps out
+  for (let i = 0; i < 10; i++) el('dot', '', px({left: 150 + i * 102, top: i === 6 ? 250 : 330, background: i === 6 ? 'var(--hot)' : 'var(--ink)', boxShadow: i === 6 ? '0 0 0 6px var(--ink)' : 'none'}));
+  el('mono', '↑ pays the cost', px({left: 735, top: 190, fontSize: 22}));
+  el('title', 'It only<br>takes <span class="red">one</span>', px({left: 90, top: 470, fontSize: 104}));
+  el('sub', 'everyone else <b>waits</b>', px({left: 760, top: 560, fontSize: 46, padding: '12px 18px 6px'}));
+}
+
+if (f === 'grid') {    // the maths of waiting
+  const X = 720, Y = 170;
+  [['7 · 7', 0, 0, 'var(--paper)', 'var(--ink)'], ['7 · 10', 1, 0, 'var(--ink)', 'var(--bg)'], ['10 · 7', 0, 1, 'var(--ink)', 'var(--bg)'], ['−8 · −8', 1, 1, 'var(--hot)', 'var(--paper)']]
+    .forEach(([t, c, r, bg, fg]) => el('cell', t, px({left: X + c * 262, top: Y + r * 182, background: bg, color: fg, fontSize: t.length > 6 ? 76 : 92, boxShadow: '6px 8px 0 rgba(0,0,0,.85)'})));
+  el('mono', 'THEY ACT &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; THEY WAIT', px({left: X + 70, top: Y - 40, fontSize: 20}));
+  el('mono', 'YOU ACT', px({left: X - 120, top: Y + 70, fontSize: 20}));
+  el('mono', 'YOU WAIT', px({left: X - 130, top: Y + 252, fontSize: 20}));
+  el('title', 'Act<br>or <span class="red">wait?</span>', px({left: 70, top: 150, fontSize: 130}));
+  el('mono', 'illustrative points', px({left: X + 330, top: Y + 380, fontSize: 18, border: '2px solid var(--ink)', padding: '4px 10px', transform: 'rotate(-3deg)'}));
+}
+
+if (f === 'chat') {    // chapter 01 opener
+  phone(760, 60, 330, 600, 4, 6);
+  el('title', '47 messages<br>9 thumbs<br><span class="red">0 bookings</span>', px({left: 70, top: 170, fontSize: 112}));
+}
+el('grain');
+</script>
+</body></html>

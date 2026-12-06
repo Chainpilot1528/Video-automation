@@ -65,18 +65,30 @@ class Layer(Record):
     an element slide into place at a given moment.
     """
 
-    kind: Literal["image", "text", "shape"]
-    asset_id: Identifier | None = None          # image layers
+    kind: Literal["image", "text", "shape", "video"]
+    asset_id: Identifier | None = None          # image and video layers (video: footage that plays inside the box)
     text: str = ""                              # text layers
-    text_style: Literal["quote", "label", "caption", "heading", "statement", "title", "chapter"] = "label"
+    text_style: Literal["quote", "label", "caption", "heading", "statement", "title", "chapter", "bold"] = "label"
     # quote: italic, from a ledger quotation · label: spaced capitals · caption: small, dim
     # heading: large upright figures and titles · statement: a spoken key line, upright, mid-size
     # title: a chapter title card, large spaced capitals with a warm glow · chapter: a level name on the map
+    # bold: a punchy sans-serif line, for text over footage
     align: Literal["center", "left"] = "center"    # text: centred in its box, or set from its left edge
     highlight: str = ""                         # part of ``text`` drawn in the accent colour
     reveal: Literal["fade", "words", "draw"] = "fade"   # words: phrase by phrase as read · draw: lines draw on
-    shape: Literal["circle", "ring", "line", "arrow", "person", "glow", "stars", "shade"] | None = None   # shape layers
-    color: Literal["ink", "dim", "accent", "stone"] = "ink"     # shape colour (stone: a muted grey-brown fill)
+    shape: Literal["circle", "ring", "line", "arrow", "person", "glow", "stars", "shade",
+                   "curve", "bars", "crowd", "icon", "block", "frame", "scrim", "dotgrid",
+                   "firewall", "silhouette", "scribble", "grain", "shadowbox", "marker", "pen", "ledger",
+                   "sheet", "oval"] | None = None   # shape layers
+    # scribble: a hand-drawn loop around something · grain: a faint paper texture over the whole box ·
+    # shadowbox: the soft shadow under a print · marker: a highlighter stroke under a line of text (editorial theme) ·
+    # pen: the Reckoning Mark, a marker-pen stroke (see ``mark``) · ledger: the Ledger Rule, a thin rule with ticks (signal)
+    # sheet: a see-through sheet of vellum with a gold edge (``peel`` folds its corner) · oval: a ring of a diagram (vellum)
+    color: Literal["ink", "dim", "accent", "stone", "shadow", "gold", "cobalt", "yellow", "paper", "mist",
+                   "ochre", "rose", "sky", "night"] = "ink"
+    # shape colour (stone: a muted grey-brown fill · shadow: near-black, for silhouettes on the firelit wall)
+    # cobalt / yellow / paper / mist: the editorial palette's science blue, label yellow, card white and pale divider
+    # ochre / rose / gold / sky: The Vellum's four layers of the self (physical, astral, mental, causal) · night: indigo
     flip: bool = False                          # arrows point left (and draw from the right); figures face left
     enter: Literal["auto", "none", "rise", "settle", "slide_left", "slide_right"] = "auto"
     # how the layer arrives · auto: text rises into place, shapes settle, images keep a slow eased push
@@ -95,18 +107,44 @@ class Layer(Record):
     zoom_to: float = Field(default=1.0, ge=0.25, le=4.0)
     pulse: float = Field(default=0.0, ge=0, le=20)   # seconds per slow brighten-and-dim cycle (0 = steady)
     seed: int = 0                               # stars: which star pattern; pulse: phase
-    edge: Literal["none", "feather", "oval", "circle"] = "none"
+    points: list[tuple[float, float]] = Field(default_factory=list)  # curve: (x, y) in 0-1 of the box, y up
+    values: list[float] = Field(default_factory=list)   # bars: heights, scaled so the largest fills the box
+    grid: tuple[int, int] | None = None         # crowd: (columns, rows) of small figures
+    marked: list[int] = Field(default_factory=list)     # bars/crowd/dotgrid: indices drawn in the accent / filled
+    icon: Literal["bars", "door", "clock", "loop", "dots", "die", "network", "worker", "plant", "umbrella", "gauge",
+                  "landscape", "target", "trend", "megaphone", "key", "compass", "bulb", "scale", "seal",
+                  "bomber", "pan", "boulder", "pusher", "flag", "dial", "needle", "gate", "doorclosed",
+                  "head", "check", "cross", "prisoner", "flame", "phone", "post", "heart", "link"] | None = None
+    figure: Literal["figure", "figure_phone", "crowd", "heart", "phone", "prisoners", "chain", "head", "family"] | None = None
+    # silhouette: which soft shadow shape to cast on the firelit wall
+    rotate_from: float = Field(default=0.0, ge=-3600, le=3600)   # degrees, clockwise; turns over the motion window
+    rotate_to: float = Field(default=0.0, ge=-3600, le=3600)
+    glow: bool = False                          # a soft halo (accent text highlights, accent shapes)
+    dashed: bool = False                        # ring: a dashed outline
+    only_marked: bool = False                   # crowd/dotgrid: draw only the marked items (the rest are left out)
+    edge: Literal["none", "feather", "oval", "circle", "rounded"] = "none"   # rounded: 24 px corners at 1080p (a window)
+    mark: Literal["underline", "double", "circle", "strike", "tick", "bracket"] = "underline"   # pen: which stroke
+    look: Literal["none", "grade", "signal", "halftone", "duotone", "night", "goldline"] = "none"
+    # images/footage: the base grade, the Signal Pass (B&W, reds kept), or The Vellum's duotone (stills), night (footage)
+    # and goldline (a black-on-white drawing as gold lines on indigo)
+    peel: float = Field(default=0.0, ge=0, le=0.5)   # sheet: the folded-back corner, fraction of the shorter side
+    on_dark: bool = False   # light Vellum: draw this layer in the dark palette (a beat that drops to indigo)
     feather: float = Field(default=0.09, gt=0, le=0.5)  # feathered/oval edge width, fraction of the shorter side
     ring: bool = False                          # oval/circle: a thin brass ring around the portrait (a medallion)
     crop: tuple[float, float, float, float] | None = None  # (left, top, right, bottom) fractions of the source
     motion_start: float | None = Field(default=None, ge=0)   # drift/zoom window (default: the layer's lifetime)
     motion_end: float | None = Field(default=None, gt=0)
     motion_ease: bool = False                   # ease in and out (smoothstep) instead of linear
+    opacity: float = Field(default=1.0, gt=0, le=1)   # see-through layers: double exposures, light leaks
+    fit: Literal["contain", "cover"] = "contain"
+    border: bool = False                        # images/footage: a white print border (a photo on the desk)
+    text_scale: float = Field(default=1.0, ge=0.3, le=3.0)   # text: size relative to its style (stamps, wordmark)
+    card: bool = False                          # text: set on a paper strip, so it reads over footage  # images: fit inside the box, or fill it and crop the overflow
 
     @model_validator(mode="after")
     def _rules(self) -> "Layer":
-        if self.kind == "image" and not self.asset_id:
-            raise ValueError("image layers need an asset_id")
+        if self.kind in ("image", "video") and not self.asset_id:
+            raise ValueError(f"{self.kind} layers need an asset_id")
         if self.kind == "text":
             if not self.text.strip():
                 raise ValueError("text layers need text")
@@ -125,8 +163,21 @@ class Layer(Record):
             raise ValueError("shape is only for shape layers")
         if self.reveal == "words" and self.kind != "text":
             raise ValueError("reveal 'words' is for text layers")
-        if self.reveal == "draw" and self.shape not in ("line", "arrow"):
-            raise ValueError("reveal 'draw' is for line and arrow shapes")
+        if self.reveal == "draw" and self.shape not in ("line", "arrow", "curve", "bars", "icon", "block", "frame", "scribble", "marker",
+                                                        "pen", "ledger"):
+            raise ValueError("reveal 'draw' is for line, arrow, curve, bars, icon, block and frame shapes")
+        if self.shape == "icon" and self.icon is None:
+            raise ValueError("icon shapes need an icon name")
+        if self.shape == "silhouette" and self.figure is None:
+            raise ValueError("silhouette shapes need a figure name")
+        if self.shape == "curve" and len(self.points) < 2:
+            raise ValueError("curve shapes need at least two points")
+        if self.shape == "bars" and not self.values:
+            raise ValueError("bars shapes need values")
+        if self.shape == "bars" and any(v < 0 for v in self.values):
+            raise ValueError("bars start at zero; negative values need a different chart")
+        if self.shape in ("crowd", "dotgrid") and self.grid is None:
+            raise ValueError(f"{self.shape} shapes need a grid (columns, rows)")
         if self.motion_start is not None and self.motion_end is not None and self.motion_end <= self.motion_start:
             raise ValueError("motion_end must be after motion_start")
         if self.ring and (self.kind != "image" or self.edge not in ("oval", "circle")):
@@ -252,7 +303,7 @@ class VisualBeat(Record):
             raise ValueError("unresolved beats (no asset_ids) must state their requirements")
         if self.is_composition:
             images = list(dict.fromkeys([*(self.chapter_map.image_ids() if self.chapter_map else []),
-                                         *(layer.asset_id for layer in self.layers if layer.kind == "image")]))
+                                         *(layer.asset_id for layer in self.layers if layer.kind in ("image", "video"))]))
             if sorted(images) != sorted(self.asset_ids):
                 raise ValueError("a composition's asset_ids must list exactly the assets its image layers "
                                  "(and chapter map) use")

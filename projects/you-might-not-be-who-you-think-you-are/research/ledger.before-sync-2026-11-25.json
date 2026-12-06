@@ -1,0 +1,356 @@
+{
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "source_id": "src-essay",
+      "title": "You Might Not Be Who You Think You Are",
+      "authors": [
+        "Reckoning Self"
+      ],
+      "publisher": "Reckoning Self (Substack)",
+      "url": "https://reckoningself.substack.com/p/you-might-not-be-who-you-think-you",
+      "archive_id": null,
+      "identifier": null,
+      "published_date": "2026-11-19",
+      "accessed_date": "2026-11-22",
+      "source_type": "website",
+      "classification": "tertiary",
+      "supported_claim_ids": [],
+      "excerpts": [],
+      "reliability_notes": "",
+      "verification_status": "unchecked",
+      "citation_text": "",
+      "usage_notes": "The channel's own essay; the script is a spoken adaptation."
+    },
+    {
+      "source_id": "src-jinarajadasa-1921",
+      "title": "First Principles of Theosophy",
+      "authors": [
+        "C. Jinarajadasa"
+      ],
+      "publisher": "Theosophical Publishing House, Adyar",
+      "url": "https://archive.org/details/dli.ernet.237113",
+      "archive_id": null,
+      "identifier": "archive.org: dli.ernet.237113 (1928 printing)",
+      "published_date": "1921-01-01",
+      "accessed_date": "2026-11-22",
+      "source_type": "book",
+      "classification": "primary",
+      "supported_claim_ids": [],
+      "excerpts": [],
+      "reliability_notes": "",
+      "verification_status": "checked",
+      "citation_text": "",
+      "usage_notes": "Checked 2026-11-22 in the archive.org text of the 1928 (4th) edition: Fig. 28 'The Vehicles of the Soul' labels PHYSICAL BODY 'to act with' (sensorial reactions, actions), ASTRAL BODY 'to feel with' (emotions, desires), MENTAL BODY 'to think with' (concrete thoughts / ideas), and CAUSAL BODY on the higher mental plane 'to evolve with' (ideals, abstract thoughts). Preface signed June 1921. The preface says: 'None of my diagrams are copyright, and they can be reprinted as they are, or modified as deemed best, by anyone.'"
+    },
+    {
+      "source_id": "src-wiki-jinarajadasa",
+      "title": "Curuppumullage Jinarajadasa",
+      "authors": [
+        "Wikipedia contributors"
+      ],
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/C._Jinarajadasa",
+      "archive_id": null,
+      "identifier": null,
+      "published_date": null,
+      "accessed_date": "2026-11-22",
+      "source_type": "website",
+      "classification": "tertiary",
+      "supported_claim_ids": [],
+      "excerpts": [],
+      "reliability_notes": "",
+      "verification_status": "unchecked",
+      "citation_text": "",
+      "usage_notes": "Born Ceylon 1875, died 1953; fourth president of the Theosophical Society (from 1945/46 until his death)."
+    },
+    {
+      "source_id": "src-taittiriya",
+      "title": "Taittiriya Upanishad, Brahmananda Valli (the five koshas)",
+      "authors": [],
+      "publisher": "Vedic text; e.g. tr. Swami Gambhirananda, Eight Upanishads, Advaita Ashrama",
+      "url": null,
+      "archive_id": null,
+      "identifier": "Taittiriya Upanishad 2.1-2.5",
+      "published_date": null,
+      "accessed_date": "2026-11-22",
+      "source_type": "book",
+      "classification": "primary",
+      "supported_claim_ids": [],
+      "excerpts": [],
+      "reliability_notes": "",
+      "verification_status": "unchecked",
+      "citation_text": "",
+      "usage_notes": "Annamaya, pranamaya, manomaya, vijnanamaya, anandamaya."
+    },
+    {
+      "source_id": "src-dary-lopez-2023",
+      "title": "Understanding the neural bases of bodily self-consciousness: recent achievements and main challenges",
+      "authors": [
+        "Zoé Dary",
+        "Christophe Lopez"
+      ],
+      "publisher": "Frontiers in Integrative Neuroscience",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37404707/",
+      "archive_id": null,
+      "identifier": "PMID 37404707",
+      "published_date": "2023-06-19",
+      "accessed_date": "2026-11-22",
+      "source_type": "journal_article",
+      "classification": "secondary",
+      "supported_claim_ids": [],
+      "excerpts": [],
+      "reliability_notes": "",
+      "verification_status": "checked",
+      "citation_text": "",
+      "usage_notes": "Abstract: BSC relies on self-location, body ownership, agency and first-person perspective, and multisensory integration; reviews the contribution of interoceptive signals."
+    },
+    {
+      "source_id": "src-botvinick-1998",
+      "title": "Rubber hands 'feel' touch that eyes see",
+      "authors": [
+        "Matthew Botvinick",
+        "Jonathan Cohen"
+      ],
+      "publisher": "Nature 391, 756",
+      "url": "https://doi.org/10.1038/35784",
+      "archive_id": null,
+      "identifier": "doi:10.1038/35784",
+      "published_date": "1998-02-19",
+      "accessed_date": "2026-11-22",
+      "source_type": "journal_article",
+      "classification": "primary",
+      "supported_claim_ids": [],
+      "excerpts": [],
+      "reliability_notes": "",
+      "verification_status": "unchecked",
+      "citation_text": "",
+      "usage_notes": "The original rubber hand illusion."
+    },
+    {
+      "source_id": "src-spalding-2005",
+      "title": "Retrospective birth dating of cells in humans",
+      "authors": [
+        "Kirsty L. Spalding",
+        "Ratan D. Bhardwaj",
+        "Bruce A. Buchholz",
+        "Henrik Druid",
+        "Jonas Frisén"
+      ],
+      "publisher": "Cell 122(1), 133-143",
+      "url": "https://doi.org/10.1016/j.cell.2005.04.028",
+      "archive_id": null,
+      "identifier": "doi:10.1016/j.cell.2005.04.028",
+      "published_date": "2005-07-15",
+      "accessed_date": "2026-11-22",
+      "source_type": "journal_article",
+      "classification": "primary",
+      "supported_claim_ids": [],
+      "excerpts": [],
+      "reliability_notes": "",
+      "verification_status": "unchecked",
+      "citation_text": "",
+      "usage_notes": "Many cell types turn over in adulthood; some (e.g. most cortical neurons) do not, hence 'many', not 'all'."
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "c-cells-replaced",
+      "text": "Many of the body's cells are replaced over a lifetime.",
+      "claim_type": "factual",
+      "importance": "supporting",
+      "source_ids": [
+        "src-spalding-2005"
+      ],
+      "verification_status": "verified",
+      "caveats": [
+        "Not all cells: most neurons are kept for life."
+      ],
+      "counter_evidence": [],
+      "reviewer": "Channel owner",
+      "review_date": "2026-11-22",
+      "review_notes": "2026-11-22 Channel owner: Approved by the channel owner in chat on 2026-11-22 after Claude's source check.",
+      "evidence_basis": [],
+      "origin": "human"
+    },
+    {
+      "claim_id": "c-diagram-1921",
+      "text": "The diagram 'The Vehicles of the Soul' comes from First Principles of Theosophy (1921) by C. Jinarajadasa.",
+      "claim_type": "historical",
+      "importance": "critical",
+      "source_ids": [
+        "src-jinarajadasa-1921",
+        "src-essay"
+      ],
+      "verification_status": "verified",
+      "caveats": [],
+      "counter_evidence": [],
+      "reviewer": "Channel owner",
+      "review_date": "2026-11-22",
+      "review_notes": "2026-11-22 Channel owner: Approved by the channel owner in chat on 2026-11-22 after Claude's source check. Checked against Fig. 28 and its text in the 1928 edition on archive.org.",
+      "evidence_basis": [],
+      "origin": "human"
+    },
+    {
+      "claim_id": "c-jinarajadasa-bio",
+      "text": "Jinarajadasa was a Theosophist from Ceylon (now Sri Lanka) who later became president of the Theosophical Society.",
+      "claim_type": "historical",
+      "importance": "supporting",
+      "source_ids": [
+        "src-wiki-jinarajadasa"
+      ],
+      "verification_status": "verified",
+      "caveats": [],
+      "counter_evidence": [],
+      "reviewer": "Channel owner",
+      "review_date": "2026-11-22",
+      "review_notes": "2026-11-22 Channel owner: Approved by the channel owner in chat on 2026-11-22 after Claude's source check.",
+      "evidence_basis": [],
+      "origin": "human"
+    },
+    {
+      "claim_id": "c-four-vehicles",
+      "text": "The diagram describes four vehicles: physical (to act with), astral (to feel with), mental (to think with) and causal (to evolve with).",
+      "claim_type": "factual",
+      "importance": "critical",
+      "source_ids": [
+        "src-jinarajadasa-1921",
+        "src-essay"
+      ],
+      "verification_status": "verified",
+      "caveats": [],
+      "counter_evidence": [],
+      "reviewer": "Channel owner",
+      "review_date": "2026-11-22",
+      "review_notes": "2026-11-22 Channel owner: Approved by the channel owner in chat on 2026-11-22 after Claude's source check. Checked against Fig. 28 and its text in the 1928 edition on archive.org.",
+      "evidence_basis": [],
+      "origin": "human"
+    },
+    {
+      "claim_id": "c-mental-split",
+      "text": "The diagram divides the mental body into lower (concrete thoughts) and higher (abstract thoughts and ideals).",
+      "claim_type": "factual",
+      "importance": "supporting",
+      "source_ids": [
+        "src-jinarajadasa-1921",
+        "src-essay"
+      ],
+      "verification_status": "verified",
+      "caveats": [],
+      "counter_evidence": [],
+      "reviewer": "Channel owner",
+      "review_date": "2026-11-22",
+      "review_notes": "2026-11-22 Channel owner: Approved by the channel owner in chat on 2026-11-22 after Claude's source check. Checked against Fig. 28 and its text in the 1928 edition on archive.org.",
+      "evidence_basis": [],
+      "origin": "human"
+    },
+    {
+      "claim_id": "c-causal-reincarnation",
+      "text": "In Theosophy the causal body keeps the qualities developed across successive lives; the doctrine is tied to reincarnation.",
+      "claim_type": "factual",
+      "importance": "supporting",
+      "source_ids": [
+        "src-jinarajadasa-1921",
+        "src-essay"
+      ],
+      "verification_status": "verified",
+      "caveats": [
+        "A claim within the tradition; no scientific evidence (said on screen)."
+      ],
+      "counter_evidence": [],
+      "reviewer": "Channel owner",
+      "review_date": "2026-11-22",
+      "review_notes": "2026-11-22 Channel owner: Approved by the channel owner in chat on 2026-11-22 after Claude's source check. Checked against Fig. 28 and its text in the 1928 edition on archive.org.",
+      "evidence_basis": [],
+      "origin": "human"
+    },
+    {
+      "claim_id": "c-koshas",
+      "text": "The Taittiriya Upanishad describes five koshas: physical (food), vital (breath), mental, discernment and bliss.",
+      "claim_type": "factual",
+      "importance": "critical",
+      "source_ids": [
+        "src-taittiriya",
+        "src-essay"
+      ],
+      "verification_status": "verified",
+      "caveats": [],
+      "counter_evidence": [],
+      "reviewer": "Channel owner",
+      "review_date": "2026-11-22",
+      "review_notes": "2026-11-22 Channel owner: Approved by the channel owner in chat on 2026-11-22 after Claude's source check.",
+      "evidence_basis": [],
+      "origin": "human"
+    },
+    {
+      "claim_id": "c-advaita-atman",
+      "text": "In Advaita Vedanta the koshas are coverings, and the Self (Atman) is not any one of them.",
+      "claim_type": "interpretive",
+      "importance": "supporting",
+      "source_ids": [
+        "src-taittiriya",
+        "src-essay"
+      ],
+      "verification_status": "verified",
+      "caveats": [],
+      "counter_evidence": [],
+      "reviewer": "Channel owner",
+      "review_date": "2026-11-22",
+      "review_notes": "2026-11-22 Channel owner: Approved by the channel owner in chat on 2026-11-22 after Claude's source check.",
+      "evidence_basis": [],
+      "origin": "human"
+    },
+    {
+      "claim_id": "c-bsc-components",
+      "text": "Research on bodily self-consciousness describes body ownership, self-location, agency and first-person perspective.",
+      "claim_type": "factual",
+      "importance": "critical",
+      "source_ids": [
+        "src-dary-lopez-2023"
+      ],
+      "verification_status": "verified",
+      "caveats": [],
+      "counter_evidence": [],
+      "reviewer": "Channel owner",
+      "review_date": "2026-11-22",
+      "review_notes": "2026-11-22 Channel owner: Approved by the channel owner in chat on 2026-11-22 after Claude's source check.",
+      "evidence_basis": [],
+      "origin": "human"
+    },
+    {
+      "claim_id": "c-rubber-hand",
+      "text": "In the rubber hand illusion, synchronous stroking of a visible rubber hand and the hidden real hand leads some people to feel the rubber hand as their own.",
+      "claim_type": "factual",
+      "importance": "critical",
+      "source_ids": [
+        "src-botvinick-1998",
+        "src-dary-lopez-2023"
+      ],
+      "verification_status": "verified",
+      "caveats": [],
+      "counter_evidence": [],
+      "reviewer": "Channel owner",
+      "review_date": "2026-11-22",
+      "review_notes": "2026-11-22 Channel owner: Approved by the channel owner in chat on 2026-11-22 after Claude's source check.",
+      "evidence_basis": [],
+      "origin": "human"
+    },
+    {
+      "claim_id": "c-interoception",
+      "text": "Interoception (sensing heartbeat, breathing, hunger) contributes to emotion and bodily self-consciousness.",
+      "claim_type": "factual",
+      "importance": "supporting",
+      "source_ids": [
+        "src-dary-lopez-2023"
+      ],
+      "verification_status": "verified",
+      "caveats": [],
+      "counter_evidence": [],
+      "reviewer": "Channel owner",
+      "review_date": "2026-11-22",
+      "review_notes": "2026-11-22 Channel owner: Approved by the channel owner in chat on 2026-11-22 after Claude's source check.",
+      "evidence_basis": [],
+      "origin": "human"
+    }
+  ]
+}

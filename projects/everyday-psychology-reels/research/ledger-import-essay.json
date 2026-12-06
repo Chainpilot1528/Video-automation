@@ -1,0 +1,203 @@
+{
+ "sources": [
+  {
+   "source_id": "src-essay-ymnb",
+   "title": "You Might Not Be Who You Think You Are",
+   "authors": [
+    "Reckoning Self"
+   ],
+   "publisher": "Reckoning Self (Substack)",
+   "identifier": null,
+   "url": "https://reckoningself.substack.com/p/you-might-not-be-who-you-think-you",
+   "published_date": "2026-11-19",
+   "accessed_date": "2026-12-02",
+   "source_type": "website",
+   "classification": "tertiary",
+   "usage_notes": "Checked 2026-12-02 by Claude: The channel's essay; R06, R08 and R09 adapt its ideas (body ownership, feelings vs facts, what stays)."
+  },
+  {
+   "source_id": "src-botvinick-1998",
+   "title": "Rubber hands 'feel' touch that eyes see",
+   "authors": [
+    "Matthew Botvinick",
+    "Jonathan Cohen"
+   ],
+   "publisher": "Nature 391, 756",
+   "identifier": "doi:10.1038/35784",
+   "url": "https://webapps.pni.princeton.edu/ncc/publications/1998/BotvinickCohen1998Nature.pdf",
+   "published_date": "1998-02-19",
+   "accessed_date": "2026-12-02",
+   "source_type": "journal_article",
+   "classification": "primary",
+   "usage_notes": "Checked 2026-12-02 by Claude: 10 subjects; after ten minutes of synchronous brushing, questionnaire agreement with feeling the touch on the rubber hand; 8 of 10 spontaneously used ownership words. Drift in a separate 30-min experiment (eyes-closed reaches). Very small N; later work (Lush 2020) on suggestibility."
+  },
+  {
+   "source_id": "src-ehrsson-2004",
+   "title": "That's my hand! Activity in premotor cortex reflects feeling of ownership of a limb",
+   "authors": [
+    "H. Henrik Ehrsson",
+    "Charles Spence",
+    "Richard E. Passingham"
+   ],
+   "publisher": "Science 305, 875-877",
+   "identifier": "doi:10.1126/science.1097011",
+   "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2018.00588/full",
+   "published_date": "2004-08-06",
+   "accessed_date": "2026-12-02",
+   "source_type": "journal_article",
+   "classification": "primary",
+   "usage_notes": "Checked 2026-12-02 by Claude: Average illusion onset 11.3 s (SD 7.0), confirmed via Kalckert 2018 commentary; paper paywalled."
+  },
+  {
+   "source_id": "src-spalding-2005",
+   "title": "Retrospective birth dating of cells in humans",
+   "authors": [
+    "Kirsty L. Spalding",
+    "Ratan D. Bhardwaj",
+    "Bruce A. Buchholz",
+    "Henrik Druid",
+    "Jonas Frisen"
+   ],
+   "publisher": "Cell 122(1), 133-143",
+   "identifier": "doi:10.1016/j.cell.2005.04.028",
+   "url": "https://www.osti.gov/biblio/877846",
+   "published_date": "2005-07-15",
+   "accessed_date": "2026-12-02",
+   "source_type": "journal_article",
+   "classification": "primary",
+   "usage_notes": "Checked 2026-12-02 by Claude: Bomb-test carbon-14 dating; occipital cortex neurons as old as the individual (neocortex: Bhardwaj et al. 2006 PNAS)."
+  },
+  {
+   "source_id": "src-wade-2005",
+   "title": "Your Body Is Younger Than You Think",
+   "authors": [
+    "Nicholas Wade"
+   ],
+   "publisher": "The New York Times",
+   "identifier": null,
+   "url": "https://www.nytimes.com/2005/08/02/science/your-body-is-younger-than-you-think.html",
+   "published_date": "2005-08-02",
+   "accessed_date": "2026-12-02",
+   "source_type": "news",
+   "classification": "secondary",
+   "usage_notes": "Checked 2026-12-02 by Claude: Frisen estimate: average age of all cells in an adult body may be as young as seven to 10 years. An estimate, not a measurement. Checked via reprints."
+  },
+  {
+   "source_id": "src-thiagarajan-2021",
+   "title": "How Do Red Blood Cells Die?",
+   "authors": [
+    "Perumal Thiagarajan",
+    "Charles J. Parker",
+    "Josef T. Prchal"
+   ],
+   "publisher": "Frontiers in Physiology",
+   "identifier": "doi:10.3389/fphys.2021.655393",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8006275",
+   "published_date": "2021-03-15",
+   "accessed_date": "2026-12-02",
+   "source_type": "journal_article",
+   "classification": "secondary",
+   "usage_notes": "Checked 2026-12-02 by Claude: Average life span about 120 days."
+  },
+  {
+   "source_id": "src-palikuqi-2022",
+   "title": "Intestinal epithelial renewal (review)",
+   "authors": [
+    "Brisa Palikuqi",
+    "Jeremie Rispal",
+    "Ophir Klein"
+   ],
+   "publisher": "Cold Spring Harbor Perspectives in Biology 14(5): a040865",
+   "identifier": "doi:10.1101/cshperspect.a040865",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9159262",
+   "published_date": "2022-05-01",
+   "accessed_date": "2026-12-02",
+   "source_type": "journal_article",
+   "classification": "secondary",
+   "usage_notes": "Checked 2026-12-02 by Claude: Intestinal epithelium normally renews every 3 to 5 days (surface lining)."
+  },
+  {
+   "source_id": "src-dutton-1974",
+   "title": "Some evidence for heightened sexual attraction under conditions of high anxiety",
+   "authors": [
+    "Donald G. Dutton",
+    "Arthur P. Aron"
+   ],
+   "publisher": "JPSP 30(4), 510-517",
+   "identifier": "doi:10.1037/h0037031",
+   "url": "https://cejsh.icm.edu.pl/cejsh/element/bwmeta1.element.desklight-9bc6f4e9-5c97-449e-bb73-e08a4a0ea0d6/c/05_Attraction_at_First_Fright_What_Datton___Aron_R.pdf",
+   "published_date": "1974-10-01",
+   "accessed_date": "2026-12-02",
+   "source_type": "journal_article",
+   "classification": "primary",
+   "usage_notes": "Checked 2026-12-02 by Claude: Via Szczucka 2012 reanalysis: Capilano bridge 230 ft above river; 9 of 18 vs 2 of 16 called (female interviewer). Self-selection confound; Kenrick et al. 1979 four failures to replicate."
+  }
+ ],
+ "claims": [
+  {
+   "claim_id": "c-r06-rubber-hand",
+   "text": "In Botvinick & Cohen (1998), after ten minutes of synchronous brushing most of 10 people felt the touch on the rubber hand, and 8 of 10 spontaneously called it their hand.",
+   "claim_type": "factual",
+   "importance": "critical",
+   "source_ids": [
+    "src-botvinick-1998",
+    "src-essay-ymnb"
+   ],
+   "caveats": [
+    "Very small sample."
+   ]
+  },
+  {
+   "claim_id": "c-r06-onset",
+   "text": "In a 2004 brain-scan study the rubber hand illusion started after about 11 seconds on average.",
+   "claim_type": "factual",
+   "importance": "critical",
+   "source_ids": [
+    "src-ehrsson-2004"
+   ],
+   "caveats": [
+    "SD 7 s; not everyone gets it."
+   ]
+  },
+  {
+   "claim_id": "c-r08-bridge",
+   "text": "Men interviewed on a high suspension bridge called the interviewer more often (9 of 18) than men on a low solid bridge (2 of 16).",
+   "claim_type": "factual",
+   "importance": "critical",
+   "source_ids": [
+    "src-dutton-1974",
+    "src-essay-ymnb"
+   ],
+   "caveats": [
+    "Small study, mixed replications; said on screen."
+   ]
+  },
+  {
+   "claim_id": "c-r09-gut-rbc",
+   "text": "The gut lining renews every 3 to 5 days; red blood cells live about 120 days.",
+   "claim_type": "factual",
+   "importance": "critical",
+   "source_ids": [
+    "src-palikuqi-2022",
+    "src-thiagarajan-2021"
+   ],
+   "caveats": [
+    "Surface lining only."
+   ]
+  },
+  {
+   "claim_id": "c-r09-cell-age",
+   "text": "Using bomb-test carbon-14, Frisen's team dated human cells; Frisen estimated the average adult cell may be 7 to 10 years old, while cortical neurons are as old as the person.",
+   "claim_type": "factual",
+   "importance": "critical",
+   "source_ids": [
+    "src-spalding-2005",
+    "src-wade-2005",
+    "src-essay-ymnb"
+   ],
+   "caveats": [
+    "An estimate; many tissues are older."
+   ]
+  }
+ ]
+}

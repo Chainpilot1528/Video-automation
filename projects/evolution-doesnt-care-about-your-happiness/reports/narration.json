@@ -1,0 +1,1204 @@
+{
+  "schema_version": "1.0",
+  "project_id": "evolution-doesnt-care-about-your-happiness",
+  "built_at": "2026-11-11T08:20:08Z",
+  "provider": null,
+  "voice": null,
+  "chunks": [
+    {
+      "scene_id": "s01-cold-open",
+      "asset_id": "narr-s01-cold-open",
+      "route": "imported",
+      "path": "narration/s01-cold-open/4ec4154633bea437.wav",
+      "sha256": "3b9f05e2c6559cbc6dda5b96879b37d57c2598c95b4f6055cff475b04fbda8c5",
+      "fingerprint": "4ec4154633bea4371870e4c1e7e8355975effdf36ee77d5201f7517ba8d6fa4a",
+      "cached": true,
+      "duration_seconds": 81.998,
+      "sample_rate": 48000,
+      "channels": 1,
+      "integrated_lufs": -19.5,
+      "true_peak_dbtp": -3.1,
+      "leading_silence_seconds": 0.0,
+      "trailing_silence_seconds": 0.0,
+      "sentences": [
+        {
+          "text": "You've wanted it for five years.",
+          "start": 0.0,
+          "end": 1.636
+        },
+        {
+          "text": "And today…",
+          "start": 2.409,
+          "end": 3.337
+        },
+        {
+          "text": "you finally get it.",
+          "start": 3.808,
+          "end": 5.019
+        },
+        {
+          "text": "Maybe it's the promotion. A number in your bank account.",
+          "start": 5.915,
+          "end": 9.303
+        },
+        {
+          "text": "The apartment you've pictured for years.",
+          "start": 9.888,
+          "end": 11.513
+        },
+        {
+          "text": "The relationship you hoped for…",
+          "start": 11.872,
+          "end": 13.475
+        },
+        {
+          "text": "for months.",
+          "start": 13.946,
+          "end": 14.61
+        },
+        {
+          "text": "And for a little while, everything feels different.",
+          "start": 15.648,
+          "end": 18.514
+        },
+        {
+          "text": "You tell people about it.",
+          "start": 18.91,
+          "end": 20.604
+        },
+        {
+          "text": "You look at what you've built, and you think about how far you've come.",
+          "start": 21.123,
+          "end": 25.297
+        },
+        {
+          "text": "Then, slowly, something shifts.",
+          "start": 26.099,
+          "end": 28.638
+        },
+        {
+          "text": "The promotion becomes your job.",
+          "start": 29.581,
+          "end": 31.684
+        },
+        {
+          "text": "The apartment becomes the place where you leave your keys.",
+          "start": 32.042,
+          "end": 35.732
+        },
+        {
+          "text": "The money becomes a number you want to grow.",
+          "start": 36.204,
+          "end": 39.091
+        },
+        {
+          "text": "And the relationship becomes…",
+          "start": 39.892,
+          "end": 42.425
+        },
+        {
+          "text": "ordinary life.",
+          "start": 42.896,
+          "end": 43.731
+        },
+        {
+          "text": "Nothing went wrong. You didn't lose a thing.",
+          "start": 44.627,
+          "end": 47.51
+        },
+        {
+          "text": "But the feeling you imagined doesn't stay.",
+          "start": 48.548,
+          "end": 51.325
+        },
+        {
+          "text": "And soon, there's a new target.",
+          "start": 51.909,
+          "end": 54.049
+        },
+        {
+          "text": "So why does wanting last so much longer than having?",
+          "start": 54.851,
+          "end": 57.61
+        },
+        {
+          "text": "Maybe because we're using a biological system…",
+          "start": 58.648,
+          "end": 61.09
+        },
+        {
+          "text": "for a purpose it was never designed to serve.",
+          "start": 61.561,
+          "end": 64.41
+        },
+        {
+          "text": "The answer sits at the bottom of a long staircase.",
+          "start": 65.307,
+          "end": 68.2
+        },
+        {
+          "text": "Each level down, the reason gets older…",
+          "start": 68.719,
+          "end": 71.754
+        },
+        {
+          "text": "and stranger. We start with what you can feel today.",
+          "start": 72.225,
+          "end": 76.429
+        },
+        {
+          "text": "We end tens of thousands of years ago.",
+          "start": 77.014,
+          "end": 79.429
+        },
+        {
+          "text": "And here's the first level.",
+          "start": 79.788,
+          "end": 81.998
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "scene_id": "s02-finish-line",
+      "asset_id": "narr-s02-finish-line",
+      "route": "imported",
+      "path": "narration/s02-finish-line/c10386599ea81e82.wav",
+      "sha256": "4aa5c02fecc298cd8f1dac96f276f74d7d78b8142fe953ec789a401735a49289",
+      "fingerprint": "c10386599ea81e82a5dc36d2499b0280823a93a5ecd8d7d15a3fca3b5c5f2691",
+      "cached": true,
+      "duration_seconds": 104.787,
+      "sample_rate": 48000,
+      "channels": 1,
+      "integrated_lufs": -19.8,
+      "true_peak_dbtp": -3.1,
+      "leading_silence_seconds": 0.0,
+      "trailing_silence_seconds": 0.0,
+      "sentences": [
+        {
+          "text": "Level one, the finish line that moves.",
+          "start": 0.0,
+          "end": 2.675
+        },
+        {
+          "text": "Think about the first week in a new home.",
+          "start": 3.572,
+          "end": 6.751
+        },
+        {
+          "text": "You notice everything. The light in the morning.",
+          "start": 7.789,
+          "end": 10.973
+        },
+        {
+          "text": "The extra space. The quiet.",
+          "start": 11.284,
+          "end": 14.161
+        },
+        {
+          "text": "You walk from room to room just to look.",
+          "start": 14.746,
+          "end": 17.419
+        },
+        {
+          "text": "Then three weeks pass. You build routines.",
+          "start": 18.221,
+          "end": 21.621
+        },
+        {
+          "text": "You stop seeing the light.",
+          "start": 22.092,
+          "end": 24.393
+        },
+        {
+          "text": "And one day, the home is simply where you live.",
+          "start": 24.818,
+          "end": 28.6
+        },
+        {
+          "text": "Psychologists call this hedonic adaptation.",
+          "start": 29.543,
+          "end": 32.037
+        },
+        {
+          "text": "People adjust to changes in their lives…",
+          "start": 32.556,
+          "end": 34.64
+        },
+        {
+          "text": "including the good ones. Something that hits you hard at first slowly becomes the new normal.",
+          "start": 35.111,
+          "end": 40.373
+        },
+        {
+          "text": "It happens with homes. With salaries.",
+          "start": 41.269,
+          "end": 44.749
+        },
+        {
+          "text": "With possessions. With achievements.",
+          "start": 45.485,
+          "end": 48.261
+        },
+        {
+          "text": "And the goal that once looked like a whole new life becomes the starting line for the next goal.",
+          "start": 49.299,
+          "end": 53.975
+        },
+        {
+          "text": "Some people call this the hedonic treadmill.",
+          "start": 54.777,
+          "end": 57.192
+        },
+        {
+          "text": "You chase an improvement. You feel the rise.",
+          "start": 57.588,
+          "end": 60.719
+        },
+        {
+          "text": "You adjust. And you start chasing again.",
+          "start": 61.238,
+          "end": 63.75
+        },
+        {
+          "text": "But don't take the treadmill too literally.",
+          "start": 64.693,
+          "end": 67.192
+        },
+        {
+          "text": "People adapt at different speeds.",
+          "start": 67.777,
+          "end": 70.011
+        },
+        {
+          "text": "Not every change fades the same way.",
+          "start": 70.37,
+          "end": 72.552
+        },
+        {
+          "text": "Health, money worries, relationships, real loss…",
+          "start": 73.024,
+          "end": 76.475
+        },
+        {
+          "text": "those can shape a life for years.",
+          "start": 76.946,
+          "end": 79.137
+        },
+        {
+          "text": "Still, the pattern is easy to recognise.",
+          "start": 80.033,
+          "end": 82.462
+        },
+        {
+          "text": "The extraordinary becomes ordinary.",
+          "start": 83.358,
+          "end": 85.233
+        },
+        {
+          "text": "And that's why the next milestone always looks so good from far away.",
+          "start": 86.271,
+          "end": 90.027
+        },
+        {
+          "text": "You're chasing the thing. But you're also chasing the feeling you imagine will come with it.",
+          "start": 90.612,
+          "end": 95.752
+        },
+        {
+          "text": "So why does the chase feel stronger than the prize?",
+          "start": 96.554,
+          "end": 99.683
+        },
+        {
+          "text": "For that, we have to go one level down…",
+          "start": 100.721,
+          "end": 103.446
+        },
+        {
+          "text": "into the brain.",
+          "start": 103.918,
+          "end": 104.777
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "scene_id": "s03-wanting",
+      "asset_id": "narr-s03-wanting",
+      "route": "imported",
+      "path": "narration/s03-wanting/9f7fea6c383d8cea.wav",
+      "sha256": "50ca9f41395bbdfa2c5bc93df502767707ee61c8b05f7e88218c5ef61aeb2410",
+      "fingerprint": "9f7fea6c383d8ceaf5ec316a8e6b7339e6ba5a9dfeeebee7a7bf1e70bcfdf644",
+      "cached": true,
+      "duration_seconds": 116.301,
+      "sample_rate": 48000,
+      "channels": 1,
+      "integrated_lufs": -19.6,
+      "true_peak_dbtp": -3.1,
+      "leading_silence_seconds": 0.0,
+      "trailing_silence_seconds": 0.0,
+      "sentences": [
+        {
+          "text": "Level two, wanting is not liking.",
+          "start": 0.0,
+          "end": 2.807
+        },
+        {
+          "text": "In the 1990s, the neuroscientist Kent Berridge and his colleague Terry Robinson pulled apart two things we usually treat as one.",
+          "start": 3.703,
+          "end": 12.191
+        },
+        {
+          "text": "Wanting something. And liking it.",
+          "start": 13.228,
+          "end": 15.902
+        },
+        {
+          "text": "Think about the last time you kept checking your phone for a message.",
+          "start": 16.704,
+          "end": 20.058
+        },
+        {
+          "text": "You wanted it. You waited for the buzz.",
+          "start": 21.002,
+          "end": 24.478
+        },
+        {
+          "text": "You imagined what it would say.",
+          "start": 24.837,
+          "end": 27.207
+        },
+        {
+          "text": "Then it arrived. You read it.",
+          "start": 28.103,
+          "end": 30.692
+        },
+        {
+          "text": "Maybe you smiled for a second.",
+          "start": 31.117,
+          "end": 33.182
+        },
+        {
+          "text": "And a few seconds later…",
+          "start": 33.578,
+          "end": 36.001
+        },
+        {
+          "text": "you were checking something else.",
+          "start": 36.473,
+          "end": 38.087
+        },
+        {
+          "text": "The waiting and the having were two different experiences.",
+          "start": 39.125,
+          "end": 41.742
+        },
+        {
+          "text": "Berridge's work suggests the brain runs them on different systems.",
+          "start": 42.543,
+          "end": 46.522
+        },
+        {
+          "text": "One drives you to pursue a reward.",
+          "start": 46.88,
+          "end": 48.847
+        },
+        {
+          "text": "The other produces the pleasure when you get it.",
+          "start": 49.319,
+          "end": 51.942
+        },
+        {
+          "text": "In his experiments, rats with almost no dopamine left still showed normal pleasure at the taste of sugar.",
+          "start": 52.366,
+          "end": 58.235
+        },
+        {
+          "text": "What they lost was the drive to go and get it.",
+          "start": 58.631,
+          "end": 61.308
+        },
+        {
+          "text": "Most of the time, the two work together.",
+          "start": 62.252,
+          "end": 65.016
+        },
+        {
+          "text": "We want things because we expect to enjoy them.",
+          "start": 65.327,
+          "end": 68.508
+        },
+        {
+          "text": "But they can come apart.",
+          "start": 69.404,
+          "end": 71.274
+        },
+        {
+          "text": "You can want something intensely…",
+          "start": 71.632,
+          "end": 73.332
+        },
+        {
+          "text": "and enjoy it far less than you wanted it.",
+          "start": 73.804,
+          "end": 76.129
+        },
+        {
+          "text": "You spend weeks researching a new phone.",
+          "start": 77.167,
+          "end": 79.316
+        },
+        {
+          "text": "You watch the reviews. You picture holding it.",
+          "start": 79.712,
+          "end": 82.485
+        },
+        {
+          "text": "Then, a month later, it's just another object in your pocket.",
+          "start": 83.004,
+          "end": 86.522
+        },
+        {
+          "text": "You open an app to see what's happening.",
+          "start": 87.324,
+          "end": 89.91
+        },
+        {
+          "text": "You scroll longer than you meant to.",
+          "start": 90.495,
+          "end": 92.258
+        },
+        {
+          "text": "And most of it…",
+          "start": 92.993,
+          "end": 95.217
+        },
+        {
+          "text": "you didn't even enjoy.",
+          "start": 95.689,
+          "end": 97.088
+        },
+        {
+          "text": "None of this proves ambition is pointless.",
+          "start": 98.031,
+          "end": 100.072
+        },
+        {
+          "text": "It's a reminder. How badly you want something doesn't tell you how much you'll enjoy having it.",
+          "start": 100.468,
+          "end": 105.973
+        },
+        {
+          "text": "Which raises an odd question.",
+          "start": 106.869,
+          "end": 108.4
+        },
+        {
+          "text": "Why would a brain be built with a want that outruns its pleasure?",
+          "start": 108.711,
+          "end": 112.4
+        },
+        {
+          "text": "To answer that, we need to go much further down.",
+          "start": 113.438,
+          "end": 116.294
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "scene_id": "s04-ancestors",
+      "asset_id": "narr-s04-ancestors",
+      "route": "imported",
+      "path": "narration/s04-ancestors/6408b5efb839ef06.wav",
+      "sha256": "b17ecd0b806daf6989e896cec3d7edb8d501f9306609fc0e4bd168795eb5ce92",
+      "fingerprint": "6408b5efb839ef065f9a05c1c1f21fbe4db6007ebf3564e556ed24a2d0de4bcf",
+      "cached": true,
+      "duration_seconds": 123.112,
+      "sample_rate": 48000,
+      "channels": 1,
+      "integrated_lufs": -19.8,
+      "true_peak_dbtp": -3.0,
+      "leading_silence_seconds": 0.0,
+      "trailing_silence_seconds": 0.0,
+      "sentences": [
+        {
+          "text": "Level three, a world that didn't care if you were happy.",
+          "start": 0.0,
+          "end": 3.418
+        },
+        {
+          "text": "Picture one of your ancestors, tens of thousands of years ago.",
+          "start": 4.314,
+          "end": 8.615
+        },
+        {
+          "text": "No salary. No promotion.",
+          "start": 9.653,
+          "end": 12.187
+        },
+        {
+          "text": "No feed to compare against.",
+          "start": 12.498,
+          "end": 14.092
+        },
+        {
+          "text": "But plenty of problems.",
+          "start": 15.054,
+          "end": 17.342
+        },
+        {
+          "text": "Food has to be found.",
+          "start": 18.144,
+          "end": 20.358
+        },
+        {
+          "text": "Predators have to be avoided.",
+          "start": 20.829,
+          "end": 22.233
+        },
+        {
+          "text": "The group has to be kept on your side.",
+          "start": 22.658,
+          "end": 25.298
+        },
+        {
+          "text": "And the weather can turn without warning.",
+          "start": 25.694,
+          "end": 27.621
+        },
+        {
+          "text": "In that world, staying content for too long could be dangerous.",
+          "start": 28.564,
+          "end": 31.932
+        },
+        {
+          "text": "Someone who stops looking for food after one good meal won't do well when hunger comes back.",
+          "start": 32.828,
+          "end": 37.731
+        },
+        {
+          "text": "Someone who feels too comfortable to watch for danger may not react in time.",
+          "start": 38.316,
+          "end": 43.269
+        },
+        {
+          "text": "Someone who loses interest in other people may lose the help they'll need.",
+          "start": 43.627,
+          "end": 47.536
+        },
+        {
+          "text": "Feeling satisfied mattered. But so did the ability to feel dissatisfied again.",
+          "start": 48.574,
+          "end": 54.484
+        },
+        {
+          "text": "This is where evolution enters the story.",
+          "start": 55.286,
+          "end": 57.596
+        },
+        {
+          "text": "Natural selection doesn't plan. It sets no goals.",
+          "start": 58.54,
+          "end": 62.275
+        },
+        {
+          "text": "It never asks what would make a species happy.",
+          "start": 62.793,
+          "end": 65.252
+        },
+        {
+          "text": "Traits simply become more common when, in a particular environment, they help living things leave descendants.",
+          "start": 65.563,
+          "end": 72.103
+        },
+        {
+          "text": "And that distinction matters.",
+          "start": 72.999,
+          "end": 74.335
+        },
+        {
+          "text": "Evolution doesn't favour the creature that feels the best.",
+          "start": 75.373,
+          "end": 78.296
+        },
+        {
+          "text": "It favours whatever helps it leave children behind.",
+          "start": 78.768,
+          "end": 81.227
+        },
+        {
+          "text": "Sometimes those overlap. Sometimes they don't.",
+          "start": 81.652,
+          "end": 84.58
+        },
+        {
+          "text": "Hunger is unpleasant…",
+          "start": 85.382,
+          "end": 86.784
+        },
+        {
+          "text": "and it gets you fed.",
+          "start": 87.256,
+          "end": 88.867
+        },
+        {
+          "text": "Fear is uncomfortable…",
+          "start": 89.556,
+          "end": 91.109
+        },
+        {
+          "text": "and it keeps you alive.",
+          "start": 91.581,
+          "end": 93.745
+        },
+        {
+          "text": "Desire is distracting…",
+          "start": 94.481,
+          "end": 95.981
+        },
+        {
+          "text": "and it leads to children.",
+          "start": 96.453,
+          "end": 98.196
+        },
+        {
+          "text": "The need to belong is exhausting…",
+          "start": 98.621,
+          "end": 101.192
+        },
+        {
+          "text": "and for most of human history, belonging was survival.",
+          "start": 101.664,
+          "end": 104.65
+        },
+        {
+          "text": "These feelings aren't flaws in the system.",
+          "start": 105.593,
+          "end": 107.697
+        },
+        {
+          "text": "They are the system.",
+          "start": 108.593,
+          "end": 109.989
+        },
+        {
+          "text": "So what happens when a system built for motivation is asked to deliver permanent satisfaction?",
+          "start": 111.026,
+          "end": 116.292
+        },
+        {
+          "text": "And what happens when you take it out of the world it was built for?",
+          "start": 117.236,
+          "end": 120.961
+        },
+        {
+          "text": "One more level down.",
+          "start": 121.999,
+          "end": 123.108
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "scene_id": "s05-mismatch",
+      "asset_id": "narr-s05-mismatch",
+      "route": "imported",
+      "path": "narration/s05-mismatch/f241d7080cf75d00.wav",
+      "sha256": "e071feae0897946c6bd708fa3689ef24270fdc27deceddf6ce8a052feef16133",
+      "fingerprint": "f241d7080cf75d005ee64602b326d1782586af347b558be57fa6e8f07d712545",
+      "cached": true,
+      "duration_seconds": 149.929,
+      "sample_rate": 48000,
+      "channels": 1,
+      "integrated_lufs": -20.0,
+      "true_peak_dbtp": -3.1,
+      "leading_silence_seconds": 0.0,
+      "trailing_silence_seconds": 0.0,
+      "sentences": [
+        {
+          "text": "Level four, the ancient mind in a modern feed.",
+          "start": 0.0,
+          "end": 3.517
+        },
+        {
+          "text": "For almost all of human history, the world itself put limits on what you could want.",
+          "start": 4.413,
+          "end": 8.839
+        },
+        {
+          "text": "Food took effort. Your circle was a few dozen people.",
+          "start": 9.876,
+          "end": 14.091
+        },
+        {
+          "text": "Something new to see was rare.",
+          "start": 14.402,
+          "end": 16.3
+        },
+        {
+          "text": "And when you compared yourself to others, you compared yourself to people you actually knew.",
+          "start": 16.885,
+          "end": 22.049
+        },
+        {
+          "text": "Now look at where that same mind lives today.",
+          "start": 22.851,
+          "end": 25.862
+        },
+        {
+          "text": "Food arrives in minutes. Entertainment never stops.",
+          "start": 26.806,
+          "end": 30.733
+        },
+        {
+          "text": "The shop never closes. And your phone shows you thousands of other people's best moments, every single day.",
+          "start": 31.158,
+          "end": 37.908
+        },
+        {
+          "text": "There is always something else to see, buy, watch, compare or chase.",
+          "start": 38.805,
+          "end": 43.219
+        },
+        {
+          "text": "Our hunger for novelty, reward and status didn't appear with the internet.",
+          "start": 44.257,
+          "end": 48.716
+        },
+        {
+          "text": "It's ancient. But the world it runs in has changed completely.",
+          "start": 49.027,
+          "end": 52.672
+        },
+        {
+          "text": "Evolutionary researchers have a name for this.",
+          "start": 53.474,
+          "end": 55.945
+        },
+        {
+          "text": "An evolutionary mismatch. A trait shaped in one environment…",
+          "start": 56.304,
+          "end": 61.623
+        },
+        {
+          "text": "running in a very different one.",
+          "start": 62.094,
+          "end": 63.992
+        },
+        {
+          "text": "Take status. In a small group, your reputation decided who would share food with you, who would trust you, who would stand beside you.",
+          "start": 64.935,
+          "end": 73.639
+        },
+        {
+          "text": "Paying attention to how others see you made sense.",
+          "start": 74.035,
+          "end": 76.824
+        },
+        {
+          "text": "But now the comparison group is the whole world.",
+          "start": 77.72,
+          "end": 80.218
+        },
+        {
+          "text": "You wake up in an ordinary room.",
+          "start": 81.256,
+          "end": 83.129
+        },
+        {
+          "text": "You open your phone. And within a minute, you've seen someone's perfect holiday, someone's promotion, someone's flawless relationship.",
+          "start": 83.714,
+          "end": 92.363
+        },
+        {
+          "text": "Your life hasn't changed.",
+          "start": 93.165,
+          "end": 94.391
+        },
+        {
+          "text": "Your reference point has.",
+          "start": 95.334,
+          "end": 97.131
+        },
+        {
+          "text": "And a life that felt fine yesterday can feel small today.",
+          "start": 98.027,
+          "end": 102.051
+        },
+        {
+          "text": "In 2025, the philosopher Ole Höffken published a review in the Journal of Happiness Studies called Evolutionary Conditions of Happiness.",
+          "start": 103.089,
+          "end": 111.833
+        },
+        {
+          "text": "It describes our feelings as part of a biological motivation system, and it argues that modern life creates mismatches with the conditions we evolved in.",
+          "start": 112.352,
+          "end": 120.652
+        },
+        {
+          "text": "It's a new line of research, and nobody claims it explains all modern unhappiness.",
+          "start": 121.454,
+          "end": 126.139
+        },
+        {
+          "text": "But it captures the tension.",
+          "start": 126.799,
+          "end": 128.16
+        },
+        {
+          "text": "We've built a world that can trigger the want for rewards and recognition almost without end.",
+          "start": 129.104,
+          "end": 134.098
+        },
+        {
+          "text": "So the question isn't only whether we can get what we want.",
+          "start": 134.994,
+          "end": 139.211
+        },
+        {
+          "text": "It's whether we can still tell when enough is enough.",
+          "start": 139.636,
+          "end": 142.68
+        },
+        {
+          "text": "And this deep down, it's tempting to reach a bleak conclusion.",
+          "start": 143.718,
+          "end": 147.354
+        },
+        {
+          "text": "But there's one more level below this one.",
+          "start": 148.014,
+          "end": 149.925
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "scene_id": "s06-two-happiness",
+      "asset_id": "narr-s06-two-happiness",
+      "route": "imported",
+      "path": "narration/s06-two-happiness/0fdfd08230543e4a.wav",
+      "sha256": "0ef467207576e44ee4457e239c2540033632a75b390fcf48cb64066b64e16345",
+      "fingerprint": "0fdfd08230543e4adc5d6038ee6daaaa91858b8836ced27ed00ccde7263381cd",
+      "cached": true,
+      "duration_seconds": 111.637,
+      "sample_rate": 48000,
+      "channels": 1,
+      "integrated_lufs": -19.9,
+      "true_peak_dbtp": -3.0,
+      "leading_silence_seconds": 0.0,
+      "trailing_silence_seconds": 0.0,
+      "sentences": [
+        {
+          "text": "Level five, two kinds of happiness.",
+          "start": 0.0,
+          "end": 2.42
+        },
+        {
+          "text": "If evolution rewards descendants instead of happiness…",
+          "start": 3.316,
+          "end": 6.466
+        },
+        {
+          "text": "if wanting can outlast liking…",
+          "start": 6.938,
+          "end": 8.567
+        },
+        {
+          "text": "and if every good feeling fades as we adapt…",
+          "start": 9.039,
+          "end": 12.186
+        },
+        {
+          "text": "were we simply never meant to be happy?",
+          "start": 12.658,
+          "end": 14.588
+        },
+        {
+          "text": "No. That would be one more mistake.",
+          "start": 15.625,
+          "end": 18.358
+        },
+        {
+          "text": "Evolution not aiming at happiness doesn't make happiness unnatural.",
+          "start": 19.159,
+          "end": 23.164
+        },
+        {
+          "text": "Safety, good relationships, cooperation and meaningful work all feed human well-being.",
+          "start": 23.589,
+          "end": 29.495
+        },
+        {
+          "text": "The key is that happiness isn't one single feeling.",
+          "start": 30.439,
+          "end": 33.017
+        },
+        {
+          "text": "In 2001, the psychologists Richard Ryan and Edward Deci reviewed decades of research on well-being.",
+          "start": 33.913,
+          "end": 40.739
+        },
+        {
+          "text": "They described two old traditions.",
+          "start": 41.05,
+          "end": 42.895
+        },
+        {
+          "text": "The first is hedonic well-being.",
+          "start": 43.933,
+          "end": 45.577
+        },
+        {
+          "text": "Pleasure, enjoyment, avoiding pain.",
+          "start": 46.313,
+          "end": 49.211
+        },
+        {
+          "text": "The second is eudaimonic well-being.",
+          "start": 50.013,
+          "end": 51.896
+        },
+        {
+          "text": "Meaning, growth, living fully as the person you are.",
+          "start": 52.321,
+          "end": 55.54
+        },
+        {
+          "text": "They overlap. But they aren't the same.",
+          "start": 56.483,
+          "end": 59.953
+        },
+        {
+          "text": "You can enjoy something that means nothing to you.",
+          "start": 60.849,
+          "end": 63.878
+        },
+        {
+          "text": "And you can do something hard, tiring, even painful…",
+          "start": 64.19,
+          "end": 67.123
+        },
+        {
+          "text": "because it builds a life you think is worth living.",
+          "start": 67.594,
+          "end": 70.441
+        },
+        {
+          "text": "Learning a difficult skill. Caring for someone.",
+          "start": 71.478,
+          "end": 75.256
+        },
+        {
+          "text": "Building something over years. Committing to a purpose that asks for patience.",
+          "start": 75.727,
+          "end": 80.82
+        },
+        {
+          "text": "None of these feel good all the time.",
+          "start": 81.622,
+          "end": 83.775
+        },
+        {
+          "text": "And still, they can give you something deeper than pleasure.",
+          "start": 84.719,
+          "end": 88.58
+        },
+        {
+          "text": "Maybe the trouble starts when we expect everything worthwhile to feel rewarding every day.",
+          "start": 89.476,
+          "end": 94.758
+        },
+        {
+          "text": "When we treat a passing good feeling as the only proof that we're on the right path.",
+          "start": 95.069,
+          "end": 100.357
+        },
+        {
+          "text": "Because when that feeling fades, we decide something must be missing.",
+          "start": 101.394,
+          "end": 104.939
+        },
+        {
+          "text": "When sometimes…",
+          "start": 105.741,
+          "end": 106.799
+        },
+        {
+          "text": "the feeling was never meant to last.",
+          "start": 107.271,
+          "end": 109.162
+        },
+        {
+          "text": "So what does that leave us with?",
+          "start": 110.106,
+          "end": 111.625
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "scene_id": "s07-bottom",
+      "asset_id": "narr-s07-bottom",
+      "route": "imported",
+      "path": "narration/s07-bottom/ebd5b04dedd32f36.wav",
+      "sha256": "361f8b3babb6e4bb34abc7d94dc12c9102f7351600696d106f6ad3ec72a863ff",
+      "fingerprint": "ebd5b04dedd32f3611af0ad666393828f1057bf868b461b3806d41c378bd764b",
+      "cached": true,
+      "duration_seconds": 97.863,
+      "sample_rate": 48000,
+      "channels": 1,
+      "integrated_lufs": -19.7,
+      "true_peak_dbtp": -3.1,
+      "leading_silence_seconds": 0.0,
+      "trailing_silence_seconds": 0.0,
+      "sentences": [
+        {
+          "text": "So let's go back to the person at the very beginning.",
+          "start": 0.0,
+          "end": 3.005
+        },
+        {
+          "text": "They got the thing they wanted.",
+          "start": 3.901,
+          "end": 5.603
+        },
+        {
+          "text": "They're living a life an earlier version of them would have called extraordinary.",
+          "start": 6.122,
+          "end": 10.025
+        },
+        {
+          "text": "And the excitement has faded.",
+          "start": 11.063,
+          "end": 12.58
+        },
+        {
+          "text": "Maybe nothing is wrong.",
+          "start": 13.382,
+          "end": 14.507
+        },
+        {
+          "text": "Maybe they've just met one of the oldest features of being human.",
+          "start": 15.45,
+          "end": 19.035
+        },
+        {
+          "text": "The ability to adapt. To want.",
+          "start": 19.507,
+          "end": 21.947
+        },
+        {
+          "text": "To chase. To see new possibilities.",
+          "start": 22.372,
+          "end": 25.142
+        },
+        {
+          "text": "That ability helped our species survive a changing world.",
+          "start": 26.039,
+          "end": 28.625
+        },
+        {
+          "text": "It's also what makes being content so complicated.",
+          "start": 29.144,
+          "end": 31.525
+        },
+        {
+          "text": "The answer isn't to kill ambition, or pretend that security and money don't matter.",
+          "start": 32.563,
+          "end": 37.026
+        },
+        {
+          "text": "They matter.",
+          "start": 37.989,
+          "end": 39.198
+        },
+        {
+          "text": "But it might be worth questioning one assumption.",
+          "start": 40.0,
+          "end": 42.064
+        },
+        {
+          "text": "That the next achievement will finally settle everything.",
+          "start": 42.536,
+          "end": 46.227
+        },
+        {
+          "text": "Evolution gave us motivations. It never gave us a manual for which ones deserve our attention.",
+          "start": 47.171,
+          "end": 53.626
+        },
+        {
+          "text": "It gave us the ability to want more.",
+          "start": 54.523,
+          "end": 56.474
+        },
+        {
+          "text": "What we do with that ability…",
+          "start": 57.511,
+          "end": 59.532
+        },
+        {
+          "text": "is up to us.",
+          "start": 60.004,
+          "end": 60.865
+        },
+        {
+          "text": "Maybe happiness isn't reaching a point where you never want anything again.",
+          "start": 61.667,
+          "end": 65.64
+        },
+        {
+          "text": "Maybe it's learning to tell the difference between what pulls at you, what truly brings you joy, and what gives your life meaning.",
+          "start": 65.998,
+          "end": 73.221
+        },
+        {
+          "text": "The next thing you want might be worth chasing.",
+          "start": 74.164,
+          "end": 76.792
+        },
+        {
+          "text": "But wanting it doesn't make it worth building your whole life around.",
+          "start": 77.452,
+          "end": 80.643
+        },
+        {
+          "text": "Evolution can explain why we keep chasing the next thing.",
+          "start": 81.54,
+          "end": 84.643
+        },
+        {
+          "text": "It can't tell you whether that thing is worth having.",
+          "start": 85.162,
+          "end": 87.606
+        },
+        {
+          "text": "That part is yours.",
+          "start": 88.643,
+          "end": 89.725
+        },
+        {
+          "text": "So tell me in the comments.",
+          "start": 90.526,
+          "end": 91.958
+        },
+        {
+          "text": "What's one thing you wanted for years…",
+          "start": 92.317,
+          "end": 95.047
+        },
+        {
+          "text": "and then stopped noticing once you had it?",
+          "start": 95.519,
+          "end": 97.85
+        }
+      ],
+      "warnings": []
+    }
+  ],
+  "missing": [],
+  "warnings": []
+}

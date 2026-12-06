@@ -1,0 +1,44 @@
+1
+00:00:00,250 --> 00:00:04,722
+₹999 feels a lot cheaper than ₹1,000.
+
+2
+00:00:05,016 --> 00:00:06,519
+The difference is one rupee.
+
+3
+00:00:06,812 --> 00:00:12,089
+In 2005, two researchers, Manoj Thomas and Vicki Morwitz, tested why.
+
+4
+00:00:12,383 --> 00:00:15,308
+They asked people to compare pens against a $4 pen.
+
+5
+00:00:15,601 --> 00:00:22,736
+A pen at 2.99 felt much cheaper than one at 3.00.
+
+6
+00:00:23,030 --> 00:00:25,125
+But 3.59 against 3.60?
+
+7
+00:00:25,676 --> 00:00:29,225
+No difference at all. Same one-cent gap.
+
+8
+00:00:29,519 --> 00:00:32,503
+Only one of them changed the first digit.
+
+9
+00:00:32,797 --> 00:00:36,771
+Your brain reads a price from the left, and the first digit sets the feeling.
+
+10
+00:00:37,065 --> 00:00:40,893
+That's why almost nothing in a shop costs exactly ₹1,000.
+
+11
+00:00:41,187 --> 00:00:44,959
+Send this to the friend who falls for every 999.
+

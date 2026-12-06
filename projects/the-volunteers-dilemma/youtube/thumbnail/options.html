@@ -1,0 +1,59 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Volunteer's dilemma thumbnails</title>
+<!-- Thumbnail options for "Everyone Wants It Done. Nobody Wants to Do It." in the collage look
+     (Assets/thumbnails/collage.html). Open as options.html?v=a|b|c. Pictures from img/, made by prep.py:
+     crowd.jpg = Yonge Street crowd (public domain, Wikimedia Commons); red-coat.jpg = Pexels frame (Ali Alcántara). -->
+<style>
+@font-face{font-family:Shoulders;src:url("../../../../src/reckoning_pipeline/render/fonts/BigShouldersDisplay[wght].ttf");font-weight:100 900}
+@font-face{font-family:Inter;src:url("../../../../src/reckoning_pipeline/render/fonts/Inter[opsz,wght].ttf");font-weight:100 900}
+:root{--bg:#F4C20D;--hot:#E2261C;--ink:#111;--paper:#F3EBDD}
+html,body{margin:0;width:1280px;height:720px;overflow:hidden;background:var(--bg);font-family:Inter;position:relative}
+.grain{position:absolute;inset:0;background:radial-gradient(circle,rgba(0,0,0,.10) 1px,transparent 1.4px) 0 0/7px 7px}
+.dots{position:absolute;inset:0;mix-blend-mode:multiply;background:radial-gradient(circle,rgba(0,0,0,.5) 1.1px,transparent 1.7px) 0 0/5px 5px}
+.sun{position:absolute;border-radius:50%;background:var(--hot)}
+.pic{position:absolute;overflow:hidden;background-repeat:no-repeat;box-shadow:8px 10px 0 rgba(0,0,0,.85)}
+.torn{clip-path:polygon(2% 3%,22% 0,48% 4%,74% 1%,98% 4%,100% 30%,97% 58%,100% 86%,96% 100%,64% 97%,36% 100%,8% 97%,0 70%,3% 40%)}
+.t{position:absolute;font-family:Shoulders;font-weight:900;text-transform:uppercase;line-height:.82;letter-spacing:-2px;color:var(--ink);white-space:nowrap}
+.red{display:inline-block;background:var(--hot);color:var(--paper);padding:12px 20px 0 16px;transform:rotate(-2deg)}
+.tag{position:absolute;font-family:Shoulders;font-weight:800;font-size:46px;letter-spacing:2px;background:var(--ink);color:var(--bg);padding:4px 16px 0;line-height:1.05;white-space:nowrap}
+.ring{position:absolute;border:12px solid var(--hot);border-radius:50%;box-shadow:4px 5px 0 rgba(0,0,0,.6)}
+.phone{position:absolute;background:var(--paper);border:12px solid #0c0c0c;border-radius:38px;box-shadow:10px 12px 0 rgba(0,0,0,.85);overflow:hidden}
+.b{position:absolute;font-weight:700;font-size:34px;padding:10px 20px;border-radius:24px;white-space:nowrap}
+.me{background:#111;color:var(--paper)}.them{background:#fff;color:#111;border:2px solid #ddd}
+</style></head>
+<body>
+<script>
+const v = new URLSearchParams(location.search).get('v') || 'a';
+const add = (cls, html = '', css = {}) => { const d = document.createElement('div'); d.className = cls; d.innerHTML = html;
+  Object.assign(d.style, css); document.body.appendChild(d); return d; };
+
+if (v === 'a' || v === 'd') {   // the crowd, one person ringed; 'd' = owner's pick 2026-12-04: this picture, "Someone else will."
+  const dy = v === 'd' ? 60 : 0;   // 'd' sits lower so the frame is balanced
+  add('sun', '', {left: '760px', top: 30 + dy + 'px', width: '560px', height: '560px'});
+  add('pic torn', '<div class="dots"></div>', {left: '660px', top: 80 + dy + 'px', width: '580px', height: '500px', transform: 'rotate(2deg)',
+    backgroundImage: 'url(img/crowd.jpg)', backgroundSize: '700px auto', backgroundPosition: '-60px -40px'});
+  add('ring', '', {left: '935px', top: 330 + dy + 'px', width: '150px', height: '150px'});
+  add('tag', 'THE ONE?', {left: '1000px', top: 470 + dy + 'px', transform: 'rotate(-3deg)', background: 'var(--hot)', color: 'var(--paper)'});
+  add('tag', 'EVERYONE WAITS', {left: '690px', top: 48 + dy + 'px', transform: 'rotate(-3deg)'});
+  if (v === 'a') add('t', 'Nobody<br><span class="red">moves</span>', {left: '44px', top: '170px', fontSize: '200px'});
+  else add('t', 'Someone<br><span class="red">else</span><br>will.', {left: '44px', top: '125px', fontSize: '170px', lineHeight: '.86'});
+} else if (v === 'b') {   // SOMEONE ELSE WILL: the one in red
+  add('sun', '', {left: '700px', top: '60px', width: '620px', height: '620px'});
+  add('pic', '<div class="dots"></div>', {left: '690px', top: '0', width: '590px', height: '720px', boxShadow: 'none',
+    backgroundImage: 'url(img/red-coat.jpg)', backgroundSize: 'auto 1000px', backgroundPosition: '-900px -40px',
+    clipPath: 'polygon(8% 0,100% 0,100% 100%,0 100%,5% 60%)'});
+  add('t', 'Someone<br><span class="red">else</span><br>will.', {left: '46px', top: '80px', fontSize: '180px', lineHeight: '.86'});
+} else {                  // 0 BOOKED: the group chat
+  add('phone', `
+    <div class="b them" style="left:24px;top:40px">who's booking?</div>
+    <div class="b me" style="right:24px;top:130px">whoever books, I'm in</div>
+    <div class="b them" style="left:24px;top:220px">same</div>
+    <div class="b them" style="left:24px;top:310px">+1</div>
+    <div class="b me" style="right:24px;top:400px">👍 ×9</div>
+    <div style="position:absolute;left:0;right:0;bottom:0;background:#111;color:var(--bg);font:700 30px Inter;padding:16px 24px">47 messages · 0 booked</div>`,
+    {left: '790px', top: '40px', width: '440px', height: '640px', transform: 'rotate(4deg)'});
+  add('t', '47 yes.<br><span class="red">0 booked.</span>', {left: '44px', top: '190px', fontSize: '165px'});
+}
+add('grain');
+</script>
+</body></html>

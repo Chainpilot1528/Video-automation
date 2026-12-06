@@ -25,6 +25,8 @@ PAN_ZOOM = 1.08    # pan: hold 1.08x and travel left to right
 class CommandError(ValueError):
     """A scene can't be expressed safely as an FFmpeg command."""
 
+AUDIO_EDGE_FADE = 0.15       # seconds: the most a scene's audio fades in or out at its edges
+
 
 def fps_arg(fps: float) -> str:
     return str(int(fps)) if float(fps).is_integer() else f"{fps:.3f}".rstrip("0")
@@ -100,10 +102,11 @@ def scene_command(ffmpeg: str, scene: TimelineScene, profile: RenderProfile, out
 
     parts = [segment_filter(i, seg, profile, label_files.get(seg.beat_id)) for i, seg in enumerate(scene.segments)]
     video = _join_segments(scene.segments, parts)
+    dip = {"editorial": ":color=0xF6F2E9", "signal": ":color=0x1B1815", "collage": ":color=0x111111", "vellum": ":color=0x12142A", "vellum_light": ":color=0xF2EDE2"}.get(profile.theme, "")   # paper, or Ink (bible §7.8)
     if scene.fade_in:
-        video += f",fade=t=in:st=0:d={scene.fade_in:.3f}"
+        video += f",fade=t=in:st=0:d={scene.fade_in:.3f}{dip}"
     if scene.fade_out:
-        video += f",fade=t=out:st={scene.duration - scene.fade_out:.3f}:d={scene.fade_out:.3f}"
+        video += f",fade=t=out:st={scene.duration - scene.fade_out:.3f}:d={scene.fade_out:.3f}{dip}"
     if captions_file:
         # Opaque backing box keeps captions readable over any graphic.
         video += (f",subtitles={captions_file}:force_style='FontName=Helvetica,FontSize=16,BorderStyle=3,"
@@ -115,10 +118,13 @@ def scene_command(ffmpeg: str, scene: TimelineScene, profile: RenderProfile, out
     if scene.narration and scene.lead_in:
         audio += f",adelay={int(round(scene.lead_in * 1000))}:all=1"
     audio += f",apad,atrim=duration={d}"
-    if scene.fade_in:
-        audio += f",afade=t=in:st=0:d={scene.fade_in:.3f}"
-    if scene.fade_out:
-        audio += f",afade=t=out:st={scene.duration - scene.fade_out:.3f}:d={scene.fade_out:.3f}"
+    # The picture fades from black over the scene's fade, but the voice never does: a long audio fade would
+    # swallow the first words of the scene. Only a short edge fade, enough to avoid a click at the join.
+    a_in, a_out = min(scene.fade_in, AUDIO_EDGE_FADE), min(scene.fade_out, AUDIO_EDGE_FADE)
+    if a_in:
+        audio += f",afade=t=in:st=0:d={a_in:.3f}"
+    if a_out:
+        audio += f",afade=t=out:st={scene.duration - a_out:.3f}:d={a_out:.3f}"
     parts.append(audio + "[aout]")
 
     args += ["-filter_complex", ";".join(parts), "-map", "[vout]", "-map", "[aout]",

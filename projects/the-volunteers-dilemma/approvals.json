@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "events": [
+    {
+      "event_id": "evt-0001",
+      "kind": "script_approved",
+      "by": "Channel owner",
+      "at": "2026-12-02T19:00:03Z",
+      "rationale": "Approved in chat on 2026-12-03: draft 2 with fact-check wording fixes, retention 100/100. 11 claims signed off; 4 [CHECK] lines (group size, microbes, fed sentinels, first-aid pointing) to confirm or cut before the master.",
+      "fingerprint": "64055c2facfa80b55a707dd5fdabd57938adfd77bb92d0fc3ce8e9536eb4fd0a",
+      "claim_id": null,
+      "asset_id": null,
+      "qa_check": null
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Thumbnail A</title>
+<style>
+@font-face{font-family:Corm;src:url("../../../../src/reckoning_pipeline/render/fonts/CormorantGaramond[wght].ttf");font-weight:300 700}
+@font-face{font-family:Plex;src:url("../../../../src/reckoning_pipeline/render/fonts/IBMPlexMono-Medium.ttf")}
+:root{--indigo:#12142A;--gold:#CDAC62;--cream:#F3EBDD}
+html,body{margin:0;width:1280px;height:720px;overflow:hidden;background:var(--indigo)}
+.bg{position:absolute;inset:0;background:
+  radial-gradient(ellipse 60% 80% at 78% 50%,#262a52 0%,rgba(18,20,42,0) 70%),var(--indigo)}
+.rings{position:absolute;left:640px;top:-20px;width:760px;height:760px}
+.rings i{position:absolute;border:2px solid rgba(205,172,98,.22);border-radius:50%}
+.head{position:absolute;left:56px;top:150px;font-family:Corm;font-weight:700;color:var(--cream);
+  font-size:150px;line-height:.9;letter-spacing:-1px}
+.head em{font-style:normal;color:var(--gold)}
+.kick{position:absolute;left:62px;top:96px;font-family:Plex;font-size:22px;letter-spacing:4px;color:var(--gold)}
+.face{position:absolute;left:748px;top:48px;width:440px}
+.strip{position:relative;height:208px;width:440px;margin-bottom:10px;
+  background:url("../../assets/originals/pic-lebrun-passion.jpg") no-repeat;background-size:1000px auto;
+  box-shadow:0 14px 30px rgba(0,0,0,.5);outline:1px solid rgba(255,255,255,.25)}
+.strip::after{content:"";position:absolute;inset:0;mix-blend-mode:multiply}
+.s1{background-position:-280px -420px;left:-30px}
+.s1::after{background:rgba(214,160,92,.35)}
+.s2{background-position:-280px -638px;left:34px}
+.s2::after{background:rgba(205,120,130,.35)}
+.s3{background-position:-280px -856px;left:-6px}
+.s3::after{background:rgba(120,160,205,.38)}
+.lab{position:absolute;right:-118px;top:84px;font-family:Plex;font-size:22px;letter-spacing:3px;color:var(--gold)}
+.lab::before{content:"";position:absolute;left:-34px;top:12px;width:26px;height:2px;background:var(--gold)}
+</style></head>
+<body>
+<div class="bg"></div>
+<div class="rings"><i style="inset:0"></i><i style="inset:70px"></i><i style="inset:140px"></i><i style="inset:210px"></i></div>
+<div class="kick">BODY · FEELINGS · THOUGHTS</div>
+<div class="head">Which<br>one is<br><em>you?</em></div>
+<div class="face">
+  <div class="strip s1"></div>
+  <div class="strip s2"></div>
+  <div class="strip s3"></div>
+</div>
+</body></html>

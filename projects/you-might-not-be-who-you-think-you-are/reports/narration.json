@@ -1,0 +1,1022 @@
+{
+  "schema_version": "1.0",
+  "project_id": "you-might-not-be-who-you-think-you-are",
+  "built_at": "2026-11-22T06:30:39Z",
+  "provider": null,
+  "voice": null,
+  "chunks": [
+    {
+      "scene_id": "s01-cold-open",
+      "asset_id": "narr-s01-cold-open",
+      "route": "imported",
+      "path": "narration/s01-cold-open/c2ea4495a9ad2f88.wav",
+      "sha256": "eafda5e296ad033b65c3107cabdd21cbe978ce902b387a35e6366eba1fac2dff",
+      "fingerprint": "c2ea4495a9ad2f88a0e16aa26a00b97535db1d0771a0bcb0d9029a80a5f41eea",
+      "cached": true,
+      "duration_seconds": 92.364,
+      "sample_rate": 48000,
+      "channels": 1,
+      "integrated_lufs": -19.9,
+      "true_peak_dbtp": -3.0,
+      "leading_silence_seconds": 0.0,
+      "trailing_silence_seconds": 0.0,
+      "sentences": [
+        {
+          "text": "I am tired. I am angry.",
+          "start": 0.0,
+          "end": 2.384
+        },
+        {
+          "text": "I am thinking. I am growing older.",
+          "start": 2.935,
+          "end": 5.583
+        },
+        {
+          "text": "One small word. We use it for a feeling in the body, a passing mood, a thought…",
+          "start": 6.454,
+          "end": 11.889
+        },
+        {
+          "text": "and for our whole identity.",
+          "start": 12.348,
+          "end": 13.787
+        },
+        {
+          "text": "But are those really the same thing?",
+          "start": 14.429,
+          "end": 16.039
+        },
+        {
+          "text": "Because you might not be who you think you are.",
+          "start": 17.048,
+          "end": 19.874
+        },
+        {
+          "text": "Your body has changed since you were a child.",
+          "start": 20.883,
+          "end": 23.307
+        },
+        {
+          "text": "Many of your cells have been replaced.",
+          "start": 23.72,
+          "end": 25.59
+        },
+        {
+          "text": "Your face has changed. Your tastes have changed.",
+          "start": 25.975,
+          "end": 28.892
+        },
+        {
+          "text": "Beliefs you once held with total conviction have quietly disappeared.",
+          "start": 29.396,
+          "end": 33.619
+        },
+        {
+          "text": "The person you were ten years ago might disagree with most of what you believe today.",
+          "start": 33.922,
+          "end": 38.701
+        },
+        {
+          "text": "And yet, when you look at an old photograph…",
+          "start": 39.481,
+          "end": 42.355
+        },
+        {
+          "text": "you know that child is you.",
+          "start": 42.814,
+          "end": 46.258
+        },
+        {
+          "text": "So what exactly are you recognising?",
+          "start": 47.175,
+          "end": 49.096
+        },
+        {
+          "text": "The body?",
+          "start": 50.014,
+          "end": 50.564
+        },
+        {
+          "text": "The memories?",
+          "start": 51.482,
+          "end": 52.074
+        },
+        {
+          "text": "Or something that seems to stay the same while everything else changes?",
+          "start": 52.992,
+          "end": 56.865
+        },
+        {
+          "text": "For thousands of years, philosophers and spiritual traditions have tried to answer that.",
+          "start": 57.874,
+          "end": 62.685
+        },
+        {
+          "text": "One of the strangest answers is a diagram from 1921, called The Vehicles of the Soul.",
+          "start": 63.254,
+          "end": 68.106
+        },
+        {
+          "text": "At first glance it looks like an ordinary chart.",
+          "start": 69.115,
+          "end": 71.882
+        },
+        {
+          "text": "But the longer you look, the stranger its idea becomes.",
+          "start": 72.524,
+          "end": 75.793
+        },
+        {
+          "text": "It suggests that a human being isn't one thing, but a set of layers.",
+          "start": 76.206,
+          "end": 80.638
+        },
+        {
+          "text": "And that the part of you you've spent your life calling \"me\" might only be the outermost one.",
+          "start": 81.023,
+          "end": 86.993
+        },
+        {
+          "text": "Let's peel them back, one at a time.",
+          "start": 87.772,
+          "end": 89.972
+        },
+        {
+          "text": "So let's start with where that diagram came from.",
+          "start": 90.274,
+          "end": 92.355
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "scene_id": "s02-vehicles",
+      "asset_id": "narr-s02-vehicles",
+      "route": "imported",
+      "path": "narration/s02-vehicles/e00f1ec86d183f12.wav",
+      "sha256": "1afc99192f4531d7f3ac4ccc270c06d12f7ffd13a2b042c7035a485405f4f2bb",
+      "fingerprint": "e00f1ec86d183f1262cb9324ad1c0afaef286830c8562fc55986a2b75a813736",
+      "cached": true,
+      "duration_seconds": 64.369,
+      "sample_rate": 48000,
+      "channels": 1,
+      "integrated_lufs": -20.1,
+      "true_peak_dbtp": -3.0,
+      "leading_silence_seconds": 0.0,
+      "trailing_silence_seconds": 0.0,
+      "sentences": [
+        {
+          "text": "The diagram comes from First Principles of Theosophy, by C.",
+          "start": 0.0,
+          "end": 3.792
+        },
+        {
+          "text": "Jinarajadasa, a Theosophist from what is now Sri Lanka, who later led the Theosophical Society.",
+          "start": 4.342,
+          "end": 10.442
+        },
+        {
+          "text": "It describes four vehicles. The physical body acts.",
+          "start": 11.314,
+          "end": 14.697
+        },
+        {
+          "text": "The astral body feels. The mental body thinks.",
+          "start": 15.0,
+          "end": 18.38
+        },
+        {
+          "text": "And the causal body is the one the soul evolves with: the part that's meant to last.",
+          "start": 18.949,
+          "end": 24.312
+        },
+        {
+          "text": "\"Vehicle\" is the key word.",
+          "start": 25.321,
+          "end": 27.072
+        },
+        {
+          "text": "Here a body isn't only something you can touch.",
+          "start": 27.53,
+          "end": 30.287
+        },
+        {
+          "text": "It's an instrument.",
+          "start": 31.067,
+          "end": 32.183
+        },
+        {
+          "text": "You use your eyes to see, your ears to hear, your hands to touch.",
+          "start": 32.963,
+          "end": 37.607
+        },
+        {
+          "text": "Each gives you a different kind of experience…",
+          "start": 38.112,
+          "end": 40.308
+        },
+        {
+          "text": "but none of them is the whole of you.",
+          "start": 40.767,
+          "end": 42.126
+        },
+        {
+          "text": "Theosophy takes that idea much further: what if your feelings and your thoughts are instruments too?",
+          "start": 43.043,
+          "end": 48.073
+        },
+        {
+          "text": "To be clear, this is a spiritual tradition, not a scientific description of human anatomy.",
+          "start": 49.083,
+          "end": 54.817
+        },
+        {
+          "text": "But it raises a real question.",
+          "start": 55.459,
+          "end": 57.088
+        },
+        {
+          "text": "Are these just functions of one body…",
+          "start": 57.501,
+          "end": 59.527
+        },
+        {
+          "text": "or do they point to something more?",
+          "start": 59.985,
+          "end": 61.828
+        },
+        {
+          "text": "Let's look at each layer.",
+          "start": 62.837,
+          "end": 64.362
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "scene_id": "s03-physical",
+      "asset_id": "narr-s03-physical",
+      "route": "imported",
+      "path": "narration/s03-physical/a8362ebede29eb41.wav",
+      "sha256": "2f39b0ec517127ff9f87cb8210f2ffb503b4597b964e30788f0d725370886fa2",
+      "fingerprint": "a8362ebede29eb41c1e77e7a416ffb263b16656cd31e8e1cf3eaf4195d43b445",
+      "cached": true,
+      "duration_seconds": 42.11,
+      "sample_rate": 48000,
+      "channels": 1,
+      "integrated_lufs": -20.1,
+      "true_peak_dbtp": -3.0,
+      "leading_silence_seconds": 0.0,
+      "trailing_silence_seconds": 0.0,
+      "sentences": [
+        {
+          "text": "This is the layer we know best.",
+          "start": 0.0,
+          "end": 1.974
+        },
+        {
+          "text": "The body lets us move, touch, speak and act.",
+          "start": 2.525,
+          "end": 6.033
+        },
+        {
+          "text": "Through it we feel heat, pressure, pain, hunger and exhaustion.",
+          "start": 6.538,
+          "end": 11.261
+        },
+        {
+          "text": "Imagine touching a hot surface.",
+          "start": 12.133,
+          "end": 13.939
+        },
+        {
+          "text": "Your nerves register it, your body reacts, and you pull your hand away.",
+          "start": 14.508,
+          "end": 18.644
+        },
+        {
+          "text": "A physical event, and a physical response.",
+          "start": 18.993,
+          "end": 21.614
+        },
+        {
+          "text": "But it rarely ends there.",
+          "start": 22.623,
+          "end": 24.161
+        },
+        {
+          "text": "One person feels fear. Another feels curiosity.",
+          "start": 24.574,
+          "end": 27.882
+        },
+        {
+          "text": "Someone else remembers an old injury.",
+          "start": 28.267,
+          "end": 29.961
+        },
+        {
+          "text": "The event is the same.",
+          "start": 30.741,
+          "end": 32.039
+        },
+        {
+          "text": "The experience isn't.",
+          "start": 32.708,
+          "end": 33.938
+        },
+        {
+          "text": "There's a difference between something happening to your body…",
+          "start": 34.855,
+          "end": 37.317
+        },
+        {
+          "text": "and what it means to you.",
+          "start": 37.775,
+          "end": 39.216
+        },
+        {
+          "text": "And that brings us to the next layer.",
+          "start": 40.087,
+          "end": 42.11
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "scene_id": "s04-astral",
+      "asset_id": "narr-s04-astral",
+      "route": "imported",
+      "path": "narration/s04-astral/a1196d0499cb8fbb.wav",
+      "sha256": "4c298ef0a4181b0fa87ed22a85a58bd2c52a70331eb961a32ddc9f393c9c72f6",
+      "fingerprint": "a1196d0499cb8fbb82633cf3458313acca917f60daa381021c5f0f30b4529a7c",
+      "cached": true,
+      "duration_seconds": 80.862,
+      "sample_rate": 48000,
+      "channels": 1,
+      "integrated_lufs": -20.1,
+      "true_peak_dbtp": -3.1,
+      "leading_silence_seconds": 0.0,
+      "trailing_silence_seconds": 0.0,
+      "sentences": [
+        {
+          "text": "So what is an astral body?",
+          "start": 0.0,
+          "end": 1.726
+        },
+        {
+          "text": "In the diagram, it's the vehicle of emotions and desires.",
+          "start": 2.735,
+          "end": 6.005
+        },
+        {
+          "text": "Its job is to feel.",
+          "start": 6.509,
+          "end": 7.83
+        },
+        {
+          "text": "It's not an organ that biology recognises.",
+          "start": 8.133,
+          "end": 10.476
+        },
+        {
+          "text": "It belongs to the Theosophical tradition.",
+          "start": 11.045,
+          "end": 13.023
+        },
+        {
+          "text": "But think about something ordinary: a message from someone you care about.",
+          "start": 13.894,
+          "end": 17.778
+        },
+        {
+          "text": "The physical event is simple.",
+          "start": 18.237,
+          "end": 20.372
+        },
+        {
+          "text": "Light reaches your eyes, and you read some words.",
+          "start": 20.784,
+          "end": 23.353
+        },
+        {
+          "text": "The experience isn't simple at all.",
+          "start": 24.362,
+          "end": 26.69
+        },
+        {
+          "text": "Excitement, affection, anxiety, disappointment…",
+          "start": 27.561,
+          "end": 31.52
+        },
+        {
+          "text": "even indifference. The words on the screen don't explain any of that.",
+          "start": 31.979,
+          "end": 36.272
+        },
+        {
+          "text": "Your expectations, your memories and what you want from that person do.",
+          "start": 36.84,
+          "end": 40.284
+        },
+        {
+          "text": "And this is where we get into trouble, because we often confuse feelings with facts.",
+          "start": 41.064,
+          "end": 45.604
+        },
+        {
+          "text": "We feel rejected, and decide someone has rejected us.",
+          "start": 46.062,
+          "end": 49.325
+        },
+        {
+          "text": "We feel threatened, and assume there's danger.",
+          "start": 49.738,
+          "end": 52.036
+        },
+        {
+          "text": "We want something badly, and start to believe that having it will make us happy.",
+          "start": 52.421,
+          "end": 56.629
+        },
+        {
+          "text": "An emotion is a real experience.",
+          "start": 57.547,
+          "end": 59.385
+        },
+        {
+          "text": "But the story we attach to it isn't always true.",
+          "start": 60.028,
+          "end": 62.761
+        },
+        {
+          "text": "Whether or not you believe in an astral body, the point stands: we don't just experience the world.",
+          "start": 63.632,
+          "end": 70.062
+        },
+        {
+          "text": "We experience it through an emotional landscape that shapes what we notice, what we remember and what we do.",
+          "start": 70.411,
+          "end": 76.182
+        },
+        {
+          "text": "Which brings us to the next layer, underneath the feelings: thought.",
+          "start": 77.191,
+          "end": 80.849
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "scene_id": "s05-mental",
+      "asset_id": "narr-s05-mental",
+      "route": "imported",
+      "path": "narration/s05-mental/d5ca894b48cf678f.wav",
+      "sha256": "b25ea9c9b661c3f63e41f58d63b0d6ef3fea995bcd48a9af50eb5ca86e0a2ee1",
+      "fingerprint": "d5ca894b48cf678f99f0590aa4b82c7fc4ae7f2c69ba290f03f000a13d521819",
+      "cached": true,
+      "duration_seconds": 62.661,
+      "sample_rate": 48000,
+      "channels": 1,
+      "integrated_lufs": -20.2,
+      "true_peak_dbtp": -3.1,
+      "leading_silence_seconds": 0.0,
+      "trailing_silence_seconds": 0.336,
+      "sentences": [
+        {
+          "text": "The diagram splits the mental body in two.",
+          "start": 0.0,
+          "end": 2.313
+        },
+        {
+          "text": "The lower mental deals in concrete thoughts.",
+          "start": 2.863,
+          "end": 5.551
+        },
+        {
+          "text": "Calculating, comparing, planning, wondering what someone meant by that.",
+          "start": 6.056,
+          "end": 10.194
+        },
+        {
+          "text": "The higher mental deals in abstract ideas.",
+          "start": 11.066,
+          "end": 14.203
+        },
+        {
+          "text": "Justice, freedom, truth, infinity. Things you can't pick up and examine.",
+          "start": 14.772,
+          "end": 19.917
+        },
+        {
+          "text": "And the mind can do more: imagine things that don't exist yet, question what everyone around you accepts, and hold on to principles long after the moment that formed them has passed.",
+          "start": 20.266,
+          "end": 29.965
+        },
+        {
+          "text": "You can work out what a bridge will cost.",
+          "start": 30.974,
+          "end": 33.471
+        },
+        {
+          "text": "That's a practical problem. Or you can ask why societies build bridges at all, and whether getting from one place to another should be a right.",
+          "start": 33.883,
+          "end": 41.707
+        },
+        {
+          "text": "Same bridge. A different level of thought.",
+          "start": 42.093,
+          "end": 44.958
+        },
+        {
+          "text": "In Jinarajadasa's account, the point of experience isn't to collect information.",
+          "start": 45.738,
+          "end": 49.908
+        },
+        {
+          "text": "It's to extract something that lasts.",
+          "start": 50.211,
+          "end": 52.305
+        },
+        {
+          "text": "Fail enough times, and the failure passes…",
+          "start": 52.873,
+          "end": 55.381
+        },
+        {
+          "text": "but the patience it taught you might stay.",
+          "start": 55.839,
+          "end": 58.194
+        },
+        {
+          "text": "Which leads to the strangest layer of all.",
+          "start": 59.112,
+          "end": 62.667
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "scene_id": "s06-causal",
+      "asset_id": "narr-s06-causal",
+      "route": "imported",
+      "path": "narration/s06-causal/61c7e7d0674475f8.wav",
+      "sha256": "60a4b5e23178921cb457f7aed21d631fa656083ef9695e3fc1ed2e309db3e7ba",
+      "fingerprint": "61c7e7d0674475f89b81a196045643693d90b43eec41cfe43a8bc372418a2661",
+      "cached": true,
+      "duration_seconds": 56.048,
+      "sample_rate": 48000,
+      "channels": 1,
+      "integrated_lufs": -20.0,
+      "true_peak_dbtp": -3.1,
+      "leading_silence_seconds": 0.0,
+      "trailing_silence_seconds": 0.0,
+      "sentences": [
+        {
+          "text": "What part of you would last if everything else fell away?",
+          "start": 0.0,
+          "end": 3.305
+        },
+        {
+          "text": "The diagram's answer is the causal body, described as the permanent vehicle of the soul: the part that keeps what you become, while the other layers are eventually discarded.",
+          "start": 4.314,
+          "end": 13.718
+        },
+        {
+          "text": "Think of two people who go through the same hardship.",
+          "start": 14.59,
+          "end": 17.166
+        },
+        {
+          "text": "One becomes bitter. The other becomes kinder.",
+          "start": 17.469,
+          "end": 21.13
+        },
+        {
+          "text": "The event didn't decide who they became.",
+          "start": 21.699,
+          "end": 23.578
+        },
+        {
+          "text": "What they made of it did.",
+          "start": 23.927,
+          "end": 25.717
+        },
+        {
+          "text": "In Theosophy, those lasting qualities are carried from one life to the next.",
+          "start": 26.727,
+          "end": 31.415
+        },
+        {
+          "text": "That's tied to its beliefs about reincarnation.",
+          "start": 31.828,
+          "end": 34.206
+        },
+        {
+          "text": "And there's no scientific evidence that a causal body exists, stores anything, or survives death.",
+          "start": 34.986,
+          "end": 40.843
+        },
+        {
+          "text": "But set those claims aside, and the question is still worth asking: what actually becomes part of who you are?",
+          "start": 41.761,
+          "end": 48.191
+        },
+        {
+          "text": "What happens to you…",
+          "start": 49.2,
+          "end": 50.222
+        },
+        {
+          "text": "or what you become because of it?",
+          "start": 50.681,
+          "end": 52.107
+        },
+        {
+          "text": "And this idea of layers is much older than 1921.",
+          "start": 53.117,
+          "end": 56.039
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "scene_id": "s07-sheaths",
+      "asset_id": "narr-s07-sheaths",
+      "route": "imported",
+      "path": "narration/s07-sheaths/3a34dbb18f68048c.wav",
+      "sha256": "10b2fe6c5bb753517e167fe8c3491f5477810099529c5164c74775dd8d9d4b3c",
+      "fingerprint": "3a34dbb18f68048cede0a262b0636dbce7085c4715723f4e3af0cbaf192e3c38",
+      "cached": true,
+      "duration_seconds": 51.645,
+      "sample_rate": 48000,
+      "channels": 1,
+      "integrated_lufs": -20.0,
+      "true_peak_dbtp": -3.1,
+      "leading_silence_seconds": 0.0,
+      "trailing_silence_seconds": 0.0,
+      "sentences": [
+        {
+          "text": "The Taittiriya Upanishad describes the human being through five koshas, or sheaths.",
+          "start": 0.0,
+          "end": 4.971
+        },
+        {
+          "text": "The physical sheath, sustained by food.",
+          "start": 5.842,
+          "end": 8.008
+        },
+        {
+          "text": "The vital sheath of breath.",
+          "start": 8.513,
+          "end": 10.659
+        },
+        {
+          "text": "The mental sheath. The sheath of discernment.",
+          "start": 10.961,
+          "end": 14.425
+        },
+        {
+          "text": "And the sheath of bliss.",
+          "start": 14.994,
+          "end": 16.983
+        },
+        {
+          "text": "But there's an important difference.",
+          "start": 17.993,
+          "end": 19.828
+        },
+        {
+          "text": "In Advaita Vedanta, these aren't five bodies hiding inside each other.",
+          "start": 20.286,
+          "end": 24.286
+        },
+        {
+          "text": "They're coverings. The true Self, Atman, isn't any one of them.",
+          "start": 24.699,
+          "end": 28.392
+        },
+        {
+          "text": "The search isn't for another hidden body…",
+          "start": 28.777,
+          "end": 30.854
+        },
+        {
+          "text": "it's to see what was never covered at all.",
+          "start": 31.313,
+          "end": 33.481
+        },
+        {
+          "text": "The two maps don't match.",
+          "start": 34.261,
+          "end": 35.645
+        },
+        {
+          "text": "They count different layers, and they rest on different ideas of the self.",
+          "start": 36.214,
+          "end": 40.072
+        },
+        {
+          "text": "But it's striking that different traditions, centuries apart, kept asking the same thing: is the body you can see really the whole story?",
+          "start": 40.99,
+          "end": 48.858
+        },
+        {
+          "text": "So what does science say?",
+          "start": 49.775,
+          "end": 51.651
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "scene_id": "s08-science",
+      "asset_id": "narr-s08-science",
+      "route": "imported",
+      "path": "narration/s08-science/26fda7fada1bc001.wav",
+      "sha256": "e6b4bb05f0f439f616341b1cb8853564384459d36f4670aa6788c75ae93d844b",
+      "fingerprint": "26fda7fada1bc0011ac379a0064544c1584ec6df359341a878932a8fb1b8d966",
+      "cached": true,
+      "duration_seconds": 104.248,
+      "sample_rate": 48000,
+      "channels": 1,
+      "integrated_lufs": -20.1,
+      "true_peak_dbtp": -3.1,
+      "leading_silence_seconds": 0.0,
+      "trailing_silence_seconds": 0.0,
+      "sentences": [
+        {
+          "text": "So has neuroscience proven the ancient traditions right?",
+          "start": 0.0,
+          "end": 3.417
+        },
+        {
+          "text": "No. There's no evidence of astral or causal bodies.",
+          "start": 4.426,
+          "end": 8.235
+        },
+        {
+          "text": "But research on what scientists call bodily self-consciousness paints a picture that's far from simple.",
+          "start": 9.106,
+          "end": 15.29
+        },
+        {
+          "text": "It breaks being yourself into several experiences.",
+          "start": 15.593,
+          "end": 18.239
+        },
+        {
+          "text": "The feeling that this body is yours.",
+          "start": 18.807,
+          "end": 20.716
+        },
+        {
+          "text": "That you're located here. That you caused your own movements.",
+          "start": 21.064,
+          "end": 24.816
+        },
+        {
+          "text": "And that you see the world from your own point of view.",
+          "start": 25.274,
+          "end": 29.289
+        },
+        {
+          "text": "But can those feelings be fooled?",
+          "start": 30.298,
+          "end": 32.048
+        },
+        {
+          "text": "They can. In 1998, two researchers showed that those experiences can be pulled apart.",
+          "start": 33.057,
+          "end": 40.79
+        },
+        {
+          "text": "In the rubber hand illusion, your real hand is hidden, and a rubber hand sits in front of you.",
+          "start": 41.294,
+          "end": 46.826
+        },
+        {
+          "text": "Both are stroked with a brush at the same time…",
+          "start": 47.128,
+          "end": 49.806
+        },
+        {
+          "text": "and some people start to feel the rubber hand is theirs.",
+          "start": 50.264,
+          "end": 53.581
+        },
+        {
+          "text": "Think about that. The sense that your body belongs to you, the most obvious thing in the world, is something your brain builds.",
+          "start": 54.361,
+          "end": 62.446
+        },
+        {
+          "text": "Scientists also study interoception: how we sense our own heartbeat, our breathing, our hunger.",
+          "start": 63.363,
+          "end": 70.36
+        },
+        {
+          "text": "Those signals feed into our emotions, and into our sense of being present in a body at all.",
+          "start": 70.772,
+          "end": 77.069
+        },
+        {
+          "text": "Researchers are now studying how the rhythms of the body, the beating heart, the breath, interact with the brain in consciousness, emotion and the sense of self.",
+          "start": 77.454,
+          "end": 86.236
+        },
+        {
+          "text": "None of this proves a soul.",
+          "start": 87.107,
+          "end": 89.056
+        },
+        {
+          "text": "But it does challenge the simple idea that being a self is just having a body.",
+          "start": 89.698,
+          "end": 94.653
+        },
+        {
+          "text": "Science and philosophy haven't reached the same answer.",
+          "start": 95.662,
+          "end": 98.133
+        },
+        {
+          "text": "But they might be circling the same extraordinary problem from different sides.",
+          "start": 98.775,
+          "end": 102.204
+        },
+        {
+          "text": "So where does that leave us?",
+          "start": 102.983,
+          "end": 104.235
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "scene_id": "s09-what-are-you",
+      "asset_id": "narr-s09-what-are-you",
+      "route": "imported",
+      "path": "narration/s09-what-are-you/9059ebe4bdf38836.wav",
+      "sha256": "5c35e3a3949f30264dfeb79ad4826db5d2530e5a8020181f6e59cf68e568f620",
+      "fingerprint": "9059ebe4bdf388362d21eca5cb593f97f98efa5b83d8f814440d294752519383",
+      "cached": true,
+      "duration_seconds": 111.839,
+      "sample_rate": 48000,
+      "channels": 1,
+      "integrated_lufs": -19.9,
+      "true_peak_dbtp": -3.1,
+      "leading_silence_seconds": 0.0,
+      "trailing_silence_seconds": 0.0,
+      "sentences": [
+        {
+          "text": "Your body changes. Your emotions shift.",
+          "start": 0.0,
+          "end": 2.922
+        },
+        {
+          "text": "Your thoughts contradict each other.",
+          "start": 3.472,
+          "end": 4.991
+        },
+        {
+          "text": "Even your memories aren't perfect recordings.",
+          "start": 5.495,
+          "end": 7.696
+        },
+        {
+          "text": "And yet, tomorrow morning, you'll wake up and know you're the same person who fell asleep.",
+          "start": 8.568,
+          "end": 13.777
+        },
+        {
+          "text": "What gives you that continuity?",
+          "start": 14.786,
+          "end": 16.628
+        },
+        {
+          "text": "One answer: the self is a process, built from the brain, the body, memory and the world around you.",
+          "start": 17.637,
+          "end": 24.786
+        },
+        {
+          "text": "Vedanta says the true Self is deeper than body and mind.",
+          "start": 25.245,
+          "end": 28.399
+        },
+        {
+          "text": "Theosophy says a soul moves through a series of vehicles.",
+          "start": 28.812,
+          "end": 32.774
+        },
+        {
+          "text": "These are different claims, and none of them has been proven.",
+          "start": 33.16,
+          "end": 36.215
+        },
+        {
+          "text": "But there's something useful in the asking.",
+          "start": 36.994,
+          "end": 38.99
+        },
+        {
+          "text": "Most of the time, we become whatever has our attention.",
+          "start": 39.293,
+          "end": 42.195
+        },
+        {
+          "text": "When the body hurts, we become the pain.",
+          "start": 42.764,
+          "end": 45.057
+        },
+        {
+          "text": "When anger rises, we become the anger.",
+          "start": 45.406,
+          "end": 48.424
+        },
+        {
+          "text": "And yet we can also watch it.",
+          "start": 49.341,
+          "end": 51.334
+        },
+        {
+          "text": "We can notice we're angry without acting on it.",
+          "start": 51.747,
+          "end": 53.93
+        },
+        {
+          "text": "Question a belief without losing ourselves.",
+          "start": 54.316,
+          "end": 56.358
+        },
+        {
+          "text": "Feel a desire without letting it decide for us.",
+          "start": 56.862,
+          "end": 59.936
+        },
+        {
+          "text": "That ability to step back, to have an experience without becoming it completely, is easy to overlook.",
+          "start": 60.807,
+          "end": 66.541
+        },
+        {
+          "text": "It doesn't prove a higher self, or an immortal soul.",
+          "start": 67.11,
+          "end": 69.988
+        },
+        {
+          "text": "But it's a reason not to define yourself so narrowly.",
+          "start": 70.63,
+          "end": 74.029
+        },
+        {
+          "text": "Maybe the real lesson of the diagram isn't that you have four invisible bodies.",
+          "start": 75.039,
+          "end": 80.8
+        },
+        {
+          "text": "It's that you can't understand a person by looking at only one layer.",
+          "start": 81.213,
+          "end": 85.397
+        },
+        {
+          "text": "We're bodies. We're feelings.",
+          "start": 86.15,
+          "end": 88.171
+        },
+        {
+          "text": "We're thinking minds. And we're creatures who can think about ideas far beyond staying alive.",
+          "start": 88.675,
+          "end": 93.531
+        },
+        {
+          "text": "Whether those are vehicles of a soul, or parts of one living mind, is still an open question.",
+          "start": 93.834,
+          "end": 99.096
+        },
+        {
+          "text": "And maybe that's exactly why it's worth asking.",
+          "start": 99.665,
+          "end": 102.243
+        },
+        {
+          "text": "So if everything about you is constantly changing…",
+          "start": 103.023,
+          "end": 105.54
+        },
+        {
+          "text": "what is the part of you that knows it's changing?",
+          "start": 105.999,
+          "end": 108.075
+        },
+        {
+          "text": "Leave a comment: which layer do you think you are?",
+          "start": 108.993,
+          "end": 111.825
+        }
+      ],
+      "warnings": []
+    }
+  ],
+  "missing": [],
+  "warnings": []
+}

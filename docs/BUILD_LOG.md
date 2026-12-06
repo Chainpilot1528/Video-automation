@@ -972,3 +972,43 @@ The user asked for the reference's chapter devices: a glowing "LEVEL 2 · SOCRAT
 - **Pause:** the beat before a short line is now **0.4 s**, at the user's request. It applies in 7 places; the longest pause is 0.95 s, before "Bias showed up sometimes…". Narration is 572.8 s.
 - **Fixed on review:** labels sat one band too high (`LABEL_ABOVE` 380 → 110); long names wrapped (the label box is now 0.75 wide and the `chapter` style smaller); "LEVEL N" on the cards was too small.
 - **Tests:** titles are recorded in the core map and not carved; the labels, shade and camera ride are checked in the compiled map move.
+
+---
+
+## 2026-10-26: Voice audition and the "observer" preset
+
+A viewer commented on a published video that the Reckoner voice sounded "mechanical, unnatural".
+- **David voice ruled out:** the user's preferred alternative was an ElevenLabs library voice, "David", that resembles Sir David Attenborough. It was ruled out on rights grounds: impersonating a real person, and it can't be cloned without consent. ElevenLabs pricing was reviewed as a paid option (Starter about $6/month, Creator about $22/month); not adopted.
+- **Audition:** from an outside creative brief (borrow narrator *qualities*, never an identity), one original 30-second script was read four ways: Reckoner as the baseline, plus three Qwen Ryan blends with different delivery instructions (A Intellectual Observer, B Dark Investigator, C Cinematic Philosopher). All were humanized, with a music bed, level-matched. The user chose **blend A** as most human.
+- **`observer` preset:** Qwen3-TTS CustomVoice Ryan, the blend A instruction, humanized, speed 1.0, with a new `observer` style (lowshelf +3 dB at 170 Hz, -1.5 dB at 1 kHz, +3 dB above 3 kHz, then the documentary dynamics). Reckoner and sage are unchanged.
+- Measurement note: the pure-Python pitch estimator locks onto a sustained music-bed chord, so audition takes with a bed can't be pitch-measured.
+
+## 2026-11-08: Retention checks for shorts and full-length videos
+
+- The owner asked for the "viral-video-skills" ideas (hooks, re-hooks, chapter hand-offs, visual pace, checks
+  before posting) on every new short and full-length video. Written as our own code; the folder has no licence.
+- `pipeline script retention`: hook, a fresh reason to stay every 8 s (short) or 60 s (full length), chapter hooks
+  and hand-offs, spoken-line checks, one ask, a score out of 100 (pass = 90+ with no FAIL).
+- `pipeline visuals pace`: new-shot rate and the longest holds, from the compiled timeline or a finished video.
+- `pipeline qa posting`: format, moving first frame, voice start, time after the last word, loudness, plus the
+  manual mute / eyes-closed / stranger tests.
+- Tests: `tests/test_retention.py`.
+- First results on "What If Social Media Is Plato's Cave?": script 61/100 (six chapters end without a line into the
+  next, two flat stretches of about 70 s); a new visual every 10.8 s (aim 8); the 4K master opens on a black frame
+  (the first scene fades in from black). The painting short: a new shot every 3.0 s, voice starts at about 0.6-1.0 s.
+- Fixed the black opening: the first scene no longer fades up from black, and the first beat's layers that start at
+  0 show on frame 1 (their motion still plays). Later scenes keep their transitions. `qa posting` now judges the
+  first frame by its brightest pixels, so a dark-canvas opening with a picture on it counts as visible. Checked on a
+  new Plato's Cave preview (`…-preview-24cf5d4029d2.mp4`): READY. The 4K master needs a re-render to pick it up.
+
+
+## 2026-11-10: "The Descent", the levels style
+
+- New template family `descent` (six templates: cold open, level card, key line, thinker card, double exposure, burst),
+  for long videos in the pattern of the owner's reference video, faceless: paintings and real clips under the cloned
+  voice, no presenter on camera.
+- Two new layer fields: `opacity` (see-through layers, for double exposures and light leaks) and `fit: "cover"` (an
+  image fills its box and crops the overflow, so a painting plays like full-frame footage). New shape colour `gold`
+  (the thinker card's frame).
+- Template previews can use stand-in paintings and portraits; `docs/templates/descent-demo.mp4` shows all six on real
+  public-domain paintings. Docs: OPERATIONS.md "The Descent".

@@ -58,6 +58,9 @@ Full setup, including FFmpeg, is in `docs/INSTALL.md`. The architecture is in `d
 | `pipeline script draft <path> --provider ollama|voicebox [--minutes]` | working (local AI draft to script/drafts/) |
 | `pipeline script validate <path>` | working |
 | `pipeline script approve / revoke <path> --by NAME` | working (human decision) |
+| `pipeline script retention <path-or-script.txt> [--mode short|long]` | working (hook, re-hooks, chapter hand-offs, spoken lines, one ask) |
+| `pipeline visuals pace <path-or-video> [--mode short|long]` | working (how often something new appears on screen) |
+| `pipeline qa posting <video> [--mode short|long]` | working (first frame, voice start, dead air, loudness, manual tests) |
 | `pipeline assets report <path> [--json] [--strict]` | working |
 | `pipeline assets add <path> <file> --id --type --method ... [--dry-run]` | working (manual intake) |
 | `pipeline assets derive <path> <parent> <file> --id` | working |
@@ -84,6 +87,7 @@ Full setup, including FFmpeg, is in `docs/INSTALL.md`. The architecture is in `d
 | `pipeline qa report <path> [--profile master/preview] [--skip-media]` | working (JSON + Markdown report) |
 | `pipeline qa waive <path> "<code>@<subject>" --by NAME --rationale TEXT` | working (human decision) |
 | `pipeline qa signoff <path> --by NAME --checklist-done` / `qa revoke` | working (human decision; publishing stays manual) |
+| `pipeline youtube seo <path> [--profile master/preview]` | working (`youtube/seo.md` from the timeline and `youtube/seo.json`) |
 
 Exit codes: `0` ok, `1` check/validation failure, `2` usage error, `3` not implemented, `4` configuration error.
 

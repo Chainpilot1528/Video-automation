@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "project_id": "who-do-institutions-really-serve",
+  "title": "Who Do Institutions Really Serve?",
+  "working_title": "",
+  "language": "en",
+  "target_platforms": [
+    "youtube"
+  ],
+  "output_profiles": [
+    "preview",
+    "master_16x9"
+  ],
+  "frame_rate": 25.0,
+  "resolution": {
+    "width": 2560,
+    "height": 1440
+  },
+  "audio_sample_rate": 48000,
+  "paths": {
+    "brief": "brief.md",
+    "research_ledger": "research/ledger.json",
+    "script": "script/script.md",
+    "scenes": "scenes.json",
+    "asset_registry": "assets/registry.json",
+    "approvals": "approvals.json",
+    "visual_plan": "visuals.json"
+  },
+  "project_status": "script_approved",
+  "created_at": "2026-11-19T18:31:00Z",
+  "updated_at": "2026-11-19T18:41:39Z",
+  "tool_versions": {},
+  "music": null,
+  "theme": "signal"
+}

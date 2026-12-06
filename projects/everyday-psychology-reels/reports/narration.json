@@ -1,0 +1,895 @@
+{
+  "schema_version": "1.0",
+  "project_id": "everyday-psychology-reels",
+  "built_at": "2026-12-04T10:39:31Z",
+  "provider": null,
+  "voice": null,
+  "chunks": [
+    {
+      "scene_id": "r01-end-of-history",
+      "asset_id": "narr-r01-end-of-history",
+      "route": "imported",
+      "path": "narration/r01-end-of-history/3855be4b83248bda.wav",
+      "sha256": "6fc065ab6aba3b54a158846e4501da7bead8e0bd2722bc7a741e32317564bb65",
+      "fingerprint": "3855be4b83248bdafd688e8d4c7acaca7a9dbfdd3471567ccb495dc25490bfd4",
+      "cached": true,
+      "duration_seconds": 40.465,
+      "sample_rate": 48000,
+      "channels": 1,
+      "integrated_lufs": -18.9,
+      "true_peak_dbtp": -3.1,
+      "leading_silence_seconds": 0.0,
+      "trailing_silence_seconds": 0.0,
+      "sentences": [
+        {
+          "text": "Think about who you were ten years ago.",
+          "start": 0.0,
+          "end": 1.874
+        },
+        {
+          "text": "You've changed a lot, right?",
+          "start": 2.168,
+          "end": 4.308
+        },
+        {
+          "text": "In twenty thirteen, psychologists including Daniel Gilbert asked more than nineteen thousand people about change.",
+          "start": 4.859,
+          "end": 10.835
+        },
+        {
+          "text": "People of every age expected to change very little in the next ten years.",
+          "start": 11.128,
+          "end": 15.437
+        },
+        {
+          "text": "But people ten years older said they'd changed a lot.",
+          "start": 15.73,
+          "end": 18.037
+        },
+        {
+          "text": "They even tested it with music.",
+          "start": 18.33,
+          "end": 19.95
+        },
+        {
+          "text": "People would pay a hundred and twenty-nine dollars to see their favourite band in ten years.",
+          "start": 20.244,
+          "end": 24.417
+        },
+        {
+          "text": "But only eighty dollars to see the band they loved ten years ago, next week.",
+          "start": 24.711,
+          "end": 28.533
+        },
+        {
+          "text": "They called it the end of history illusion.",
+          "start": 28.827,
+          "end": 31.086
+        },
+        {
+          "text": "We see how far we've come, and assume we've arrived.",
+          "start": 31.38,
+          "end": 34.29
+        },
+        {
+          "text": "So the person you are now?",
+          "start": 34.583,
+          "end": 36.288
+        },
+        {
+          "text": "Probably not the final version.",
+          "start": 36.839,
+          "end": 38.389
+        },
+        {
+          "text": "Comment who you were ten years ago.",
+          "start": 38.683,
+          "end": 40.453
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "scene_id": "r02-younger-body",
+      "asset_id": "narr-r02-younger-body",
+      "route": "imported",
+      "path": "narration/r02-younger-body/6f7cc12e54f1e00a.wav",
+      "sha256": "3a5958b48801e8ccdcd29e95c88fa559ea59c8b6ab86b8085c5864ebcec20c75",
+      "fingerprint": "6f7cc12e54f1e00af16c9ea4c21e784e8136f26186fb168273ea56e2f9dd9ab6",
+      "cached": true,
+      "duration_seconds": 35.441,
+      "sample_rate": 48000,
+      "channels": 1,
+      "integrated_lufs": -19.6,
+      "true_peak_dbtp": -3.1,
+      "leading_silence_seconds": 0.0,
+      "trailing_silence_seconds": 0.0,
+      "sentences": [
+        {
+          "text": "The average cell in your body may be less than ten years old.",
+          "start": 0.0,
+          "end": 2.806
+        },
+        {
+          "text": "The lining of your gut renews every three to five days.",
+          "start": 3.1,
+          "end": 6.233
+        },
+        {
+          "text": "Your red blood cells last about four months.",
+          "start": 6.527,
+          "end": 8.772
+        },
+        {
+          "text": "In two thousand and five, a team in Sweden led by Jonas Frisén dated human cells using carbon left in the air by nuclear bomb tests.",
+          "start": 9.066,
+          "end": 16.262
+        },
+        {
+          "text": "Frisén estimated the average adult cell may be just seven to ten years old.",
+          "start": 16.556,
+          "end": 20.639
+        },
+        {
+          "text": "But not all of you.",
+          "start": 20.933,
+          "end": 22.461
+        },
+        {
+          "text": "The neurons in your cortex are as old as you are.",
+          "start": 22.755,
+          "end": 25.473
+        },
+        {
+          "text": "So most of the stuff you're made of wasn't there ten years ago.",
+          "start": 25.767,
+          "end": 29.099
+        },
+        {
+          "text": "And yet you wake up every morning, sure you're the same person.",
+          "start": 29.393,
+          "end": 32.554
+        },
+        {
+          "text": "So what stays?",
+          "start": 32.848,
+          "end": 33.87
+        },
+        {
+          "text": "Comment what you think.",
+          "start": 34.42,
+          "end": 35.443
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "scene_id": "r03-fake-hand",
+      "asset_id": "narr-r03-fake-hand",
+      "route": "imported",
+      "path": "narration/r03-fake-hand/ac7c9c520e98eca5.wav",
+      "sha256": "aa3169a5a9f8b9c05395330b5d96548e411ae833f455f880dc90462714ffc3a9",
+      "fingerprint": "ac7c9c520e98eca55f70b5d2dd8ae47b6ae949fe8ba6edea7a8664a2ae870030",
+      "cached": true,
+      "duration_seconds": 40.514,
+      "sample_rate": 48000,
+      "channels": 1,
+      "integrated_lufs": -20.1,
+      "true_peak_dbtp": -3.1,
+      "leading_silence_seconds": 0.0,
+      "trailing_silence_seconds": 0.0,
+      "sentences": [
+        {
+          "text": "In ten minutes, your brain can be convinced that a rubber hand is yours.",
+          "start": 0.0,
+          "end": 4.336
+        },
+        {
+          "text": "In nineteen ninety-eight, two scientists, Matthew Botvinick and Jonathan Cohen, hid a person's real hand behind a screen.",
+          "start": 4.629,
+          "end": 11.195
+        },
+        {
+          "text": "In front of them, they put a rubber hand.",
+          "start": 11.489,
+          "end": 13.539
+        },
+        {
+          "text": "Then they stroked both with a paintbrush, at the same time.",
+          "start": 13.832,
+          "end": 17.142
+        },
+        {
+          "text": "After ten minutes, most said they felt the brush on the rubber hand.",
+          "start": 17.436,
+          "end": 21.661
+        },
+        {
+          "text": "Eight of the ten called it \"my hand\" without being asked.",
+          "start": 21.955,
+          "end": 25.58
+        },
+        {
+          "text": "Later brain scans found the illusion can start in about eleven seconds.",
+          "start": 25.873,
+          "end": 29.935
+        },
+        {
+          "text": "So the feeling that your body is yours, the most obvious thing in the world, is something your brain builds.",
+          "start": 30.228,
+          "end": 36.147
+        },
+        {
+          "text": "And a paintbrush can rebuild it.",
+          "start": 36.44,
+          "end": 38.022
+        },
+        {
+          "text": "Send this to someone who'd want to try it.",
+          "start": 38.316,
+          "end": 40.51
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "scene_id": "r04-heartbeat",
+      "asset_id": "narr-r04-heartbeat",
+      "route": "imported",
+      "path": "narration/r04-heartbeat/1fa823305f9f0d4c.wav",
+      "sha256": "4f7b71d25e7805988dd15463ca64e8a798fe4056fc2800d09b952a14f21a350d",
+      "fingerprint": "1fa823305f9f0d4c99929831335664f7410e43156a762cb5ec4795a25bfeb6b1",
+      "cached": true,
+      "duration_seconds": 40.049,
+      "sample_rate": 48000,
+      "channels": 1,
+      "integrated_lufs": -19.5,
+      "true_peak_dbtp": -3.1,
+      "leading_silence_seconds": 0.0,
+      "trailing_silence_seconds": 0.0,
+      "sentences": [
+        {
+          "text": "Try this. Count your heartbeats for thirty seconds, without touching your pulse.",
+          "start": 0.0,
+          "end": 4.297
+        },
+        {
+          "text": "Done?",
+          "start": 4.591,
+          "end": 5.027
+        },
+        {
+          "text": "You probably counted too few.",
+          "start": 5.577,
+          "end": 6.959
+        },
+        {
+          "text": "Scientists have used this exact test since nineteen eighty-one.",
+          "start": 7.252,
+          "end": 10.285
+        },
+        {
+          "text": "In one study of five hundred and seventy-two people, almost all the mistakes were too few beats, not too many.",
+          "start": 10.579,
+          "end": 16.025
+        },
+        {
+          "text": "And when people counted only the beats they truly felt, scores fell by about half.",
+          "start": 16.318,
+          "end": 21.203
+        },
+        {
+          "text": "So many of us aren't feeling our heart at all.",
+          "start": 21.496,
+          "end": 23.808
+        },
+        {
+          "text": "We're guessing. Your body sends signals all day: your heartbeat, your breath, your hunger.",
+          "start": 24.102,
+          "end": 30.569
+        },
+        {
+          "text": "Sensing them is called interoception, and it shapes your emotions and your sense of self.",
+          "start": 30.862,
+          "end": 35.379
+        },
+        {
+          "text": "So how well do you know the body you live in?",
+          "start": 35.672,
+          "end": 37.766
+        },
+        {
+          "text": "Comment how many beats you counted.",
+          "start": 38.317,
+          "end": 40.042
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "scene_id": "r05-shaky-bridge",
+      "asset_id": "narr-r05-shaky-bridge",
+      "route": "imported",
+      "path": "narration/r05-shaky-bridge/09d37228b61f0819.wav",
+      "sha256": "a1ab0b9135d8486d01e02b2d26a4c352bb12c0bf9996fda1eae127ff8de671ba",
+      "fingerprint": "09d37228b61f0819235a3f5e02da91cb5edacc3e181cd34d25eca9e1bcbf1b87",
+      "cached": true,
+      "duration_seconds": 42.063,
+      "sample_rate": 48000,
+      "channels": 1,
+      "integrated_lufs": -19.5,
+      "true_peak_dbtp": -3.0,
+      "leading_silence_seconds": 0.0,
+      "trailing_silence_seconds": 0.0,
+      "sentences": [
+        {
+          "text": "Heart pounding on a first date?",
+          "start": 0.0,
+          "end": 2.317
+        },
+        {
+          "text": "It might not be the person.",
+          "start": 2.867,
+          "end": 4.851
+        },
+        {
+          "text": "In nineteen seventy-four, two psychologists sent a woman to interview men on two bridges in Canada.",
+          "start": 5.145,
+          "end": 10.006
+        },
+        {
+          "text": "One was a narrow suspension bridge, swaying seventy metres above a river.",
+          "start": 10.299,
+          "end": 14.015
+        },
+        {
+          "text": "The other, low and solid.",
+          "start": 14.308,
+          "end": 16.409
+        },
+        {
+          "text": "After a few questions, she gave each man her phone number.",
+          "start": 16.703,
+          "end": 19.817
+        },
+        {
+          "text": "From the solid bridge, two of sixteen called her.",
+          "start": 20.11,
+          "end": 22.581
+        },
+        {
+          "text": "From the shaky bridge, nine of eighteen.",
+          "start": 22.874,
+          "end": 25.004
+        },
+        {
+          "text": "Their hearts were racing from the bridge.",
+          "start": 25.297,
+          "end": 27.266
+        },
+        {
+          "text": "Their brains decided it was her.",
+          "start": 27.56,
+          "end": 29.393
+        },
+        {
+          "text": "It was a small study, and later repeats had mixed results.",
+          "start": 29.686,
+          "end": 33.182
+        },
+        {
+          "text": "But the lesson holds: a feeling is real.",
+          "start": 33.475,
+          "end": 36.661
+        },
+        {
+          "text": "The story about where it came from might not be.",
+          "start": 36.955,
+          "end": 39.288
+        },
+        {
+          "text": "Tag the friend who mistakes nerves for love.",
+          "start": 39.582,
+          "end": 42.052
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "scene_id": "r06-left-out",
+      "asset_id": "narr-r06-left-out",
+      "route": "imported",
+      "path": "narration/r06-left-out/882456e0a484cd9e.wav",
+      "sha256": "178cd9cd759e884ae3403cd6499b687abd4d2e7d69dab031740b4e2db6cab93b",
+      "fingerprint": "882456e0a484cd9eb896644af6a9c57a8c26284337082216b3613de172ed192f",
+      "cached": true,
+      "duration_seconds": 35.812,
+      "sample_rate": 48000,
+      "channels": 1,
+      "integrated_lufs": -19.5,
+      "true_peak_dbtp": -3.1,
+      "leading_silence_seconds": 0.0,
+      "trailing_silence_seconds": 0.0,
+      "sentences": [
+        {
+          "text": "Seen. No reply.",
+          "start": 0.0,
+          "end": 1.744
+        },
+        {
+          "text": "And suddenly you feel rejected.",
+          "start": 2.038,
+          "end": 3.362
+        },
+        {
+          "text": "In two thousand, psychologist Kipling Williams built a simple online game: three players tossing a ball.",
+          "start": 3.656,
+          "end": 8.975
+        },
+        {
+          "text": "fourteen hundred and eighty-six people from sixty-two countries played.",
+          "start": 9.269,
+          "end": 12.124
+        },
+        {
+          "text": "Some were quietly left out.",
+          "start": 12.417,
+          "end": 13.762
+        },
+        {
+          "text": "The ball just stopped coming.",
+          "start": 14.056,
+          "end": 15.561
+        },
+        {
+          "text": "The more they were left out, the worse they felt.",
+          "start": 15.855,
+          "end": 18.641
+        },
+        {
+          "text": "Less control. Less belonging.",
+          "start": 18.935,
+          "end": 21.001
+        },
+        {
+          "text": "Later studies went further. It still hurt when people were told the other players were computers.",
+          "start": 21.294,
+          "end": 27.211
+        },
+        {
+          "text": "The feeling of rejection is real.",
+          "start": 27.505,
+          "end": 29.285
+        },
+        {
+          "text": "What it means is another question.",
+          "start": 29.579,
+          "end": 31.199
+        },
+        {
+          "text": "Sometimes the other side isn't even a person.",
+          "start": 31.493,
+          "end": 33.568
+        },
+        {
+          "text": "Send this to someone waiting for a reply.",
+          "start": 33.861,
+          "end": 35.796
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "scene_id": "r07-same-wound",
+      "asset_id": "narr-r07-same-wound",
+      "route": "imported",
+      "path": "narration/r07-same-wound/182ff2102ebb4c00.wav",
+      "sha256": "0638f53e02d3e54211122a7453fa9ae0001ab83224bbb6ebd51747e0a39588fb",
+      "fingerprint": "182ff2102ebb4c0076f0a4686e5d92e81a26bf776dd9706aa9eb21b0cfb87915",
+      "cached": true,
+      "duration_seconds": 36.209,
+      "sample_rate": 48000,
+      "channels": 1,
+      "integrated_lufs": -19.2,
+      "true_peak_dbtp": -3.1,
+      "leading_silence_seconds": 0.0,
+      "trailing_silence_seconds": 0.0,
+      "sentences": [
+        {
+          "text": "Two people. Similar wounds.",
+          "start": 0.0,
+          "end": 2.002
+        },
+        {
+          "text": "One barely asks for painkillers.",
+          "start": 2.295,
+          "end": 4.284
+        },
+        {
+          "text": "In World War Two, a surgeon named Henry Beecher noticed something strange.",
+          "start": 4.578,
+          "end": 8.644
+        },
+        {
+          "text": "Many badly wounded soldiers said they felt little pain.",
+          "start": 8.938,
+          "end": 11.763
+        },
+        {
+          "text": "Years later, he compared them with civilians after surgery.",
+          "start": 12.057,
+          "end": 14.625
+        },
+        {
+          "text": "Thirty-two percent of the soldiers wanted strong painkillers.",
+          "start": 14.918,
+          "end": 17.606
+        },
+        {
+          "text": "Eighty-three percent of the civilians did.",
+          "start": 17.899,
+          "end": 20.02
+        },
+        {
+          "text": "It wasn't a perfect comparison.",
+          "start": 20.314,
+          "end": 21.779
+        },
+        {
+          "text": "But Beecher had an explanation.",
+          "start": 22.072,
+          "end": 23.561
+        },
+        {
+          "text": "For a soldier, the wound meant getting out of the war alive.",
+          "start": 23.854,
+          "end": 26.808
+        },
+        {
+          "text": "For a civilian, it meant the start of trouble.",
+          "start": 27.102,
+          "end": 29.913
+        },
+        {
+          "text": "Same body. Different meaning.",
+          "start": 30.206,
+          "end": 32.152
+        },
+        {
+          "text": "Different pain. Send this to someone who's hurting right now.",
+          "start": 32.446,
+          "end": 36.194
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "scene_id": "r08-say-your-name",
+      "asset_id": "narr-r08-say-your-name",
+      "route": "imported",
+      "path": "narration/r08-say-your-name/ab0f0bcaea11aba4.wav",
+      "sha256": "5fa9b0d823f674c1ffc6895027f0eeddef3dcd797cb170047523ea1478b959b8",
+      "fingerprint": "ab0f0bcaea11aba4f106e05a73d53257fd9cd1ea00a6b875476820488a59516e",
+      "cached": true,
+      "duration_seconds": 35.875,
+      "sample_rate": 48000,
+      "channels": 1,
+      "integrated_lufs": -19.4,
+      "true_peak_dbtp": -3.1,
+      "leading_silence_seconds": 0.0,
+      "trailing_silence_seconds": 0.0,
+      "sentences": [
+        {
+          "text": "One trick for anger: use your own name.",
+          "start": 0.0,
+          "end": 2.174
+        },
+        {
+          "text": "When anger rises, you become the anger.",
+          "start": 2.468,
+          "end": 4.437
+        },
+        {
+          "text": "In twenty fourteen, psychologist Ethan Kross gave eighty-nine people a stressful task: a five-minute speech, with almost no time to prepare.",
+          "start": 4.73,
+          "end": 12.113
+        },
+        {
+          "text": "First, they thought about their feelings.",
+          "start": 12.406,
+          "end": 14.253
+        },
+        {
+          "text": "Half used \"I\". Why am I so nervous?",
+          "start": 14.547,
+          "end": 17.199
+        },
+        {
+          "text": "The other half used their own name, or \"you\".",
+          "start": 17.75,
+          "end": 19.711
+        },
+        {
+          "text": "Why is Sam so nervous?",
+          "start": 20.005,
+          "end": 21.346
+        },
+        {
+          "text": "The name group felt less shame afterwards.",
+          "start": 21.896,
+          "end": 23.86
+        },
+        {
+          "text": "And judges rated their speeches better.",
+          "start": 24.153,
+          "end": 25.816
+        },
+        {
+          "text": "Talking to yourself like a friend puts a little distance between you and the feeling.",
+          "start": 26.109,
+          "end": 30.15
+        },
+        {
+          "text": "You have the emotion. You don't become it.",
+          "start": 30.444,
+          "end": 33.037
+        },
+        {
+          "text": "Try it next time, then comment if it worked.",
+          "start": 33.33,
+          "end": 35.86
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "scene_id": "r09-bitter-or-kinder",
+      "asset_id": "narr-r09-bitter-or-kinder",
+      "route": "imported",
+      "path": "narration/r09-bitter-or-kinder/2fa0ae3efcde5bc6.wav",
+      "sha256": "0f4fb49f69149c1903234cfca5bb133942648b4c7c2040fdd27a1ce38d74f66d",
+      "fingerprint": "2fa0ae3efcde5bc6cea3b5cb3d0f0e956be20061c1b7ab03f883729ea1db6013",
+      "cached": true,
+      "duration_seconds": 38.42,
+      "sample_rate": 48000,
+      "channels": 1,
+      "integrated_lufs": -19.2,
+      "true_peak_dbtp": -3.1,
+      "leading_silence_seconds": 0.0,
+      "trailing_silence_seconds": 0.0,
+      "sentences": [
+        {
+          "text": "Same hardship. One person becomes bitter.",
+          "start": 0.0,
+          "end": 2.652
+        },
+        {
+          "text": "Another becomes kinder. In nineteen ninety-six, psychologists Richard Tedeschi and Lawrence Calhoun gave it a name: post-traumatic growth.",
+          "start": 2.946,
+          "end": 10.741
+        },
+        {
+          "text": "People who'd been through the worst said they'd changed for the better.",
+          "start": 11.035,
+          "end": 13.918
+        },
+        {
+          "text": "Closer relationships. New priorities.",
+          "start": 14.212,
+          "end": 16.918
+        },
+        {
+          "text": "More strength than they knew they had.",
+          "start": 17.212,
+          "end": 18.83
+        },
+        {
+          "text": "A twenty nineteen review of twenty-six studies found about half of survivors reported moderate to high growth.",
+          "start": 19.124,
+          "end": 23.92
+        },
+        {
+          "text": "There's a catch. That's what people say about themselves.",
+          "start": 24.214,
+          "end": 27.317
+        },
+        {
+          "text": "One study found reported growth didn't always match real change.",
+          "start": 27.61,
+          "end": 30.734
+        },
+        {
+          "text": "But the question still matters.",
+          "start": 31.028,
+          "end": 32.444
+        },
+        {
+          "text": "The event didn't decide who they became.",
+          "start": 32.738,
+          "end": 34.833
+        },
+        {
+          "text": "What they made of it might.",
+          "start": 35.127,
+          "end": 36.383
+        },
+        {
+          "text": "Send this to someone who's going through it.",
+          "start": 36.677,
+          "end": 38.413
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "scene_id": "r10-four-bodies",
+      "asset_id": "narr-r10-four-bodies",
+      "route": "imported",
+      "path": "narration/r10-four-bodies/c9bbdaeaeea301f8.wav",
+      "sha256": "e3eb9d75ce0b48c0f428799934cc1f28444c65d39696b680fbf4132d802fd815",
+      "fingerprint": "c9bbdaeaeea301f860a85298bbf7364a28e3aa017e1cad26331076b66b66f678",
+      "cached": true,
+      "duration_seconds": 42.776,
+      "sample_rate": 48000,
+      "channels": 1,
+      "integrated_lufs": -19.4,
+      "true_peak_dbtp": -3.1,
+      "leading_silence_seconds": 0.0,
+      "trailing_silence_seconds": 0.0,
+      "sentences": [
+        {
+          "text": "A diagram from nineteen twenty-one says you have four bodies.",
+          "start": 0.0,
+          "end": 2.732
+        },
+        {
+          "text": "Who drew it?",
+          "start": 3.026,
+          "end": 3.753
+        },
+        {
+          "text": "C. Jinarajadasa, in a book on Theosophy.",
+          "start": 4.304,
+          "end": 7.547
+        },
+        {
+          "text": "He called it The Vehicles of the Soul.",
+          "start": 7.84,
+          "end": 9.635
+        },
+        {
+          "text": "One: the physical body acts.",
+          "start": 9.928,
+          "end": 12.35
+        },
+        {
+          "text": "Two: the astral body feels.",
+          "start": 12.644,
+          "end": 14.953
+        },
+        {
+          "text": "Three: the mental body thinks.",
+          "start": 15.247,
+          "end": 17.492
+        },
+        {
+          "text": "Four: the causal body, the part that's meant to last.",
+          "start": 17.785,
+          "end": 22.817
+        },
+        {
+          "text": "Is any of it science?",
+          "start": 23.111,
+          "end": 24.56
+        },
+        {
+          "text": "No. There's no evidence for astral or causal bodies.",
+          "start": 25.11,
+          "end": 28.77
+        },
+        {
+          "text": "So why does it still matter?",
+          "start": 29.063,
+          "end": 30.462
+        },
+        {
+          "text": "Because you're not only a body.",
+          "start": 31.013,
+          "end": 32.561
+        },
+        {
+          "text": "You're what you feel, what you think, and what you become.",
+          "start": 32.855,
+          "end": 36.721
+        },
+        {
+          "text": "Which of the four is really you?",
+          "start": 37.015,
+          "end": 39.35
+        },
+        {
+          "text": "Comment your answer. The full video is on the channel.",
+          "start": 39.9,
+          "end": 42.769
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "scene_id": "r01-left-digit",
+      "asset_id": "narr-r01-left-digit",
+      "route": "imported",
+      "path": "narration/r01-left-digit/f847405be09bc48d.wav",
+      "sha256": "5d0b805a2fff2a06c71b52b2cec5450d9561d6027df1976a6e55dcc1aae65ab3",
+      "fingerprint": "f847405be09bc48df7a9b1765ff91cb00d0d9af077dbe213532e3f16ed7d7e45",
+      "cached": true,
+      "duration_seconds": 44.712,
+      "sample_rate": 48000,
+      "channels": 1,
+      "integrated_lufs": -20.1,
+      "true_peak_dbtp": -3.1,
+      "leading_silence_seconds": 0.0,
+      "trailing_silence_seconds": 0.0,
+      "sentences": [
+        {
+          "text": "Nine ninety-nine rupees feels a lot cheaper than a thousand.",
+          "start": 0.0,
+          "end": 4.472
+        },
+        {
+          "text": "The difference is one rupee.",
+          "start": 4.766,
+          "end": 6.269
+        },
+        {
+          "text": "In 2005, two researchers, Manoj Thomas and Vicki Morwitz, tested why.",
+          "start": 6.562,
+          "end": 11.839
+        },
+        {
+          "text": "They asked people to compare pens against a four-dollar pen.",
+          "start": 12.133,
+          "end": 15.058
+        },
+        {
+          "text": "A pen at two ninety-nine felt much cheaper than one at three dollars.",
+          "start": 15.351,
+          "end": 22.486
+        },
+        {
+          "text": "But three fifty-nine against three sixty?",
+          "start": 22.78,
+          "end": 24.875
+        },
+        {
+          "text": "No difference at all. Same one-cent gap.",
+          "start": 25.426,
+          "end": 28.975
+        },
+        {
+          "text": "Only one of them changed the first digit.",
+          "start": 29.269,
+          "end": 32.253
+        },
+        {
+          "text": "Your brain reads a price from the left, and the first digit sets the feeling.",
+          "start": 32.547,
+          "end": 36.521
+        },
+        {
+          "text": "That's why almost nothing in a shop costs exactly a thousand.",
+          "start": 36.815,
+          "end": 40.643
+        },
+        {
+          "text": "Send this to the friend who falls for every nine ninety-nine.",
+          "start": 40.937,
+          "end": 44.709
+        }
+      ],
+      "warnings": []
+    }
+  ],
+  "missing": [],
+  "warnings": []
+}

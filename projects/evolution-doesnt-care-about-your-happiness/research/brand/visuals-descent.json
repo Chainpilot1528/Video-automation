@@ -1,0 +1,7832 @@
+{
+  "schema_version": "1.0",
+  "beats": [
+    {
+      "beat_id": "v-s01-cold-open-b01",
+      "scene_id": "s01-cold-open",
+      "order": 1,
+      "takeaway": "open",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-dehooch-visit"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-dehooch-visit",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.0,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.14,
+          "drift_x": -0.02,
+          "drift_y": 0.0
+        },
+        {
+          "kind": "shape",
+          "shape": "scrim",
+          "x": 0.5,
+          "y": 0.7,
+          "width": 1.0,
+          "max_height": 0.6,
+          "start": 0.0,
+          "enter": "none",
+          "fade_in": 0.0
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.4,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.5,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        },
+        {
+          "kind": "text",
+          "text": "YOU'VE WANTED IT FOR FIVE YEARS.",
+          "text_style": "bold",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.62,
+          "start": 0.4,
+          "fade_in": 0.35,
+          "highlight": "FIVE YEARS.",
+          "reveal": "words",
+          "glow": true
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 0.0
+    },
+    {
+      "beat_id": "v-s01-cold-open-b02",
+      "scene_id": "s01-cold-open",
+      "order": 2,
+      "takeaway": "promotion",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "clip-promotion"
+      ],
+      "layers": [
+        {
+          "kind": "video",
+          "asset_id": "clip-promotion",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 5.92
+    },
+    {
+      "beat_id": "v-s01-cold-open-b03",
+      "scene_id": "s01-cold-open",
+      "order": 3,
+      "takeaway": "bank",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "clip-bank"
+      ],
+      "layers": [
+        {
+          "kind": "video",
+          "asset_id": "clip-bank",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 7.49
+    },
+    {
+      "beat_id": "v-s01-cold-open-b04",
+      "scene_id": "s01-cold-open",
+      "order": 4,
+      "takeaway": "key",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "clip-key-door"
+      ],
+      "layers": [
+        {
+          "kind": "video",
+          "asset_id": "clip-key-door",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 9.89
+    },
+    {
+      "beat_id": "v-s01-cold-open-b05",
+      "scene_id": "s01-cold-open",
+      "order": 5,
+      "takeaway": "relationship",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "clip-couple"
+      ],
+      "layers": [
+        {
+          "kind": "video",
+          "asset_id": "clip-couple",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 11.87
+    },
+    {
+      "beat_id": "v-s01-cold-open-b06",
+      "scene_id": "s01-cold-open",
+      "order": 6,
+      "takeaway": "glow",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-dehooch-visit"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-dehooch-visit",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0,
+          "crop": [
+            0.35,
+            0.1,
+            0.95,
+            0.9
+          ]
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.5,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.3,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 15.65
+    },
+    {
+      "beat_id": "v-s01-cold-open-b07",
+      "scene_id": "s01-cold-open",
+      "order": 7,
+      "takeaway": "telling",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "clip-toast"
+      ],
+      "layers": [
+        {
+          "kind": "video",
+          "asset_id": "clip-toast",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 18.91
+    },
+    {
+      "beat_id": "v-s01-cold-open-b08",
+      "scene_id": "s01-cold-open",
+      "order": 8,
+      "takeaway": "built",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-moneychanger"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-moneychanger",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": -0.03,
+          "drift_y": 0
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.5,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.3,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 21.12
+    },
+    {
+      "beat_id": "v-s01-cold-open-b09",
+      "scene_id": "s01-cold-open",
+      "order": 9,
+      "takeaway": "shift",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-hammershoi-strandgade"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-hammershoi-strandgade",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.12,
+          "zoom_to": 1.0,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.5,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.3,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 26.1
+    },
+    {
+      "beat_id": "v-s01-cold-open-b10",
+      "scene_id": "s01-cold-open",
+      "order": 10,
+      "takeaway": "The promotion becomes your job.",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "clip-promotion"
+      ],
+      "layers": [
+        {
+          "kind": "video",
+          "asset_id": "clip-promotion",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.08,
+          "zoom_to": 1.0,
+          "drift_x": 0.02,
+          "drift_y": 0.0,
+          "opacity": 0.55
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.12,
+          "y": 0.85,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.2,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.35,
+          "drift_x": 0.1,
+          "fade_in": 1.2,
+          "enter": "none"
+        },
+        {
+          "kind": "text",
+          "text": "THE PROMOTION BECOMES YOUR JOB.",
+          "text_style": "bold",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.7,
+          "start": 0.3,
+          "fade_in": 0.35,
+          "highlight": "YOUR JOB.",
+          "reveal": "words",
+          "glow": true
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 29.58
+    },
+    {
+      "beat_id": "v-s01-cold-open-b11",
+      "scene_id": "s01-cold-open",
+      "order": 11,
+      "takeaway": "The apartment becomes the place where you leave your keys.",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "clip-keys-table"
+      ],
+      "layers": [
+        {
+          "kind": "video",
+          "asset_id": "clip-keys-table",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.08,
+          "zoom_to": 1.0,
+          "drift_x": 0.02,
+          "drift_y": 0.0,
+          "opacity": 0.55
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.12,
+          "y": 0.85,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.2,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.35,
+          "drift_x": 0.1,
+          "fade_in": 1.2,
+          "enter": "none"
+        },
+        {
+          "kind": "text",
+          "text": "THE APARTMENT BECOMES THE PLACE WHERE YOU LEAVE YOUR KEYS.",
+          "text_style": "bold",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.7,
+          "start": 0.3,
+          "fade_in": 0.35,
+          "highlight": "YOUR KEYS.",
+          "reveal": "words",
+          "glow": true
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 32.04
+    },
+    {
+      "beat_id": "v-s01-cold-open-b12",
+      "scene_id": "s01-cold-open",
+      "order": 12,
+      "takeaway": "chart",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "clip-chart"
+      ],
+      "layers": [
+        {
+          "kind": "video",
+          "asset_id": "clip-chart",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 36.2
+    },
+    {
+      "beat_id": "v-s01-cold-open-b13",
+      "scene_id": "s01-cold-open",
+      "order": 13,
+      "takeaway": "ordinary",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "clip-phone-dark"
+      ],
+      "layers": [
+        {
+          "kind": "video",
+          "asset_id": "clip-phone-dark",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 39.89
+    },
+    {
+      "beat_id": "v-s01-cold-open-b14",
+      "scene_id": "s01-cold-open",
+      "order": 14,
+      "takeaway": "Nothing went wrong.",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-moneychanger"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-moneychanger",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.08,
+          "zoom_to": 1.0,
+          "drift_x": 0.02,
+          "drift_y": 0.0,
+          "opacity": 0.55,
+          "crop": [
+            0.3,
+            0.0,
+            1.0,
+            0.8
+          ]
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.12,
+          "y": 0.85,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.2,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.35,
+          "drift_x": 0.1,
+          "fade_in": 1.2,
+          "enter": "none"
+        },
+        {
+          "kind": "text",
+          "text": "NOTHING WENT WRONG.",
+          "text_style": "bold",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.7,
+          "start": 0.3,
+          "fade_in": 0.35,
+          "highlight": "WRONG.",
+          "reveal": "words",
+          "glow": true
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 44.63
+    },
+    {
+      "beat_id": "v-s01-cold-open-b15",
+      "scene_id": "s01-cold-open",
+      "order": 15,
+      "takeaway": "The feeling you imagined doesn't stay.",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-hammershoi-dust"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-hammershoi-dust",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.08,
+          "zoom_to": 1.0,
+          "drift_x": 0.02,
+          "drift_y": 0.0,
+          "opacity": 0.55
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.12,
+          "y": 0.85,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.2,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.35,
+          "drift_x": 0.1,
+          "fade_in": 1.2,
+          "enter": "none"
+        },
+        {
+          "kind": "text",
+          "text": "THE FEELING YOU IMAGINED DOESN'T STAY.",
+          "text_style": "bold",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.7,
+          "start": 0.3,
+          "fade_in": 0.35,
+          "highlight": "DOESN'T STAY.",
+          "reveal": "words",
+          "glow": true
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 48.55
+    },
+    {
+      "beat_id": "v-s01-cold-open-b16",
+      "scene_id": "s01-cold-open",
+      "order": 16,
+      "takeaway": "Why does wanting last longer than having?",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-israels-alone"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-israels-alone",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.08,
+          "zoom_to": 1.0,
+          "drift_x": 0.02,
+          "drift_y": 0.0,
+          "opacity": 0.55
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.12,
+          "y": 0.85,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.2,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.35,
+          "drift_x": 0.1,
+          "fade_in": 1.2,
+          "enter": "none"
+        },
+        {
+          "kind": "text",
+          "text": "WHY DOES WANTING LAST LONGER THAN HAVING?",
+          "text_style": "bold",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.7,
+          "start": 0.3,
+          "fade_in": 0.35,
+          "highlight": "THAN HAVING?",
+          "reveal": "words",
+          "glow": true
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 54.85
+    },
+    {
+      "beat_id": "v-s01-cold-open-b17",
+      "scene_id": "s01-cold-open",
+      "order": 17,
+      "takeaway": "double exposure",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-wanderer",
+        "art-cole-savage"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-wanderer",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.12,
+          "drift_x": 0.03,
+          "drift_y": 0.0
+        },
+        {
+          "kind": "image",
+          "asset_id": "art-cole-savage",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.3,
+          "fade_in": 1.2,
+          "enter": "none",
+          "zoom_from": 1.15,
+          "zoom_to": 1.0,
+          "drift_x": -0.04,
+          "drift_y": 0.0,
+          "opacity": 0.45
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.6,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.5,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        },
+        {
+          "kind": "text",
+          "text": "A SYSTEM NEVER DESIGNED FOR THIS.",
+          "text_style": "bold",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.7,
+          "start": 3.16,
+          "fade_in": 0.35,
+          "highlight": "NEVER DESIGNED",
+          "reveal": "words",
+          "glow": true
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 58.65
+    },
+    {
+      "beat_id": "v-s01-cold-open-b18",
+      "scene_id": "s01-cold-open",
+      "order": 18,
+      "takeaway": "staircase",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-friedrich-window"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-friedrich-window",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.15,
+          "zoom_to": 1.0,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.5,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.3,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 65.31
+    },
+    {
+      "beat_id": "v-s01-cold-open-b19",
+      "scene_id": "s01-cold-open",
+      "order": 19,
+      "takeaway": "Each level down, the reason gets older… and stranger.",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-cole-desolation"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-cole-desolation",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.08,
+          "zoom_to": 1.0,
+          "drift_x": 0.02,
+          "drift_y": 0.0,
+          "opacity": 0.55
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.12,
+          "y": 0.85,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.2,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.35,
+          "drift_x": 0.1,
+          "fade_in": 1.2,
+          "enter": "none"
+        },
+        {
+          "kind": "text",
+          "text": "EACH LEVEL DOWN, THE REASON GETS OLDER… AND STRANGER.",
+          "text_style": "bold",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.7,
+          "start": 0.3,
+          "fade_in": 0.35,
+          "highlight": "STRANGER.",
+          "reveal": "words",
+          "glow": true
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 68.72
+    },
+    {
+      "beat_id": "v-s01-cold-open-b20",
+      "scene_id": "s01-cold-open",
+      "order": 20,
+      "takeaway": "burst",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-fildes-doctor",
+        "art-vermeer-lacemaker",
+        "art-bruegel-hunters",
+        "art-darwin-tree",
+        "art-frith-derby",
+        "art-millet-angelus",
+        "art-homer-gulf",
+        "art-turner-storm"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-fildes-doctor",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.0,
+          "enter": "none",
+          "zoom_from": 1.12,
+          "zoom_to": 1.02,
+          "drift_x": 0.0,
+          "drift_y": 0.0,
+          "end": 0.18,
+          "fade_out": 0.0
+        },
+        {
+          "kind": "image",
+          "asset_id": "art-vermeer-lacemaker",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.18,
+          "fade_in": 0.0,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0,
+          "end": 0.36,
+          "fade_out": 0.0
+        },
+        {
+          "kind": "image",
+          "asset_id": "art-bruegel-hunters",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.36,
+          "fade_in": 0.0,
+          "enter": "none",
+          "zoom_from": 1.12,
+          "zoom_to": 1.02,
+          "drift_x": 0.0,
+          "drift_y": 0.0,
+          "end": 0.54,
+          "fade_out": 0.0
+        },
+        {
+          "kind": "image",
+          "asset_id": "art-darwin-tree",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.54,
+          "fade_in": 0.0,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0,
+          "end": 0.72,
+          "fade_out": 0.0
+        },
+        {
+          "kind": "image",
+          "asset_id": "art-frith-derby",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.72,
+          "fade_in": 0.0,
+          "enter": "none",
+          "zoom_from": 1.12,
+          "zoom_to": 1.02,
+          "drift_x": 0.0,
+          "drift_y": 0.0,
+          "end": 0.9,
+          "fade_out": 0.0
+        },
+        {
+          "kind": "image",
+          "asset_id": "art-millet-angelus",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.9,
+          "fade_in": 0.0,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0,
+          "end": 1.08,
+          "fade_out": 0.0
+        },
+        {
+          "kind": "image",
+          "asset_id": "art-homer-gulf",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 1.08,
+          "fade_in": 0.0,
+          "enter": "none",
+          "zoom_from": 1.12,
+          "zoom_to": 1.02,
+          "drift_x": 0.0,
+          "drift_y": 0.0,
+          "end": 1.26,
+          "fade_out": 0.0
+        },
+        {
+          "kind": "image",
+          "asset_id": "art-turner-storm",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 1.26,
+          "fade_in": 0.0,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0,
+          "fade_out": 0.0
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 79.79
+    },
+    {
+      "beat_id": "v-s02-finish-line-b01",
+      "scene_id": "s02-finish-line",
+      "order": 1,
+      "takeaway": "Level 1: The finish line that moves",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-hammershoi-dust"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-hammershoi-dust",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.6,
+          "enter": "none",
+          "zoom_from": 1.25,
+          "zoom_to": 1.6,
+          "drift_x": 0.0,
+          "drift_y": 0.0,
+          "opacity": 0.5,
+          "rotate_from": 0,
+          "rotate_to": 8
+        },
+        {
+          "kind": "shape",
+          "shape": "block",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.2,
+          "max_height": 1.3,
+          "start": 0.0,
+          "color": "shadow",
+          "opacity": 0.55,
+          "fade_in": 0.5,
+          "enter": "none"
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.8,
+          "max_height": 0.8,
+          "start": 0.0,
+          "color": "accent",
+          "pulse": 4.0,
+          "opacity": 0.6,
+          "fade_in": 1.0,
+          "enter": "none"
+        },
+        {
+          "kind": "text",
+          "text": "LEVEL 1",
+          "text_style": "bold",
+          "x": 0.5,
+          "y": 0.34,
+          "width": 0.3,
+          "start": 0.4,
+          "fade_in": 0.35,
+          "highlight": "LEVEL 1",
+          "glow": true
+        },
+        {
+          "kind": "text",
+          "text": "THE FINISH LINE THAT MOVES",
+          "text_style": "title",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.9,
+          "start": 0.8,
+          "fade_in": 0.8
+        },
+        {
+          "kind": "text",
+          "text": "why the best things become ordinary",
+          "text_style": "label",
+          "x": 0.5,
+          "y": 0.6599999999999999,
+          "width": 0.6,
+          "start": 1.4
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 0.0
+    },
+    {
+      "beat_id": "v-s02-finish-line-b02",
+      "scene_id": "s02-finish-line",
+      "order": 2,
+      "takeaway": "new home",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-hammershoi-strandgade"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-hammershoi-strandgade",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0,
+          "crop": [
+            0.0,
+            0.1,
+            0.6,
+            1.0
+          ]
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.5,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.3,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 3.57
+    },
+    {
+      "beat_id": "v-s02-finish-line-b03",
+      "scene_id": "s02-finish-line",
+      "order": 3,
+      "takeaway": "light",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-friedrich-window"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-friedrich-window",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0,
+          "crop": [
+            0.2,
+            0.2,
+            0.8,
+            0.95
+          ]
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.5,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.3,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 7.79
+    },
+    {
+      "beat_id": "v-s02-finish-line-b04",
+      "scene_id": "s02-finish-line",
+      "order": 4,
+      "takeaway": "rooms",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "clip-emptyflat"
+      ],
+      "layers": [
+        {
+          "kind": "video",
+          "asset_id": "clip-emptyflat",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 14.75
+    },
+    {
+      "beat_id": "v-s02-finish-line-b05",
+      "scene_id": "s02-finish-line",
+      "order": 5,
+      "takeaway": "routine",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "clip-unboxing"
+      ],
+      "layers": [
+        {
+          "kind": "video",
+          "asset_id": "clip-unboxing",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 18.22
+    },
+    {
+      "beat_id": "v-s02-finish-line-b06",
+      "scene_id": "s02-finish-line",
+      "order": 6,
+      "takeaway": "Hedonic adaptation.",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "clip-emptyflat"
+      ],
+      "layers": [
+        {
+          "kind": "video",
+          "asset_id": "clip-emptyflat",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.08,
+          "zoom_to": 1.0,
+          "drift_x": 0.02,
+          "drift_y": 0.0,
+          "opacity": 0.55
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.12,
+          "y": 0.85,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.2,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.35,
+          "drift_x": 0.1,
+          "fade_in": 1.2,
+          "enter": "none"
+        },
+        {
+          "kind": "text",
+          "text": "HEDONIC ADAPTATION.",
+          "text_style": "bold",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.7,
+          "start": 0.3,
+          "fade_in": 0.35,
+          "highlight": "ADAPTATION.",
+          "reveal": "words",
+          "glow": true
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 29.54
+    },
+    {
+      "beat_id": "v-s02-finish-line-b07",
+      "scene_id": "s02-finish-line",
+      "order": 7,
+      "takeaway": "new normal",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-chardin-goblet"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-chardin-goblet",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.15,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.5,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.3,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 36.53
+    },
+    {
+      "beat_id": "v-s02-finish-line-b08",
+      "scene_id": "s02-finish-line",
+      "order": 8,
+      "takeaway": "homes",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "clip-key-door"
+      ],
+      "layers": [
+        {
+          "kind": "video",
+          "asset_id": "clip-key-door",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 41.27
+    },
+    {
+      "beat_id": "v-s02-finish-line-b09",
+      "scene_id": "s02-finish-line",
+      "order": 9,
+      "takeaway": "salaries",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "clip-payslip"
+      ],
+      "layers": [
+        {
+          "kind": "video",
+          "asset_id": "clip-payslip",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 43.43
+    },
+    {
+      "beat_id": "v-s02-finish-line-b10",
+      "scene_id": "s02-finish-line",
+      "order": 10,
+      "takeaway": "possessions",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "clip-bags"
+      ],
+      "layers": [
+        {
+          "kind": "video",
+          "asset_id": "clip-bags",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 45.48
+    },
+    {
+      "beat_id": "v-s02-finish-line-b11",
+      "scene_id": "s02-finish-line",
+      "order": 11,
+      "takeaway": "achievements",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "clip-trophy"
+      ],
+      "layers": [
+        {
+          "kind": "video",
+          "asset_id": "clip-trophy",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 46.87
+    },
+    {
+      "beat_id": "v-s02-finish-line-b12",
+      "scene_id": "s02-finish-line",
+      "order": 12,
+      "takeaway": "starting line",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "clip-trophy"
+      ],
+      "layers": [
+        {
+          "kind": "video",
+          "asset_id": "clip-trophy",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.15,
+          "zoom_to": 1.0,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 49.3
+    },
+    {
+      "beat_id": "v-s02-finish-line-b13",
+      "scene_id": "s02-finish-line",
+      "order": 13,
+      "takeaway": "The hedonic treadmill.",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-prison-treadmill"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-prison-treadmill",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.08,
+          "zoom_to": 1.0,
+          "drift_x": 0.02,
+          "drift_y": 0.0,
+          "opacity": 0.55
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.12,
+          "y": 0.85,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.2,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.35,
+          "drift_x": 0.1,
+          "fade_in": 1.2,
+          "enter": "none"
+        },
+        {
+          "kind": "text",
+          "text": "THE HEDONIC TREADMILL.",
+          "text_style": "bold",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.7,
+          "start": 0.3,
+          "fade_in": 0.35,
+          "highlight": "TREADMILL.",
+          "reveal": "words",
+          "glow": true
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 54.78
+    },
+    {
+      "beat_id": "v-s02-finish-line-b14",
+      "scene_id": "s02-finish-line",
+      "order": 14,
+      "takeaway": "treadmill",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "clip-gymtread"
+      ],
+      "layers": [
+        {
+          "kind": "video",
+          "asset_id": "clip-gymtread",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 57.59
+    },
+    {
+      "beat_id": "v-s02-finish-line-b15",
+      "scene_id": "s02-finish-line",
+      "order": 15,
+      "takeaway": "caveat",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-prison-treadmill"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-prison-treadmill",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.2,
+          "drift_x": 0.0,
+          "drift_y": 0.0,
+          "crop": [
+            0.1,
+            0.2,
+            0.8,
+            0.85
+          ]
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.5,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.3,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 64.69
+    },
+    {
+      "beat_id": "v-s02-finish-line-b16",
+      "scene_id": "s02-finish-line",
+      "order": 16,
+      "takeaway": "health",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-fildes-doctor"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-fildes-doctor",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.12,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.5,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.3,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 73.02
+    },
+    {
+      "beat_id": "v-s02-finish-line-b17",
+      "scene_id": "s02-finish-line",
+      "order": 17,
+      "takeaway": "loss",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-israels-alone"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-israels-alone",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.12,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.5,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.3,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 75.76
+    },
+    {
+      "beat_id": "v-s02-finish-line-b18",
+      "scene_id": "s02-finish-line",
+      "order": 18,
+      "takeaway": "The extraordinary becomes ordinary.",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-chardin-goblet"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-chardin-goblet",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.08,
+          "zoom_to": 1.0,
+          "drift_x": 0.02,
+          "drift_y": 0.0,
+          "opacity": 0.55,
+          "crop": [
+            0.2,
+            0.1,
+            0.9,
+            0.9
+          ]
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.12,
+          "y": 0.85,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.2,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.35,
+          "drift_x": 0.1,
+          "fade_in": 1.2,
+          "enter": "none"
+        },
+        {
+          "kind": "text",
+          "text": "THE EXTRAORDINARY BECOMES ORDINARY.",
+          "text_style": "bold",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.7,
+          "start": 0.3,
+          "fade_in": 0.35,
+          "highlight": "ORDINARY.",
+          "reveal": "words",
+          "glow": true
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 80.03
+    },
+    {
+      "beat_id": "v-s02-finish-line-b19",
+      "scene_id": "s02-finish-line",
+      "order": 19,
+      "takeaway": "far away",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-frith-railway"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-frith-railway",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0,
+          "crop": [
+            0.1,
+            0.1,
+            0.7,
+            0.9
+          ]
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.5,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.3,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 86.27
+    },
+    {
+      "beat_id": "v-s02-finish-line-b20",
+      "scene_id": "s02-finish-line",
+      "order": 20,
+      "takeaway": "Why does the chase feel stronger than the prize?",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-tantalus"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-tantalus",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.08,
+          "zoom_to": 1.0,
+          "drift_x": 0.02,
+          "drift_y": 0.0,
+          "opacity": 0.55
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.12,
+          "y": 0.85,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.2,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.35,
+          "drift_x": 0.1,
+          "fade_in": 1.2,
+          "enter": "none"
+        },
+        {
+          "kind": "text",
+          "text": "WHY DOES THE CHASE FEEL STRONGER THAN THE PRIZE?",
+          "text_style": "bold",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.7,
+          "start": 0.3,
+          "fade_in": 0.35,
+          "highlight": "THE PRIZE?",
+          "reveal": "words",
+          "glow": true
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 96.55
+    },
+    {
+      "beat_id": "v-s03-wanting-b01",
+      "scene_id": "s03-wanting",
+      "order": 1,
+      "takeaway": "Level 2: Wanting is not liking",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-tantalus"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-tantalus",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.6,
+          "enter": "none",
+          "zoom_from": 1.25,
+          "zoom_to": 1.6,
+          "drift_x": 0.0,
+          "drift_y": 0.0,
+          "opacity": 0.5,
+          "rotate_from": 0,
+          "rotate_to": 8
+        },
+        {
+          "kind": "shape",
+          "shape": "block",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.2,
+          "max_height": 1.3,
+          "start": 0.0,
+          "color": "shadow",
+          "opacity": 0.55,
+          "fade_in": 0.5,
+          "enter": "none"
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.8,
+          "max_height": 0.8,
+          "start": 0.0,
+          "color": "accent",
+          "pulse": 4.0,
+          "opacity": 0.6,
+          "fade_in": 1.0,
+          "enter": "none"
+        },
+        {
+          "kind": "text",
+          "text": "LEVEL 2",
+          "text_style": "bold",
+          "x": 0.5,
+          "y": 0.4,
+          "width": 0.3,
+          "start": 0.4,
+          "fade_in": 0.35,
+          "highlight": "LEVEL 2",
+          "glow": true
+        },
+        {
+          "kind": "text",
+          "text": "WANTING IS NOT LIKING",
+          "text_style": "title",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.9,
+          "start": 0.8,
+          "fade_in": 0.8
+        },
+        {
+          "kind": "text",
+          "text": "two systems in one brain",
+          "text_style": "label",
+          "x": 0.5,
+          "y": 0.6,
+          "width": 0.6,
+          "start": 1.4
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 0.0
+    },
+    {
+      "beat_id": "v-s03-wanting-b02",
+      "scene_id": "s03-wanting",
+      "order": 2,
+      "takeaway": "Berridge and Robinson",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-vermeer-lacemaker"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-vermeer-lacemaker",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.05,
+          "zoom_to": 1.0,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        },
+        {
+          "kind": "shape",
+          "shape": "block",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.2,
+          "max_height": 1.3,
+          "start": 0.0,
+          "color": "shadow",
+          "opacity": 0.6,
+          "fade_in": 0.5,
+          "enter": "none"
+        },
+        {
+          "kind": "text",
+          "text": "KENT BERRIDGE & TERRY ROBINSON",
+          "text_style": "bold",
+          "x": 0.5,
+          "y": 0.47,
+          "width": 0.8,
+          "start": 0.4,
+          "fade_in": 0.35
+        },
+        {
+          "kind": "text",
+          "text": "neuroscientists · the 1990s",
+          "text_style": "label",
+          "x": 0.5,
+          "y": 0.56,
+          "width": 0.6,
+          "start": 1.0
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 3.7
+    },
+    {
+      "beat_id": "v-s03-wanting-b03",
+      "scene_id": "s03-wanting",
+      "order": 3,
+      "takeaway": "Wanting. And liking.",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-vermeer-letter"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-vermeer-letter",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.08,
+          "zoom_to": 1.0,
+          "drift_x": 0.02,
+          "drift_y": 0.0,
+          "opacity": 0.55
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.12,
+          "y": 0.85,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.2,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.35,
+          "drift_x": 0.1,
+          "fade_in": 1.2,
+          "enter": "none"
+        },
+        {
+          "kind": "text",
+          "text": "WANTING. AND LIKING.",
+          "text_style": "bold",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.7,
+          "start": 0.3,
+          "fade_in": 0.35,
+          "highlight": "LIKING.",
+          "reveal": "words",
+          "glow": true
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 13.23
+    },
+    {
+      "beat_id": "v-s03-wanting-b04",
+      "scene_id": "s03-wanting",
+      "order": 4,
+      "takeaway": "checking",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "clip-notify"
+      ],
+      "layers": [
+        {
+          "kind": "video",
+          "asset_id": "clip-notify",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 16.7
+    },
+    {
+      "beat_id": "v-s03-wanting-b05",
+      "scene_id": "s03-wanting",
+      "order": 5,
+      "takeaway": "waiting",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-vermeer-letter"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-vermeer-letter",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0,
+          "crop": [
+            0.15,
+            0.1,
+            0.85,
+            0.8
+          ]
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.5,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.3,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 22.34
+    },
+    {
+      "beat_id": "v-s03-wanting-b06",
+      "scene_id": "s03-wanting",
+      "order": 6,
+      "takeaway": "imagining",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-vermeer-lacemaker"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-vermeer-lacemaker",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0,
+          "crop": [
+            0.2,
+            0.1,
+            0.9,
+            0.8
+          ]
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.5,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.3,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 24.84
+    },
+    {
+      "beat_id": "v-s03-wanting-b07",
+      "scene_id": "s03-wanting",
+      "order": 7,
+      "takeaway": "arrived",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-vermeer-lute"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-vermeer-lute",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": -0.02,
+          "drift_y": 0
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.5,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.3,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 28.1
+    },
+    {
+      "beat_id": "v-s03-wanting-b08",
+      "scene_id": "s03-wanting",
+      "order": 8,
+      "takeaway": "The waiting and the having were two different things.",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-vermeer-lute"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-vermeer-lute",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.08,
+          "zoom_to": 1.0,
+          "drift_x": 0.02,
+          "drift_y": 0.0,
+          "opacity": 0.55,
+          "crop": [
+            0.3,
+            0.1,
+            0.9,
+            0.8
+          ]
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.12,
+          "y": 0.85,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.2,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.35,
+          "drift_x": 0.1,
+          "fade_in": 1.2,
+          "enter": "none"
+        },
+        {
+          "kind": "text",
+          "text": "THE WAITING AND THE HAVING WERE TWO DIFFERENT THINGS.",
+          "text_style": "bold",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.7,
+          "start": 0.3,
+          "fade_in": 0.35,
+          "highlight": "TWO DIFFERENT THINGS.",
+          "reveal": "words",
+          "glow": true
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 39.13
+    },
+    {
+      "beat_id": "v-s03-wanting-b09",
+      "scene_id": "s03-wanting",
+      "order": 9,
+      "takeaway": "two systems",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-wright-academy"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-wright-academy",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0,
+          "crop": [
+            0.2,
+            0.1,
+            0.8,
+            0.9
+          ]
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.5,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.3,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 42.54
+    },
+    {
+      "beat_id": "v-s03-wanting-b10",
+      "scene_id": "s03-wanting",
+      "order": 10,
+      "takeaway": "sugar",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "clip-sugar"
+      ],
+      "layers": [
+        {
+          "kind": "video",
+          "asset_id": "clip-sugar",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 52.37
+    },
+    {
+      "beat_id": "v-s03-wanting-b11",
+      "scene_id": "s03-wanting",
+      "order": 11,
+      "takeaway": "What they lost was the drive to go and get it.",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "clip-sugar"
+      ],
+      "layers": [
+        {
+          "kind": "video",
+          "asset_id": "clip-sugar",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.08,
+          "zoom_to": 1.0,
+          "drift_x": 0.02,
+          "drift_y": 0.0,
+          "opacity": 0.55
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.12,
+          "y": 0.85,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.2,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.35,
+          "drift_x": 0.1,
+          "fade_in": 1.2,
+          "enter": "none"
+        },
+        {
+          "kind": "text",
+          "text": "WHAT THEY LOST WAS THE DRIVE TO GO AND GET IT.",
+          "text_style": "bold",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.7,
+          "start": 0.3,
+          "fade_in": 0.35,
+          "highlight": "THE DRIVE",
+          "reveal": "words",
+          "glow": true
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 58.63
+    },
+    {
+      "beat_id": "v-s03-wanting-b12",
+      "scene_id": "s03-wanting",
+      "order": 12,
+      "takeaway": "expecting",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "clip-bags"
+      ],
+      "layers": [
+        {
+          "kind": "video",
+          "asset_id": "clip-bags",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.12,
+          "zoom_to": 1.0,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 62.25
+    },
+    {
+      "beat_id": "v-s03-wanting-b13",
+      "scene_id": "s03-wanting",
+      "order": 13,
+      "takeaway": "You can want something… and enjoy it far less.",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-tantalus"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-tantalus",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.08,
+          "zoom_to": 1.0,
+          "drift_x": 0.02,
+          "drift_y": 0.0,
+          "opacity": 0.55,
+          "crop": [
+            0.0,
+            0.0,
+            0.7,
+            0.7
+          ]
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.12,
+          "y": 0.85,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.2,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.35,
+          "drift_x": 0.1,
+          "fade_in": 1.2,
+          "enter": "none"
+        },
+        {
+          "kind": "text",
+          "text": "YOU CAN WANT SOMETHING… AND ENJOY IT FAR LESS.",
+          "text_style": "bold",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.7,
+          "start": 0.3,
+          "fade_in": 0.35,
+          "highlight": "FAR LESS.",
+          "reveal": "words",
+          "glow": true
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 69.4
+    },
+    {
+      "beat_id": "v-s03-wanting-b14",
+      "scene_id": "s03-wanting",
+      "order": 14,
+      "takeaway": "reviews",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "clip-reviews"
+      ],
+      "layers": [
+        {
+          "kind": "video",
+          "asset_id": "clip-reviews",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 77.17
+    },
+    {
+      "beat_id": "v-s03-wanting-b15",
+      "scene_id": "s03-wanting",
+      "order": 15,
+      "takeaway": "pocket",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "clip-pocket"
+      ],
+      "layers": [
+        {
+          "kind": "video",
+          "asset_id": "clip-pocket",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 83.0
+    },
+    {
+      "beat_id": "v-s03-wanting-b16",
+      "scene_id": "s03-wanting",
+      "order": 16,
+      "takeaway": "scroll",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "clip-scroll-feed"
+      ],
+      "layers": [
+        {
+          "kind": "video",
+          "asset_id": "clip-scroll-feed",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 87.32
+    },
+    {
+      "beat_id": "v-s03-wanting-b17",
+      "scene_id": "s03-wanting",
+      "order": 17,
+      "takeaway": "Wanting it doesn't tell you how much you'll enjoy it.",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "clip-phone-dark"
+      ],
+      "layers": [
+        {
+          "kind": "video",
+          "asset_id": "clip-phone-dark",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.08,
+          "zoom_to": 1.0,
+          "drift_x": 0.02,
+          "drift_y": 0.0,
+          "opacity": 0.55
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.12,
+          "y": 0.85,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.2,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.35,
+          "drift_x": 0.1,
+          "fade_in": 1.2,
+          "enter": "none"
+        },
+        {
+          "kind": "text",
+          "text": "WANTING IT DOESN'T TELL YOU HOW MUCH YOU'LL ENJOY IT.",
+          "text_style": "bold",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.7,
+          "start": 3.42,
+          "fade_in": 0.35,
+          "highlight": "ENJOY IT.",
+          "reveal": "words",
+          "glow": true
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 98.03
+    },
+    {
+      "beat_id": "v-s03-wanting-b18",
+      "scene_id": "s03-wanting",
+      "order": 18,
+      "takeaway": "Why would a brain want more than it enjoys?",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-piero-hunt"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-piero-hunt",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.08,
+          "zoom_to": 1.0,
+          "drift_x": 0.02,
+          "drift_y": 0.0,
+          "opacity": 0.55
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.12,
+          "y": 0.85,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.2,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.35,
+          "drift_x": 0.1,
+          "fade_in": 1.2,
+          "enter": "none"
+        },
+        {
+          "kind": "text",
+          "text": "WHY WOULD A BRAIN WANT MORE THAN IT ENJOYS?",
+          "text_style": "bold",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.7,
+          "start": 0.3,
+          "fade_in": 0.35,
+          "highlight": "MORE THAN IT ENJOYS?",
+          "reveal": "words",
+          "glow": true
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 106.87
+    },
+    {
+      "beat_id": "v-s04-ancestors-b01",
+      "scene_id": "s04-ancestors",
+      "order": 1,
+      "takeaway": "Level 3: A world that didn't care if you were happy",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-cole-savage"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-cole-savage",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.6,
+          "enter": "none",
+          "zoom_from": 1.25,
+          "zoom_to": 1.6,
+          "drift_x": 0.0,
+          "drift_y": 0.0,
+          "opacity": 0.5,
+          "rotate_from": 0,
+          "rotate_to": 8
+        },
+        {
+          "kind": "shape",
+          "shape": "block",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.2,
+          "max_height": 1.3,
+          "start": 0.0,
+          "color": "shadow",
+          "opacity": 0.55,
+          "fade_in": 0.5,
+          "enter": "none"
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.8,
+          "max_height": 0.8,
+          "start": 0.0,
+          "color": "accent",
+          "pulse": 4.0,
+          "opacity": 0.6,
+          "fade_in": 1.0,
+          "enter": "none"
+        },
+        {
+          "kind": "text",
+          "text": "LEVEL 3",
+          "text_style": "bold",
+          "x": 0.5,
+          "y": 0.34,
+          "width": 0.3,
+          "start": 0.4,
+          "fade_in": 0.35,
+          "highlight": "LEVEL 3",
+          "glow": true
+        },
+        {
+          "kind": "text",
+          "text": "A WORLD THAT DIDN'T CARE IF YOU WERE HAPPY",
+          "text_style": "title",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.9,
+          "start": 0.8,
+          "fade_in": 0.8
+        },
+        {
+          "kind": "text",
+          "text": "tens of thousands of years ago",
+          "text_style": "label",
+          "x": 0.5,
+          "y": 0.6599999999999999,
+          "width": 0.6,
+          "start": 1.4
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 0.0
+    },
+    {
+      "beat_id": "v-s04-ancestors-b02",
+      "scene_id": "s04-ancestors",
+      "order": 2,
+      "takeaway": "ancestor",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-cole-savage"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-cole-savage",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0,
+          "crop": [
+            0.1,
+            0.2,
+            0.7,
+            0.9
+          ]
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.5,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.3,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 4.31
+    },
+    {
+      "beat_id": "v-s04-ancestors-b03",
+      "scene_id": "s04-ancestors",
+      "order": 3,
+      "takeaway": "No salary.",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "clip-emptywallet"
+      ],
+      "layers": [
+        {
+          "kind": "video",
+          "asset_id": "clip-emptywallet",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.08,
+          "zoom_to": 1.0,
+          "drift_x": 0.02,
+          "drift_y": 0.0,
+          "opacity": 0.55
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.12,
+          "y": 0.85,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.2,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.35,
+          "drift_x": 0.1,
+          "fade_in": 1.2,
+          "enter": "none"
+        },
+        {
+          "kind": "text",
+          "text": "NO SALARY.",
+          "text_style": "bold",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.7,
+          "start": 0.3,
+          "fade_in": 0.35,
+          "highlight": "SALARY.",
+          "reveal": "words",
+          "glow": true
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 9.65
+    },
+    {
+      "beat_id": "v-s04-ancestors-b04",
+      "scene_id": "s04-ancestors",
+      "order": 4,
+      "takeaway": "No promotion.",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "clip-emptychair"
+      ],
+      "layers": [
+        {
+          "kind": "video",
+          "asset_id": "clip-emptychair",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.08,
+          "zoom_to": 1.0,
+          "drift_x": 0.02,
+          "drift_y": 0.0,
+          "opacity": 0.55
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.12,
+          "y": 0.85,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.2,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.35,
+          "drift_x": 0.1,
+          "fade_in": 1.2,
+          "enter": "none"
+        },
+        {
+          "kind": "text",
+          "text": "NO PROMOTION.",
+          "text_style": "bold",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.7,
+          "start": 0.3,
+          "fade_in": 0.35,
+          "highlight": "PROMOTION.",
+          "reveal": "words",
+          "glow": true
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 10.81
+    },
+    {
+      "beat_id": "v-s04-ancestors-b05",
+      "scene_id": "s04-ancestors",
+      "order": 5,
+      "takeaway": "No feed.",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "clip-phoneoff"
+      ],
+      "layers": [
+        {
+          "kind": "video",
+          "asset_id": "clip-phoneoff",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.08,
+          "zoom_to": 1.0,
+          "drift_x": 0.02,
+          "drift_y": 0.0,
+          "opacity": 0.55
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.12,
+          "y": 0.85,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.2,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.35,
+          "drift_x": 0.1,
+          "fade_in": 1.2,
+          "enter": "none"
+        },
+        {
+          "kind": "text",
+          "text": "NO FEED.",
+          "text_style": "bold",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.7,
+          "start": 0.3,
+          "fade_in": 0.35,
+          "highlight": "FEED.",
+          "reveal": "words",
+          "glow": true
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 12.5
+    },
+    {
+      "beat_id": "v-s04-ancestors-b06",
+      "scene_id": "s04-ancestors",
+      "order": 6,
+      "takeaway": "problems",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-bruegel-hunters"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-bruegel-hunters",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.15,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.5,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.3,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 15.05
+    },
+    {
+      "beat_id": "v-s04-ancestors-b07",
+      "scene_id": "s04-ancestors",
+      "order": 7,
+      "takeaway": "hunt",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-piero-hunt"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-piero-hunt",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.03,
+          "drift_y": 0
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.5,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.3,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 18.14
+    },
+    {
+      "beat_id": "v-s04-ancestors-b08",
+      "scene_id": "s04-ancestors",
+      "order": 8,
+      "takeaway": "predator",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-stubbs-lion"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-stubbs-lion",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.15,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.5,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.3,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 20.83
+    },
+    {
+      "beat_id": "v-s04-ancestors-b09",
+      "scene_id": "s04-ancestors",
+      "order": 9,
+      "takeaway": "the group",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "clip-groupfire"
+      ],
+      "layers": [
+        {
+          "kind": "video",
+          "asset_id": "clip-groupfire",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 22.66
+    },
+    {
+      "beat_id": "v-s04-ancestors-b10",
+      "scene_id": "s04-ancestors",
+      "order": 10,
+      "takeaway": "weather",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-turner-storm"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-turner-storm",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.12,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.5,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.3,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 25.69
+    },
+    {
+      "beat_id": "v-s04-ancestors-b11",
+      "scene_id": "s04-ancestors",
+      "order": 11,
+      "takeaway": "Staying content for too long could be dangerous.",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-bruegel-hunters"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-bruegel-hunters",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.08,
+          "zoom_to": 1.0,
+          "drift_x": 0.02,
+          "drift_y": 0.0,
+          "opacity": 0.55,
+          "crop": [
+            0.4,
+            0.3,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.12,
+          "y": 0.85,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.2,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.35,
+          "drift_x": 0.1,
+          "fade_in": 1.2,
+          "enter": "none"
+        },
+        {
+          "kind": "text",
+          "text": "STAYING CONTENT FOR TOO LONG COULD BE DANGEROUS.",
+          "text_style": "bold",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.7,
+          "start": 0.3,
+          "fade_in": 0.35,
+          "highlight": "DANGEROUS.",
+          "reveal": "words",
+          "glow": true
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 28.56
+    },
+    {
+      "beat_id": "v-s04-ancestors-b12",
+      "scene_id": "s04-ancestors",
+      "order": 12,
+      "takeaway": "after one meal",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-bruegel-harvest"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-bruegel-harvest",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0,
+          "crop": [
+            0.3,
+            0.3,
+            0.9,
+            1.0
+          ]
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.5,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.3,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 32.83
+    },
+    {
+      "beat_id": "v-s04-ancestors-b13",
+      "scene_id": "s04-ancestors",
+      "order": 13,
+      "takeaway": "danger",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-stubbs-lion"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-stubbs-lion",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.15,
+          "drift_x": 0.0,
+          "drift_y": 0.0,
+          "crop": [
+            0.2,
+            0.1,
+            0.9,
+            0.9
+          ]
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.5,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.3,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 38.32
+    },
+    {
+      "beat_id": "v-s04-ancestors-b14",
+      "scene_id": "s04-ancestors",
+      "order": 14,
+      "takeaway": "other people",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "clip-campfire2"
+      ],
+      "layers": [
+        {
+          "kind": "video",
+          "asset_id": "clip-campfire2",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.1,
+          "zoom_to": 1.0,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 43.63
+    },
+    {
+      "beat_id": "v-s04-ancestors-b15",
+      "scene_id": "s04-ancestors",
+      "order": 15,
+      "takeaway": "But so did feeling dissatisfied again.",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-turner-storm"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-turner-storm",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.08,
+          "zoom_to": 1.0,
+          "drift_x": 0.02,
+          "drift_y": 0.0,
+          "opacity": 0.55,
+          "crop": [
+            0.2,
+            0.1,
+            0.8,
+            0.9
+          ]
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.12,
+          "y": 0.85,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.2,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.35,
+          "drift_x": 0.1,
+          "fade_in": 1.2,
+          "enter": "none"
+        },
+        {
+          "kind": "text",
+          "text": "BUT SO DID FEELING DISSATISFIED AGAIN.",
+          "text_style": "bold",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.7,
+          "start": 2.13,
+          "fade_in": 0.35,
+          "highlight": "DISSATISFIED",
+          "reveal": "words",
+          "glow": true
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 48.57
+    },
+    {
+      "beat_id": "v-s04-ancestors-b16",
+      "scene_id": "s04-ancestors",
+      "order": 16,
+      "takeaway": "Darwin",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-darwin-tree",
+        "art-darwin-cameron"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-darwin-tree",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.08,
+          "drift_x": -0.03,
+          "drift_y": 0.0
+        },
+        {
+          "kind": "shape",
+          "shape": "block",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.2,
+          "max_height": 1.3,
+          "start": 0.0,
+          "color": "shadow",
+          "opacity": 0.5,
+          "fade_in": 0.5,
+          "enter": "none"
+        },
+        {
+          "kind": "image",
+          "asset_id": "art-darwin-cameron",
+          "x": 0.22,
+          "y": 0.5,
+          "width": 0.25,
+          "max_height": 0.7,
+          "start": 0.3,
+          "edge": "none",
+          "fit": "cover",
+          "fade_in": 0.5,
+          "enter": "none",
+          "drift_x": 0.08,
+          "motion_start": 0.3,
+          "motion_end": 1.1,
+          "motion_ease": true
+        },
+        {
+          "kind": "shape",
+          "shape": "frame",
+          "x": 0.22,
+          "y": 0.5,
+          "width": 0.275,
+          "max_height": 0.76,
+          "start": 0.3,
+          "color": "gold",
+          "fade_in": 0.5,
+          "enter": "none",
+          "drift_x": 0.08,
+          "motion_start": 0.3,
+          "motion_end": 1.1,
+          "motion_ease": true
+        },
+        {
+          "kind": "text",
+          "text": "CHARLES DARWIN",
+          "text_style": "bold",
+          "x": 0.66,
+          "y": 0.5,
+          "width": 0.5,
+          "start": 1.2,
+          "fade_in": 0.35
+        },
+        {
+          "kind": "text",
+          "text": "natural selection · 1859",
+          "text_style": "label",
+          "x": 0.66,
+          "y": 0.58,
+          "width": 0.5,
+          "start": 1.6
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 55.29
+    },
+    {
+      "beat_id": "v-s04-ancestors-b17",
+      "scene_id": "s04-ancestors",
+      "order": 17,
+      "takeaway": "the tree",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-darwin-tree"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-darwin-tree",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.15,
+          "drift_x": 0.0,
+          "drift_y": 0.0,
+          "crop": [
+            0.0,
+            0.0,
+            1.0,
+            0.55
+          ]
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.5,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.3,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 58.54
+    },
+    {
+      "beat_id": "v-s04-ancestors-b18",
+      "scene_id": "s04-ancestors",
+      "order": 18,
+      "takeaway": "finches",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-gould-finches"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-gould-finches",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.12,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.5,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.3,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 65.56
+    },
+    {
+      "beat_id": "v-s04-ancestors-b19",
+      "scene_id": "s04-ancestors",
+      "order": 19,
+      "takeaway": "It favours whatever leaves children behind.",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-bruegel-wedding"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-bruegel-wedding",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.08,
+          "zoom_to": 1.0,
+          "drift_x": 0.02,
+          "drift_y": 0.0,
+          "opacity": 0.55
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.12,
+          "y": 0.85,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.2,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.35,
+          "drift_x": 0.1,
+          "fade_in": 1.2,
+          "enter": "none"
+        },
+        {
+          "kind": "text",
+          "text": "IT FAVOURS WHATEVER LEAVES CHILDREN BEHIND.",
+          "text_style": "bold",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.7,
+          "start": 3.4,
+          "fade_in": 0.35,
+          "highlight": "CHILDREN BEHIND.",
+          "reveal": "words",
+          "glow": true
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 75.37
+    },
+    {
+      "beat_id": "v-s04-ancestors-b20",
+      "scene_id": "s04-ancestors",
+      "order": 20,
+      "takeaway": "hunger",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-fildes-casual"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-fildes-casual",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.15,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.5,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.3,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 85.38
+    },
+    {
+      "beat_id": "v-s04-ancestors-b21",
+      "scene_id": "s04-ancestors",
+      "order": 21,
+      "takeaway": "fear",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-homer-gulf"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-homer-gulf",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": -0.03,
+          "drift_y": 0
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.5,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.3,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 89.56
+    },
+    {
+      "beat_id": "v-s04-ancestors-b22",
+      "scene_id": "s04-ancestors",
+      "order": 22,
+      "takeaway": "desire",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-fragonard-swing"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-fragonard-swing",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.12,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.5,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.3,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 94.48
+    },
+    {
+      "beat_id": "v-s04-ancestors-b23",
+      "scene_id": "s04-ancestors",
+      "order": 23,
+      "takeaway": "belonging",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-bruegel-wedding"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-bruegel-wedding",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0,
+          "crop": [
+            0.0,
+            0.2,
+            0.7,
+            1.0
+          ]
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.5,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.3,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 98.62
+    },
+    {
+      "beat_id": "v-s04-ancestors-b24",
+      "scene_id": "s04-ancestors",
+      "order": 24,
+      "takeaway": "These feelings aren't flaws.",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-homer-gulf"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-homer-gulf",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.08,
+          "zoom_to": 1.0,
+          "drift_x": 0.02,
+          "drift_y": 0.0,
+          "opacity": 0.55,
+          "crop": [
+            0.2,
+            0.2,
+            0.8,
+            0.9
+          ]
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.12,
+          "y": 0.85,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.2,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.35,
+          "drift_x": 0.1,
+          "fade_in": 1.2,
+          "enter": "none"
+        },
+        {
+          "kind": "text",
+          "text": "THESE FEELINGS AREN'T FLAWS.",
+          "text_style": "bold",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.7,
+          "start": 0.3,
+          "fade_in": 0.35,
+          "highlight": "FLAWS.",
+          "reveal": "words",
+          "glow": true
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 105.59
+    },
+    {
+      "beat_id": "v-s04-ancestors-b25",
+      "scene_id": "s04-ancestors",
+      "order": 25,
+      "takeaway": "They are the system.",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-fildes-casual"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-fildes-casual",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.08,
+          "zoom_to": 1.0,
+          "drift_x": 0.02,
+          "drift_y": 0.0,
+          "opacity": 0.55,
+          "crop": [
+            0.3,
+            0.1,
+            0.9,
+            0.8
+          ]
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.12,
+          "y": 0.85,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.2,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.35,
+          "drift_x": 0.1,
+          "fade_in": 1.2,
+          "enter": "none"
+        },
+        {
+          "kind": "text",
+          "text": "THEY ARE THE SYSTEM.",
+          "text_style": "bold",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.7,
+          "start": 0.3,
+          "fade_in": 0.35,
+          "highlight": "THE SYSTEM.",
+          "reveal": "words",
+          "glow": true
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 108.59
+    },
+    {
+      "beat_id": "v-s04-ancestors-b26",
+      "scene_id": "s04-ancestors",
+      "order": 26,
+      "takeaway": "What happens when a system built for wanting is asked to stay satisfied?",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-cole-consummation"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-cole-consummation",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.08,
+          "zoom_to": 1.0,
+          "drift_x": 0.02,
+          "drift_y": 0.0,
+          "opacity": 0.55
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.12,
+          "y": 0.85,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.2,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.35,
+          "drift_x": 0.1,
+          "fade_in": 1.2,
+          "enter": "none"
+        },
+        {
+          "kind": "text",
+          "text": "WHAT HAPPENS WHEN A SYSTEM BUILT FOR WANTING IS ASKED TO STAY SATISFIED?",
+          "text_style": "bold",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.7,
+          "start": 0.3,
+          "fade_in": 0.35,
+          "highlight": "STAY SATISFIED?",
+          "reveal": "words",
+          "glow": true
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 111.03
+    },
+    {
+      "beat_id": "v-s04-ancestors-b27",
+      "scene_id": "s04-ancestors",
+      "order": 27,
+      "takeaway": "double exposure",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-piero-hunt",
+        "clip-neonstore"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-piero-hunt",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.12,
+          "drift_x": 0.03,
+          "drift_y": 0.0
+        },
+        {
+          "kind": "video",
+          "asset_id": "clip-neonstore",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.3,
+          "fade_in": 1.2,
+          "enter": "none",
+          "zoom_from": 1.15,
+          "zoom_to": 1.0,
+          "drift_x": -0.04,
+          "drift_y": 0.0,
+          "opacity": 0.45
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.6,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.5,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 117.24
+    },
+    {
+      "beat_id": "v-s05-mismatch-b01",
+      "scene_id": "s05-mismatch",
+      "order": 1,
+      "takeaway": "Level 4: The ancient mind in a modern feed",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-cole-consummation"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-cole-consummation",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.6,
+          "enter": "none",
+          "zoom_from": 1.25,
+          "zoom_to": 1.6,
+          "drift_x": 0.0,
+          "drift_y": 0.0,
+          "opacity": 0.5,
+          "rotate_from": 0,
+          "rotate_to": 8
+        },
+        {
+          "kind": "shape",
+          "shape": "block",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.2,
+          "max_height": 1.3,
+          "start": 0.0,
+          "color": "shadow",
+          "opacity": 0.55,
+          "fade_in": 0.5,
+          "enter": "none"
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.8,
+          "max_height": 0.8,
+          "start": 0.0,
+          "color": "accent",
+          "pulse": 4.0,
+          "opacity": 0.6,
+          "fade_in": 1.0,
+          "enter": "none"
+        },
+        {
+          "kind": "text",
+          "text": "LEVEL 4",
+          "text_style": "bold",
+          "x": 0.5,
+          "y": 0.34,
+          "width": 0.3,
+          "start": 0.4,
+          "fade_in": 0.35,
+          "highlight": "LEVEL 4",
+          "glow": true
+        },
+        {
+          "kind": "text",
+          "text": "THE ANCIENT MIND IN A MODERN FEED",
+          "text_style": "title",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.9,
+          "start": 0.8,
+          "fade_in": 0.8
+        },
+        {
+          "kind": "text",
+          "text": "an old system in a new world",
+          "text_style": "label",
+          "x": 0.5,
+          "y": 0.6599999999999999,
+          "width": 0.6,
+          "start": 1.4
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 0.0
+    },
+    {
+      "beat_id": "v-s05-mismatch-b02",
+      "scene_id": "s05-mismatch",
+      "order": 2,
+      "takeaway": "limits",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-bruegel-harvest"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-bruegel-harvest",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.1,
+          "zoom_to": 1.0,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.5,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.3,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 4.41
+    },
+    {
+      "beat_id": "v-s05-mismatch-b03",
+      "scene_id": "s05-mismatch",
+      "order": 3,
+      "takeaway": "effort",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-millet-gleaners"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-millet-gleaners",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.03,
+          "drift_y": 0
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.5,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.3,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 9.88
+    },
+    {
+      "beat_id": "v-s05-mismatch-b04",
+      "scene_id": "s05-mismatch",
+      "order": 4,
+      "takeaway": "a few dozen",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-bruegel-village"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-bruegel-village",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.12,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.5,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.3,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 11.31
+    },
+    {
+      "beat_id": "v-s05-mismatch-b05",
+      "scene_id": "s05-mismatch",
+      "order": 5,
+      "takeaway": "people you knew",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-bruegel-village"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-bruegel-village",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0,
+          "crop": [
+            0.4,
+            0.3,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.5,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.3,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 16.89
+    },
+    {
+      "beat_id": "v-s05-mismatch-b06",
+      "scene_id": "s05-mismatch",
+      "order": 6,
+      "takeaway": "plenty",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-cole-consummation"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-cole-consummation",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": -0.03,
+          "drift_y": 0
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.5,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.3,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 22.85
+    },
+    {
+      "beat_id": "v-s05-mismatch-b07",
+      "scene_id": "s05-mismatch",
+      "order": 7,
+      "takeaway": "delivery",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "clip-delivery"
+      ],
+      "layers": [
+        {
+          "kind": "video",
+          "asset_id": "clip-delivery",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 26.81
+    },
+    {
+      "beat_id": "v-s05-mismatch-b08",
+      "scene_id": "s05-mismatch",
+      "order": 8,
+      "takeaway": "binge",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "clip-binge"
+      ],
+      "layers": [
+        {
+          "kind": "video",
+          "asset_id": "clip-binge",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 28.73
+    },
+    {
+      "beat_id": "v-s05-mismatch-b09",
+      "scene_id": "s05-mismatch",
+      "order": 9,
+      "takeaway": "open",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "clip-neonstore"
+      ],
+      "layers": [
+        {
+          "kind": "video",
+          "asset_id": "clip-neonstore",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 31.16
+    },
+    {
+      "beat_id": "v-s05-mismatch-b10",
+      "scene_id": "s05-mismatch",
+      "order": 10,
+      "takeaway": "best moments",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "clip-photos-phone"
+      ],
+      "layers": [
+        {
+          "kind": "video",
+          "asset_id": "clip-photos-phone",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 32.61
+    },
+    {
+      "beat_id": "v-s05-mismatch-b11",
+      "scene_id": "s05-mismatch",
+      "order": 11,
+      "takeaway": "There is always something else.",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "clip-scroll-feed"
+      ],
+      "layers": [
+        {
+          "kind": "video",
+          "asset_id": "clip-scroll-feed",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.08,
+          "zoom_to": 1.0,
+          "drift_x": 0.02,
+          "drift_y": 0.0,
+          "opacity": 0.55
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.12,
+          "y": 0.85,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.2,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.35,
+          "drift_x": 0.1,
+          "fade_in": 1.2,
+          "enter": "none"
+        },
+        {
+          "kind": "text",
+          "text": "THERE IS ALWAYS SOMETHING ELSE.",
+          "text_style": "bold",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.7,
+          "start": 0.3,
+          "fade_in": 0.35,
+          "highlight": "SOMETHING ELSE.",
+          "reveal": "words",
+          "glow": true
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 38.8
+    },
+    {
+      "beat_id": "v-s05-mismatch-b12",
+      "scene_id": "s05-mismatch",
+      "order": 12,
+      "takeaway": "ancient",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-frith-railway"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-frith-railway",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0,
+          "crop": [
+            0.1,
+            0.1,
+            0.7,
+            0.9
+          ]
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.5,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.3,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 44.26
+    },
+    {
+      "beat_id": "v-s05-mismatch-b13",
+      "scene_id": "s05-mismatch",
+      "order": 13,
+      "takeaway": "An evolutionary mismatch.",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-frith-derby"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-frith-derby",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.08,
+          "zoom_to": 1.0,
+          "drift_x": 0.02,
+          "drift_y": 0.0,
+          "opacity": 0.55
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.12,
+          "y": 0.85,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.2,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.35,
+          "drift_x": 0.1,
+          "fade_in": 1.2,
+          "enter": "none"
+        },
+        {
+          "kind": "text",
+          "text": "AN EVOLUTIONARY MISMATCH.",
+          "text_style": "bold",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.7,
+          "start": 2.83,
+          "fade_in": 0.35,
+          "highlight": "MISMATCH.",
+          "reveal": "words",
+          "glow": true
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 53.47
+    },
+    {
+      "beat_id": "v-s05-mismatch-b14",
+      "scene_id": "s05-mismatch",
+      "order": 14,
+      "takeaway": "status",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-hogarth-tete"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-hogarth-tete",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.03,
+          "drift_y": 0
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.5,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.3,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 64.94
+    },
+    {
+      "beat_id": "v-s05-mismatch-b15",
+      "scene_id": "s05-mismatch",
+      "order": 15,
+      "takeaway": "share food",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-steen-feast"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-steen-feast",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.12,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.5,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.3,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 68.51
+    },
+    {
+      "beat_id": "v-s05-mismatch-b16",
+      "scene_id": "s05-mismatch",
+      "order": 16,
+      "takeaway": "how others see you",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-hogarth-beer"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-hogarth-beer",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.12,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.5,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.3,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 74.03
+    },
+    {
+      "beat_id": "v-s05-mismatch-b17",
+      "scene_id": "s05-mismatch",
+      "order": 17,
+      "takeaway": "the world",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-frith-derby"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-frith-derby",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0,
+          "crop": [
+            0.2,
+            0.2,
+            0.8,
+            0.9
+          ]
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.5,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.3,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 77.72
+    },
+    {
+      "beat_id": "v-s05-mismatch-b18",
+      "scene_id": "s05-mismatch",
+      "order": 18,
+      "takeaway": "room",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "clip-binge"
+      ],
+      "layers": [
+        {
+          "kind": "video",
+          "asset_id": "clip-binge",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.12,
+          "zoom_to": 1.0,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 81.26
+    },
+    {
+      "beat_id": "v-s05-mismatch-b19",
+      "scene_id": "s05-mismatch",
+      "order": 19,
+      "takeaway": "phone",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "clip-photos-phone"
+      ],
+      "layers": [
+        {
+          "kind": "video",
+          "asset_id": "clip-photos-phone",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.12,
+          "zoom_to": 1.0,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 83.71
+    },
+    {
+      "beat_id": "v-s05-mismatch-b20",
+      "scene_id": "s05-mismatch",
+      "order": 20,
+      "takeaway": "Your life hasn't changed. Your reference point has.",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-hogarth-tete"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-hogarth-tete",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.08,
+          "zoom_to": 1.0,
+          "drift_x": 0.02,
+          "drift_y": 0.0,
+          "opacity": 0.55,
+          "crop": [
+            0.4,
+            0.2,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.12,
+          "y": 0.85,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.2,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.35,
+          "drift_x": 0.1,
+          "fade_in": 1.2,
+          "enter": "none"
+        },
+        {
+          "kind": "text",
+          "text": "YOUR LIFE HASN'T CHANGED. YOUR REFERENCE POINT HAS.",
+          "text_style": "bold",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.7,
+          "start": 0.3,
+          "fade_in": 0.35,
+          "highlight": "REFERENCE POINT",
+          "reveal": "words",
+          "glow": true
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 93.17
+    },
+    {
+      "beat_id": "v-s05-mismatch-b21",
+      "scene_id": "s05-mismatch",
+      "order": 21,
+      "takeaway": "small",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "clip-crowd"
+      ],
+      "layers": [
+        {
+          "kind": "video",
+          "asset_id": "clip-crowd",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 98.03
+    },
+    {
+      "beat_id": "v-s05-mismatch-b22",
+      "scene_id": "s05-mismatch",
+      "order": 22,
+      "takeaway": "Höffken",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-gould-finches"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-gould-finches",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.05,
+          "zoom_to": 1.0,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        },
+        {
+          "kind": "shape",
+          "shape": "block",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.2,
+          "max_height": 1.3,
+          "start": 0.0,
+          "color": "shadow",
+          "opacity": 0.6,
+          "fade_in": 0.5,
+          "enter": "none"
+        },
+        {
+          "kind": "text",
+          "text": "OLE HÖFFKEN",
+          "text_style": "bold",
+          "x": 0.5,
+          "y": 0.47,
+          "width": 0.8,
+          "start": 0.4,
+          "fade_in": 0.35
+        },
+        {
+          "kind": "text",
+          "text": "Evolutionary Conditions of Happiness · 2025",
+          "text_style": "label",
+          "x": 0.5,
+          "y": 0.56,
+          "width": 0.6,
+          "start": 1.0
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 103.09
+    },
+    {
+      "beat_id": "v-s05-mismatch-b23",
+      "scene_id": "s05-mismatch",
+      "order": 23,
+      "takeaway": "motivation system",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-hogarth-beer"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-hogarth-beer",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0,
+          "crop": [
+            0.2,
+            0.3,
+            0.8,
+            1.0
+          ]
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.5,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.3,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 112.35
+    },
+    {
+      "beat_id": "v-s05-mismatch-b24",
+      "scene_id": "s05-mismatch",
+      "order": 24,
+      "takeaway": "modern life",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "clip-crowd"
+      ],
+      "layers": [
+        {
+          "kind": "video",
+          "asset_id": "clip-crowd",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.12,
+          "zoom_to": 1.0,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 116.1
+    },
+    {
+      "beat_id": "v-s05-mismatch-b25",
+      "scene_id": "s05-mismatch",
+      "order": 25,
+      "takeaway": "tension",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-steen-feast"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-steen-feast",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0,
+          "crop": [
+            0.2,
+            0.2,
+            0.8,
+            0.9
+          ]
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.5,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.3,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 121.45
+    },
+    {
+      "beat_id": "v-s05-mismatch-b26",
+      "scene_id": "s05-mismatch",
+      "order": 26,
+      "takeaway": "double exposure",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-millet-gleaners",
+        "clip-delivery"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-millet-gleaners",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.12,
+          "drift_x": 0.03,
+          "drift_y": 0.0
+        },
+        {
+          "kind": "video",
+          "asset_id": "clip-delivery",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.3,
+          "fade_in": 1.2,
+          "enter": "none",
+          "zoom_from": 1.15,
+          "zoom_to": 1.0,
+          "drift_x": -0.04,
+          "drift_y": 0.0,
+          "opacity": 0.45
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.6,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.5,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 129.1
+    },
+    {
+      "beat_id": "v-s05-mismatch-b27",
+      "scene_id": "s05-mismatch",
+      "order": 27,
+      "takeaway": "Can we get what we want?",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-cole-desolation"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-cole-desolation",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.08,
+          "zoom_to": 1.0,
+          "drift_x": 0.02,
+          "drift_y": 0.0,
+          "opacity": 0.55
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.12,
+          "y": 0.85,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.2,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.35,
+          "drift_x": 0.1,
+          "fade_in": 1.2,
+          "enter": "none"
+        },
+        {
+          "kind": "text",
+          "text": "CAN WE GET WHAT WE WANT?",
+          "text_style": "bold",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.7,
+          "start": 1.93,
+          "fade_in": 0.35,
+          "highlight": "WHAT WE WANT?",
+          "reveal": "words",
+          "glow": true
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 134.99
+    },
+    {
+      "beat_id": "v-s05-mismatch-b28",
+      "scene_id": "s05-mismatch",
+      "order": 28,
+      "takeaway": "Can we still tell when enough is enough?",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-israels-alone"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-israels-alone",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.08,
+          "zoom_to": 1.0,
+          "drift_x": 0.02,
+          "drift_y": 0.0,
+          "opacity": 0.55,
+          "crop": [
+            0.3,
+            0.1,
+            0.9,
+            0.8
+          ]
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.12,
+          "y": 0.85,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.2,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.35,
+          "drift_x": 0.1,
+          "fade_in": 1.2,
+          "enter": "none"
+        },
+        {
+          "kind": "text",
+          "text": "CAN WE STILL TELL WHEN ENOUGH IS ENOUGH?",
+          "text_style": "bold",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.7,
+          "start": 0.3,
+          "fade_in": 0.35,
+          "highlight": "ENOUGH IS ENOUGH?",
+          "reveal": "words",
+          "glow": true
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 139.64
+    },
+    {
+      "beat_id": "v-s05-mismatch-b29",
+      "scene_id": "s05-mismatch",
+      "order": 29,
+      "takeaway": "bleak",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "clip-phoneoff"
+      ],
+      "layers": [
+        {
+          "kind": "video",
+          "asset_id": "clip-phoneoff",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 143.72
+    },
+    {
+      "beat_id": "v-s06-two-happiness-b01",
+      "scene_id": "s06-two-happiness",
+      "order": 1,
+      "takeaway": "Level 5: Two kinds of happiness",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-fragonard-swing"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-fragonard-swing",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.6,
+          "enter": "none",
+          "zoom_from": 1.25,
+          "zoom_to": 1.6,
+          "drift_x": 0.0,
+          "drift_y": 0.0,
+          "opacity": 0.5,
+          "rotate_from": 0,
+          "rotate_to": 8
+        },
+        {
+          "kind": "shape",
+          "shape": "block",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.2,
+          "max_height": 1.3,
+          "start": 0.0,
+          "color": "shadow",
+          "opacity": 0.55,
+          "fade_in": 0.5,
+          "enter": "none"
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.8,
+          "max_height": 0.8,
+          "start": 0.0,
+          "color": "accent",
+          "pulse": 4.0,
+          "opacity": 0.6,
+          "fade_in": 1.0,
+          "enter": "none"
+        },
+        {
+          "kind": "text",
+          "text": "LEVEL 5",
+          "text_style": "bold",
+          "x": 0.5,
+          "y": 0.4,
+          "width": 0.3,
+          "start": 0.4,
+          "fade_in": 0.35,
+          "highlight": "LEVEL 5",
+          "glow": true
+        },
+        {
+          "kind": "text",
+          "text": "TWO KINDS OF HAPPINESS",
+          "text_style": "title",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.9,
+          "start": 0.8,
+          "fade_in": 0.8
+        },
+        {
+          "kind": "text",
+          "text": "pleasure, and meaning",
+          "text_style": "label",
+          "x": 0.5,
+          "y": 0.6,
+          "width": 0.6,
+          "start": 1.4
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 0.0
+    },
+    {
+      "beat_id": "v-s06-two-happiness-b02",
+      "scene_id": "s06-two-happiness",
+      "order": 2,
+      "takeaway": "burst",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-gould-finches",
+        "art-tantalus",
+        "art-prison-treadmill"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-gould-finches",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.0,
+          "enter": "none",
+          "zoom_from": 1.12,
+          "zoom_to": 1.02,
+          "drift_x": 0.0,
+          "drift_y": 0.0,
+          "end": 2.4,
+          "fade_out": 0.0
+        },
+        {
+          "kind": "image",
+          "asset_id": "art-tantalus",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 2.4,
+          "fade_in": 0.0,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0,
+          "end": 4.8,
+          "fade_out": 0.0
+        },
+        {
+          "kind": "image",
+          "asset_id": "art-prison-treadmill",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 4.8,
+          "fade_in": 0.0,
+          "enter": "none",
+          "zoom_from": 1.12,
+          "zoom_to": 1.02,
+          "drift_x": 0.0,
+          "drift_y": 0.0,
+          "fade_out": 0.0
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 3.32
+    },
+    {
+      "beat_id": "v-s06-two-happiness-b03",
+      "scene_id": "s06-two-happiness",
+      "order": 3,
+      "takeaway": "Were we never meant to be happy?",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-friedrich-window"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-friedrich-window",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.08,
+          "zoom_to": 1.0,
+          "drift_x": 0.02,
+          "drift_y": 0.0,
+          "opacity": 0.55
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.12,
+          "y": 0.85,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.2,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.35,
+          "drift_x": 0.1,
+          "fade_in": 1.2,
+          "enter": "none"
+        },
+        {
+          "kind": "text",
+          "text": "WERE WE NEVER MEANT TO BE HAPPY?",
+          "text_style": "bold",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.7,
+          "start": 0.3,
+          "fade_in": 0.35,
+          "highlight": "TO BE HAPPY?",
+          "reveal": "words",
+          "glow": true
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 12.66
+    },
+    {
+      "beat_id": "v-s06-two-happiness-b04",
+      "scene_id": "s06-two-happiness",
+      "order": 4,
+      "takeaway": "That would be one more mistake.",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-chardin-lesson"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-chardin-lesson",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.08,
+          "zoom_to": 1.0,
+          "drift_x": 0.02,
+          "drift_y": 0.0,
+          "opacity": 0.55
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.12,
+          "y": 0.85,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.2,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.35,
+          "drift_x": 0.1,
+          "fade_in": 1.2,
+          "enter": "none"
+        },
+        {
+          "kind": "text",
+          "text": "THAT WOULD BE ONE MORE MISTAKE.",
+          "text_style": "bold",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.7,
+          "start": 0.3,
+          "fade_in": 0.35,
+          "highlight": "ONE MORE MISTAKE.",
+          "reveal": "words",
+          "glow": true
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 15.63
+    },
+    {
+      "beat_id": "v-s06-two-happiness-b05",
+      "scene_id": "s06-two-happiness",
+      "order": 5,
+      "takeaway": "well-being",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-cassatt-mother"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-cassatt-mother",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.5,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.3,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 19.16
+    },
+    {
+      "beat_id": "v-s06-two-happiness-b06",
+      "scene_id": "s06-two-happiness",
+      "order": 6,
+      "takeaway": "relationships",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "clip-couple"
+      ],
+      "layers": [
+        {
+          "kind": "video",
+          "asset_id": "clip-couple",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.12,
+          "zoom_to": 1.0,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 23.59
+    },
+    {
+      "beat_id": "v-s06-two-happiness-b07",
+      "scene_id": "s06-two-happiness",
+      "order": 7,
+      "takeaway": "not one feeling",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "clip-groupfire"
+      ],
+      "layers": [
+        {
+          "kind": "video",
+          "asset_id": "clip-groupfire",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.12,
+          "zoom_to": 1.0,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 30.44
+    },
+    {
+      "beat_id": "v-s06-two-happiness-b08",
+      "scene_id": "s06-two-happiness",
+      "order": 8,
+      "takeaway": "Ryan and Deci",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-wright-academy"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-wright-academy",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.05,
+          "zoom_to": 1.0,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        },
+        {
+          "kind": "shape",
+          "shape": "block",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.2,
+          "max_height": 1.3,
+          "start": 0.0,
+          "color": "shadow",
+          "opacity": 0.6,
+          "fade_in": 0.5,
+          "enter": "none"
+        },
+        {
+          "kind": "text",
+          "text": "RICHARD RYAN & EDWARD DECI",
+          "text_style": "bold",
+          "x": 0.5,
+          "y": 0.47,
+          "width": 0.8,
+          "start": 0.4,
+          "fade_in": 0.35
+        },
+        {
+          "kind": "text",
+          "text": "psychologists · 2001",
+          "text_style": "label",
+          "x": 0.5,
+          "y": 0.56,
+          "width": 0.6,
+          "start": 1.0
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 33.91
+    },
+    {
+      "beat_id": "v-s06-two-happiness-b09",
+      "scene_id": "s06-two-happiness",
+      "order": 9,
+      "takeaway": "Hedonic: pleasure.",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-fragonard-swing"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-fragonard-swing",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.08,
+          "zoom_to": 1.0,
+          "drift_x": 0.02,
+          "drift_y": 0.0,
+          "opacity": 0.55
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.12,
+          "y": 0.85,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.2,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.35,
+          "drift_x": 0.1,
+          "fade_in": 1.2,
+          "enter": "none"
+        },
+        {
+          "kind": "text",
+          "text": "HEDONIC: PLEASURE.",
+          "text_style": "bold",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.7,
+          "start": 0.3,
+          "fade_in": 0.35,
+          "highlight": "PLEASURE.",
+          "reveal": "words",
+          "glow": true
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 43.93
+    },
+    {
+      "beat_id": "v-s06-two-happiness-b10",
+      "scene_id": "s06-two-happiness",
+      "order": 10,
+      "takeaway": "Eudaimonic: meaning.",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-millet-angelus"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-millet-angelus",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.08,
+          "zoom_to": 1.0,
+          "drift_x": 0.02,
+          "drift_y": 0.0,
+          "opacity": 0.55
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.12,
+          "y": 0.85,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.2,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.35,
+          "drift_x": 0.1,
+          "fade_in": 1.2,
+          "enter": "none"
+        },
+        {
+          "kind": "text",
+          "text": "EUDAIMONIC: MEANING.",
+          "text_style": "bold",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.7,
+          "start": 0.3,
+          "fade_in": 0.35,
+          "highlight": "MEANING.",
+          "reveal": "words",
+          "glow": true
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 50.01
+    },
+    {
+      "beat_id": "v-s06-two-happiness-b11",
+      "scene_id": "s06-two-happiness",
+      "order": 11,
+      "takeaway": "double exposure",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-fragonard-swing",
+        "art-millet-angelus"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-fragonard-swing",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.12,
+          "drift_x": 0.03,
+          "drift_y": 0.0
+        },
+        {
+          "kind": "image",
+          "asset_id": "art-millet-angelus",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.3,
+          "fade_in": 1.2,
+          "enter": "none",
+          "zoom_from": 1.15,
+          "zoom_to": 1.0,
+          "drift_x": -0.04,
+          "drift_y": 0.0,
+          "opacity": 0.45
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.6,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.5,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 56.48
+    },
+    {
+      "beat_id": "v-s06-two-happiness-b12",
+      "scene_id": "s06-two-happiness",
+      "order": 12,
+      "takeaway": "empty pleasure",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "clip-toast"
+      ],
+      "layers": [
+        {
+          "kind": "video",
+          "asset_id": "clip-toast",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.12,
+          "zoom_to": 1.0,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 60.85
+    },
+    {
+      "beat_id": "v-s06-two-happiness-b13",
+      "scene_id": "s06-two-happiness",
+      "order": 13,
+      "takeaway": "hard work",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "clip-woodwork"
+      ],
+      "layers": [
+        {
+          "kind": "video",
+          "asset_id": "clip-woodwork",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 64.19
+    },
+    {
+      "beat_id": "v-s06-two-happiness-b14",
+      "scene_id": "s06-two-happiness",
+      "order": 14,
+      "takeaway": "learning",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "clip-piano"
+      ],
+      "layers": [
+        {
+          "kind": "video",
+          "asset_id": "clip-piano",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 71.48
+    },
+    {
+      "beat_id": "v-s06-two-happiness-b15",
+      "scene_id": "s06-two-happiness",
+      "order": 15,
+      "takeaway": "caring",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-chardin-lesson"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-chardin-lesson",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.12,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.5,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.3,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 73.73
+    },
+    {
+      "beat_id": "v-s06-two-happiness-b16",
+      "scene_id": "s06-two-happiness",
+      "order": 16,
+      "takeaway": "building",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "clip-woodwork"
+      ],
+      "layers": [
+        {
+          "kind": "video",
+          "asset_id": "clip-woodwork",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.12,
+          "zoom_to": 1.0,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 75.73
+    },
+    {
+      "beat_id": "v-s06-two-happiness-b17",
+      "scene_id": "s06-two-happiness",
+      "order": 17,
+      "takeaway": "patience",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "clip-pottery"
+      ],
+      "layers": [
+        {
+          "kind": "video",
+          "asset_id": "clip-pottery",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 77.75
+    },
+    {
+      "beat_id": "v-s06-two-happiness-b18",
+      "scene_id": "s06-two-happiness",
+      "order": 18,
+      "takeaway": "not always good",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-cassatt-mother"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-cassatt-mother",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0,
+          "crop": [
+            0.1,
+            0.0,
+            0.9,
+            0.7
+          ]
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.5,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.3,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 81.62
+    },
+    {
+      "beat_id": "v-s06-two-happiness-b19",
+      "scene_id": "s06-two-happiness",
+      "order": 19,
+      "takeaway": "deeper",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "clip-pottery"
+      ],
+      "layers": [
+        {
+          "kind": "video",
+          "asset_id": "clip-pottery",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.12,
+          "zoom_to": 1.0,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 84.72
+    },
+    {
+      "beat_id": "v-s06-two-happiness-b20",
+      "scene_id": "s06-two-happiness",
+      "order": 20,
+      "takeaway": "expecting reward",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "clip-notify"
+      ],
+      "layers": [
+        {
+          "kind": "video",
+          "asset_id": "clip-notify",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.12,
+          "zoom_to": 1.0,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 89.48
+    },
+    {
+      "beat_id": "v-s06-two-happiness-b21",
+      "scene_id": "s06-two-happiness",
+      "order": 21,
+      "takeaway": "Sometimes the feeling was never meant to last.",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-hammershoi-strandgade"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-hammershoi-strandgade",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.08,
+          "zoom_to": 1.0,
+          "drift_x": 0.02,
+          "drift_y": 0.0,
+          "opacity": 0.55
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.12,
+          "y": 0.85,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.2,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.35,
+          "drift_x": 0.1,
+          "fade_in": 1.2,
+          "enter": "none"
+        },
+        {
+          "kind": "text",
+          "text": "SOMETIMES THE FEELING WAS NEVER MEANT TO LAST.",
+          "text_style": "bold",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.7,
+          "start": 4.35,
+          "fade_in": 0.35,
+          "highlight": "NEVER MEANT TO LAST.",
+          "reveal": "words",
+          "glow": true
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 101.39
+    },
+    {
+      "beat_id": "v-s06-two-happiness-b22",
+      "scene_id": "s06-two-happiness",
+      "order": 22,
+      "takeaway": "So what does that leave us with?",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-wanderer"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-wanderer",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.08,
+          "zoom_to": 1.0,
+          "drift_x": 0.02,
+          "drift_y": 0.0,
+          "opacity": 0.55
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.12,
+          "y": 0.85,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.2,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.35,
+          "drift_x": 0.1,
+          "fade_in": 1.2,
+          "enter": "none"
+        },
+        {
+          "kind": "text",
+          "text": "SO WHAT DOES THAT LEAVE US WITH?",
+          "text_style": "bold",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.7,
+          "start": 0.3,
+          "fade_in": 0.35,
+          "highlight": "LEAVE US WITH?",
+          "reveal": "words",
+          "glow": true
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 110.11
+    },
+    {
+      "beat_id": "v-s07-bottom-b01",
+      "scene_id": "s07-bottom",
+      "order": 1,
+      "takeaway": "back to the start",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-dehooch-visit"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-dehooch-visit",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.12,
+          "zoom_to": 1.0,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.5,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.3,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 0.0
+    },
+    {
+      "beat_id": "v-s07-bottom-b02",
+      "scene_id": "s07-bottom",
+      "order": 2,
+      "takeaway": "the life",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "clip-key-door"
+      ],
+      "layers": [
+        {
+          "kind": "video",
+          "asset_id": "clip-key-door",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.12,
+          "zoom_to": 1.0,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 3.9
+    },
+    {
+      "beat_id": "v-s07-bottom-b03",
+      "scene_id": "s07-bottom",
+      "order": 3,
+      "takeaway": "Maybe nothing is wrong.",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-hammershoi-strandgade"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-hammershoi-strandgade",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.08,
+          "zoom_to": 1.0,
+          "drift_x": 0.02,
+          "drift_y": 0.0,
+          "opacity": 0.55,
+          "crop": [
+            0.0,
+            0.1,
+            0.6,
+            1.0
+          ]
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.12,
+          "y": 0.85,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.2,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.35,
+          "drift_x": 0.1,
+          "fade_in": 1.2,
+          "enter": "none"
+        },
+        {
+          "kind": "text",
+          "text": "MAYBE NOTHING IS WRONG.",
+          "text_style": "bold",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.7,
+          "start": 0.3,
+          "fade_in": 0.35,
+          "highlight": "NOTHING IS WRONG.",
+          "reveal": "words",
+          "glow": true
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 13.38
+    },
+    {
+      "beat_id": "v-s07-bottom-b04",
+      "scene_id": "s07-bottom",
+      "order": 4,
+      "takeaway": "oldest feature",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-stubbs-lion"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-stubbs-lion",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.03,
+          "drift_y": 0
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.5,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.3,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 15.45
+    },
+    {
+      "beat_id": "v-s07-bottom-b05",
+      "scene_id": "s07-bottom",
+      "order": 5,
+      "takeaway": "burst",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-prison-treadmill",
+        "art-tantalus",
+        "art-piero-hunt",
+        "art-frith-railway"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-prison-treadmill",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.0,
+          "enter": "none",
+          "zoom_from": 1.12,
+          "zoom_to": 1.02,
+          "drift_x": 0.0,
+          "drift_y": 0.0,
+          "end": 0.8,
+          "fade_out": 0.0
+        },
+        {
+          "kind": "image",
+          "asset_id": "art-tantalus",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.8,
+          "fade_in": 0.0,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0,
+          "end": 1.6,
+          "fade_out": 0.0
+        },
+        {
+          "kind": "image",
+          "asset_id": "art-piero-hunt",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 1.6,
+          "fade_in": 0.0,
+          "enter": "none",
+          "zoom_from": 1.12,
+          "zoom_to": 1.02,
+          "drift_x": 0.0,
+          "drift_y": 0.0,
+          "end": 2.4,
+          "fade_out": 0.0
+        },
+        {
+          "kind": "image",
+          "asset_id": "art-frith-railway",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 2.4,
+          "fade_in": 0.0,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0,
+          "fade_out": 0.0
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 19.51
+    },
+    {
+      "beat_id": "v-s07-bottom-b06",
+      "scene_id": "s07-bottom",
+      "order": 6,
+      "takeaway": "double exposure",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-cole-savage",
+        "art-cole-consummation"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-cole-savage",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.12,
+          "drift_x": 0.03,
+          "drift_y": 0.0
+        },
+        {
+          "kind": "image",
+          "asset_id": "art-cole-consummation",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.3,
+          "fade_in": 1.2,
+          "enter": "none",
+          "zoom_from": 1.15,
+          "zoom_to": 1.0,
+          "drift_x": -0.04,
+          "drift_y": 0.0,
+          "opacity": 0.45
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.6,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.5,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 26.04
+    },
+    {
+      "beat_id": "v-s07-bottom-b07",
+      "scene_id": "s07-bottom",
+      "order": 7,
+      "takeaway": "ambition",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "clip-promotion"
+      ],
+      "layers": [
+        {
+          "kind": "video",
+          "asset_id": "clip-promotion",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.12,
+          "zoom_to": 1.0,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 32.56
+    },
+    {
+      "beat_id": "v-s07-bottom-b08",
+      "scene_id": "s07-bottom",
+      "order": 8,
+      "takeaway": "The next achievement will finally settle everything?",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-hammershoi-dust"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-hammershoi-dust",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.08,
+          "zoom_to": 1.0,
+          "drift_x": 0.02,
+          "drift_y": 0.0,
+          "opacity": 0.55
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.12,
+          "y": 0.85,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.2,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.35,
+          "drift_x": 0.1,
+          "fade_in": 1.2,
+          "enter": "none"
+        },
+        {
+          "kind": "text",
+          "text": "THE NEXT ACHIEVEMENT WILL FINALLY SETTLE EVERYTHING?",
+          "text_style": "bold",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.7,
+          "start": 2.54,
+          "fade_in": 0.35,
+          "highlight": "SETTLE EVERYTHING?",
+          "reveal": "words",
+          "glow": true
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 40.0
+    },
+    {
+      "beat_id": "v-s07-bottom-b09",
+      "scene_id": "s07-bottom",
+      "order": 9,
+      "takeaway": "no manual",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-darwin-tree"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-darwin-tree",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.12,
+          "zoom_to": 1.0,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.5,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.3,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 47.17
+    },
+    {
+      "beat_id": "v-s07-bottom-b10",
+      "scene_id": "s07-bottom",
+      "order": 10,
+      "takeaway": "It gave us the ability to want more.",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-cole-desolation"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-cole-desolation",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.08,
+          "zoom_to": 1.0,
+          "drift_x": 0.02,
+          "drift_y": 0.0,
+          "opacity": 0.55
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.12,
+          "y": 0.85,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.2,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.35,
+          "drift_x": 0.1,
+          "fade_in": 1.2,
+          "enter": "none"
+        },
+        {
+          "kind": "text",
+          "text": "IT GAVE US THE ABILITY TO WANT MORE.",
+          "text_style": "bold",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.7,
+          "start": 0.3,
+          "fade_in": 0.35,
+          "highlight": "TO WANT MORE.",
+          "reveal": "words",
+          "glow": true
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 54.52
+    },
+    {
+      "beat_id": "v-s07-bottom-b11",
+      "scene_id": "s07-bottom",
+      "order": 11,
+      "takeaway": "up to us",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-bruegel-hunters"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-bruegel-hunters",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0,
+          "crop": [
+            0.0,
+            0.0,
+            0.6,
+            0.7
+          ]
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.5,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.3,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 57.51
+    },
+    {
+      "beat_id": "v-s07-bottom-b12",
+      "scene_id": "s07-bottom",
+      "order": 12,
+      "takeaway": "three things",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-millet-angelus"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-millet-angelus",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.12,
+          "zoom_to": 1.0,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.5,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.3,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 61.67
+    },
+    {
+      "beat_id": "v-s07-bottom-b13",
+      "scene_id": "s07-bottom",
+      "order": 13,
+      "takeaway": "worth chasing",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-millet-gleaners"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-millet-gleaners",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.0,
+          "zoom_to": 1.1,
+          "drift_x": 0.0,
+          "drift_y": 0.0
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.84,
+          "y": 0.18,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.5,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.3,
+          "drift_x": -0.12,
+          "fade_in": 1.2,
+          "enter": "none"
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 74.16
+    },
+    {
+      "beat_id": "v-s07-bottom-b14",
+      "scene_id": "s07-bottom",
+      "order": 14,
+      "takeaway": "It can't tell you whether it's worth having.",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-wanderer"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-wanderer",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.08,
+          "zoom_to": 1.0,
+          "drift_x": 0.02,
+          "drift_y": 0.0,
+          "opacity": 0.55
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.12,
+          "y": 0.85,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.2,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.35,
+          "drift_x": 0.1,
+          "fade_in": 1.2,
+          "enter": "none"
+        },
+        {
+          "kind": "text",
+          "text": "IT CAN'T TELL YOU WHETHER IT'S WORTH HAVING.",
+          "text_style": "bold",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.7,
+          "start": 3.62,
+          "fade_in": 0.35,
+          "highlight": "WORTH HAVING.",
+          "reveal": "words",
+          "glow": true
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 81.54
+    },
+    {
+      "beat_id": "v-s07-bottom-b15",
+      "scene_id": "s07-bottom",
+      "order": 15,
+      "takeaway": "That part is yours.",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-wanderer"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-wanderer",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.08,
+          "zoom_to": 1.0,
+          "drift_x": 0.02,
+          "drift_y": 0.0,
+          "opacity": 0.55
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.12,
+          "y": 0.85,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.2,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.35,
+          "drift_x": 0.1,
+          "fade_in": 1.2,
+          "enter": "none"
+        },
+        {
+          "kind": "text",
+          "text": "THAT PART IS YOURS.",
+          "text_style": "bold",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.7,
+          "start": 0.3,
+          "fade_in": 0.35,
+          "highlight": "YOURS.",
+          "reveal": "words",
+          "glow": true
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 88.64
+    },
+    {
+      "beat_id": "v-s07-bottom-b16",
+      "scene_id": "s07-bottom",
+      "order": 16,
+      "takeaway": "What did you want for years… and then stop noticing?",
+      "visual_type": "licensed_stock",
+      "asset_ids": [
+        "art-dehooch-visit"
+      ],
+      "layers": [
+        {
+          "kind": "image",
+          "asset_id": "art-dehooch-visit",
+          "edge": "none",
+          "fit": "cover",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 1.0,
+          "max_height": 1.0,
+          "start": 0.0,
+          "fade_in": 0.35,
+          "enter": "none",
+          "zoom_from": 1.08,
+          "zoom_to": 1.0,
+          "drift_x": 0.02,
+          "drift_y": 0.0,
+          "opacity": 0.55
+        },
+        {
+          "kind": "shape",
+          "shape": "glow",
+          "x": 0.12,
+          "y": 0.85,
+          "width": 0.9,
+          "max_height": 0.9,
+          "start": 0.2,
+          "color": "accent",
+          "pulse": 5.0,
+          "opacity": 0.35,
+          "drift_x": 0.1,
+          "fade_in": 1.2,
+          "enter": "none"
+        },
+        {
+          "kind": "text",
+          "text": "WHAT DID YOU WANT FOR YEARS… AND THEN STOP NOTICING?",
+          "text_style": "bold",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.7,
+          "start": 1.79,
+          "fade_in": 0.35,
+          "highlight": "STOP NOTICING?",
+          "reveal": "words",
+          "glow": true
+        }
+      ],
+      "claim_ids": [],
+      "source_ids": [],
+      "offset_seconds": 90.53
+    }
+  ]
+}

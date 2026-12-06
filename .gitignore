@@ -51,3 +51,6 @@ tmp/
 .DS_Store
 .idea/
 .vscode/
+
+# Archives (too large for GitHub)
+*.zip

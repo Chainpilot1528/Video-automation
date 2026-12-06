@@ -1,0 +1,10 @@
+# Needs Python 3.10-3.12 (PyTorch/Coqui do not support 3.13+).
+# Pins are what works on an Intel Mac (last torch wheels for x86 macOS are 2.2.x).
+coqui-tts==0.24.3
+transformers>=4.43,<4.46
+torch==2.2.2
+torchaudio==2.2.2
+numpy<2
+llvmlite<0.44
+numba<0.61
+gradio>=4

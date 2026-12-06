@@ -1,0 +1,81 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Thumbnail B — collage</title>
+<!-- Collage look (halftone cut-outs, condensed type, loud flat colour). Two palettes:
+     ?p=yellow  -> yellow / red / black
+     ?p=paper   -> our paper / ink / coral
+     All pictures are public-domain originals already in assets/originals. -->
+<style>
+@font-face{font-family:Shoulders;src:url("../../../../src/reckoning_pipeline/render/fonts/BigShouldersDisplay[wght].ttf");font-weight:100 900}
+@font-face{font-family:Inter;src:url("../../../../src/reckoning_pipeline/render/fonts/Inter[opsz,wght].ttf");font-weight:100 900}
+@font-face{font-family:Plex;src:url("../../../../src/reckoning_pipeline/render/fonts/IBMPlexMono-Medium.ttf")}
+:root{--bg:#F4C20D;--hot:#E2261C;--ink:#111;--paper:#F3EBDD;--tag:#111;--tagtx:#F4C20D}
+.paper{--bg:#EFE6D6;--hot:#E8573F;--ink:#16161A;--paper:#FBF6EC;--tag:#16161A;--tagtx:#EFE6D6}
+html,body{margin:0;width:1280px;height:720px;overflow:hidden;background:var(--bg);font-family:Inter}
+.grain{position:absolute;inset:0;background:radial-gradient(circle,rgba(0,0,0,.10) 1px,transparent 1.4px) 0 0/7px 7px;pointer-events:none}
+
+/* hot circle + black block behind the face */
+.sun{position:absolute;left:720px;top:40px;width:560px;height:560px;border-radius:50%;background:var(--hot)}
+.block{position:absolute;left:660px;top:470px;width:640px;height:270px;background:var(--ink)}
+
+/* halftone helper: grayscale, punchy contrast, dot screen multiplied on top */
+.ht{filter:grayscale(1) contrast(1.55) brightness(1.08)}
+.dots{position:absolute;inset:0;mix-blend-mode:multiply;
+  background:radial-gradient(circle,rgba(0,0,0,.55) 1.1px,transparent 1.7px) 0 0/5px 5px}
+
+/* the face, cut into three strips that slide apart */
+.face{position:absolute;left:770px;top:58px;width:430px}
+.strip{position:relative;height:196px;width:430px;margin-bottom:12px;overflow:hidden;
+  box-shadow:6px 8px 0 rgba(0,0,0,.85)}
+.strip .img{position:absolute;inset:0;background:url("../../assets/originals/pic-lebrun-passion.jpg") no-repeat;background-size:1150px auto}
+.s1{left:-26px}.s1 .img{background-position:-368px -600px}
+.s2{left:40px}.s2 .img{background-position:-368px -808px}
+.s3{left:-6px}.s3 .img{background-position:-368px -1016px}
+.tag{position:absolute;font-family:Shoulders;font-weight:800;font-size:40px;letter-spacing:2px;
+  background:var(--tag);color:var(--tagtx);padding:2px 14px 0;line-height:1.05}
+.t1{left:700px;top:132px;transform:rotate(-3deg)}.t2{left:772px;top:340px;transform:rotate(2deg)}.t3{left:722px;top:548px;transform:rotate(-2deg)}
+
+/* torn-paper cut-outs */
+.cut{position:absolute;overflow:hidden;box-shadow:5px 6px 0 rgba(0,0,0,.8)}
+.kid{left:1085px;top:470px;width:175px;height:235px;transform:rotate(6deg);
+  clip-path:polygon(2% 3%,22% 0,48% 4%,74% 1%,98% 4%,100% 30%,97% 58%,100% 86%,96% 100%,64% 97%,36% 100%,8% 97%,0 70%,3% 40%)}
+.kid .img{position:absolute;inset:0;background:url("../../assets/originals/pic-photo-child.jpg") no-repeat;background-size:768px auto;background-position:-445px -95px}
+.head{left:1060px;top:560px;width:200px;height:150px;transform:rotate(5deg);
+  clip-path:polygon(0 6%,30% 0,62% 5%,100% 0,97% 40%,100% 78%,94% 100%,55% 96%,20% 100%,2% 92%,4% 50%)}
+.head .img{position:absolute;inset:0;background:url("../../assets/originals/pic-fludd-oculus.jpg") no-repeat;background-size:560px auto;background-position:0 -40px}
+
+/* left column type */
+.brand{position:absolute;left:56px;top:44px;font-family:Inter;font-weight:700;font-size:21px;
+  background:var(--ink);color:var(--bg);padding:7px 16px;border-radius:30px;letter-spacing:.3px}
+.title{position:absolute;left:50px;top:96px;font-family:Shoulders;font-weight:900;color:var(--ink);
+  font-size:236px;line-height:.8;letter-spacing:-2px;text-transform:uppercase}
+.title .red{display:inline-block;background:var(--hot);color:var(--paper);padding:10px 18px 0 14px;margin-left:-6px;transform:rotate(-2deg)}
+.sub{position:absolute;left:56px;top:540px;width:560px;font-family:Shoulders;font-weight:800;font-size:54px;line-height:1;
+  text-transform:uppercase;color:var(--paper);background:var(--ink);padding:14px 20px 8px}
+.sub b{color:var(--hot)}
+.list{position:absolute;left:470px;top:110px;font-family:Plex;font-size:19px;line-height:1.75;color:var(--ink);
+  transform:rotate(-4deg);letter-spacing:1px}
+.list span{display:block}
+.list span::before{content:"— "}
+</style></head>
+<body>
+<script>if(new URLSearchParams(location.search).get('p')==='paper')document.documentElement.classList.add('paper')</script>
+<div class="sun"></div>
+<div class="block"></div>
+
+<div class="face">
+  <div class="strip s1"><div class="img ht"></div><div class="dots"></div></div>
+  <div class="strip s2"><div class="img ht"></div><div class="dots"></div></div>
+  <div class="strip s3"><div class="img ht"></div><div class="dots"></div></div>
+</div>
+<div class="tag t1">BODY</div>
+<div class="tag t2">FEELINGS</div>
+<div class="tag t3">THOUGHTS</div>
+
+<div class="cut kid"><div class="img ht"></div><div class="dots"></div></div>
+
+<div class="brand">Reckoning Self</div>
+<div class="title">Who<br><span class="red">am I?</span></div>
+<div class="list"><span>body</span><span>memory</span><span>mind</span><span>soul?</span></div>
+<div class="sub">You might <b>not</b> be who you think you are</div>
+<div class="grain"></div>
+</body></html>

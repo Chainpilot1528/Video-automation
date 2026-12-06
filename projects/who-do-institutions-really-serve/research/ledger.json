@@ -1,0 +1,715 @@
+{
+ "schema_version": "1.0",
+ "sources": [
+  {
+   "source_id": "src-sharma-2023",
+   "title": "Organisation Through Neglect: Understanding Field Administration in India",
+   "authors": [
+    "Rashmi Sharma"
+   ],
+   "publisher": "Centre for Policy Research, State Capacity Initiative (Working Paper 2023-9)",
+   "url": "https://cprindia.org/workingpapers/organisation-through-neglect-understanding-field-administration-in-india/",
+   "archive_id": null,
+   "identifier": null,
+   "published_date": "2023-03-01",
+   "accessed_date": "2026-11-20",
+   "source_type": "report",
+   "classification": "primary",
+   "supported_claim_ids": [
+    "c-sharma-study",
+    "c-colonial-roots",
+    "c-layered",
+    "c-sharma-findings"
+   ],
+   "excerpts": [],
+   "reliability_notes": "",
+   "verification_status": "unchecked",
+   "citation_text": "",
+   "usage_notes": "Full PDF: https://cprindia.org/wp-content/uploads/2023/03/District-Administration_Rashmi-Sharma-1.pdf. Read the colonial-history and findings sections before the master; title page for the Paper Proof. cprindia.org shows a reCAPTCHA bot check to automated requests; open the PDF in a browser for the title page."
+  },
+  {
+   "source_id": "src-sharma-indiaforum-2022",
+   "title": "Why Policies Fail: An Institutional Perspective",
+   "authors": [
+    "Rashmi Sharma"
+   ],
+   "publisher": "The India Forum",
+   "url": "https://www.theindiaforum.in/society/why-policies-fail-institutional-perspective",
+   "archive_id": null,
+   "identifier": null,
+   "published_date": "2022-10-01",
+   "accessed_date": "2026-11-20",
+   "source_type": "news",
+   "classification": "secondary",
+   "supported_claim_ids": [
+    "c-sharma-study",
+    "c-sharma-findings",
+    "c-colonial-roots",
+    "c-layered"
+   ],
+   "excerpts": [
+    {
+     "claim_id": "c-colonial-roots",
+     "text": "The field administration's colonial legacy comprised a centralised and authoritarian system of regulatory administration. As the colonists attempted to maximise land revenue, the district, headed by the district collector, emerged as the key unit.",
+     "locator": "section on history"
+    },
+    {
+     "claim_id": "c-layered",
+     "text": "Post-independence, this regulatory system was continued and expanded. But socio-economic development became an important goal… Over time, the number of departments, departmental organisations, and employees grew.",
+     "locator": "section on history"
+    },
+    {
+     "claim_id": "c-sharma-findings",
+     "text": "The capacity to respond to situations and take coordinated action was constrained by the fragmented administrative structure and narrow definition of the roles of the implementing organisations.",
+     "locator": "findings"
+    }
+   ],
+   "reliability_notes": "",
+   "verification_status": "checked",
+   "citation_text": "",
+   "usage_notes": "Summarises the Madhya Pradesh district case; names centralisation, fragmented structure, inadequate expertise and perverse incentives."
+  },
+  {
+   "source_id": "src-ccrc-horizon",
+   "title": "Post Office Horizon cases",
+   "authors": [
+    "Criminal Cases Review Commission"
+   ],
+   "publisher": "CCRC",
+   "url": "https://ccrc.gov.uk/post-office-horizon-cases/",
+   "archive_id": null,
+   "identifier": null,
+   "published_date": null,
+   "accessed_date": "2026-11-20",
+   "source_type": "government_document",
+   "classification": "primary",
+   "supported_claim_ids": [
+    "c-horizon-700",
+    "c-ccrc-largest",
+    "c-horizon-outcomes",
+    "c-horizon-2009",
+    "c-horizon-act"
+   ],
+   "excerpts": [
+    {
+     "claim_id": "c-ccrc-largest",
+     "text": "The Post Office Horizon scandal was the most widespread miscarriage of justice the CCRC had ever seen, and it represented the biggest single series of wrongful convictions in UK legal history.",
+     "locator": "ccrc.gov.uk/post-office-horizon-cases, para. 1 (accessed 2026-11-20)"
+    },
+    {
+     "claim_id": "c-horizon-700",
+     "text": "For 15 years, the Post Office used its private investigation and prosecution powers to prosecute more than 700 sub-postmasters.",
+     "locator": "same page, para. 2"
+    },
+    {
+     "claim_id": "c-horizon-outcomes",
+     "text": "Hundreds received prison sentences, community punishments orders and criminal records. Many were made bankrupt.",
+     "locator": "same page, para. 2"
+    },
+    {
+     "claim_id": "c-horizon-2009",
+     "text": "…magazine in 2009, reflecting claims from seven sub-postmasters that underlying faults in the system were causing it to overstate the amount of cash or stock…",
+     "locator": "ccrc.gov.uk/post-office-horizon-cases, background"
+    },
+    {
+     "claim_id": "c-horizon-act",
+     "text": "On 24 May 2024, the legislation contained in the Post Office (Horizon System) Offences Act 2024 came into effect to quash Post Office Convictions.",
+     "locator": "same page"
+    }
+   ],
+   "reliability_notes": "",
+   "verification_status": "checked",
+   "citation_text": "",
+   "usage_notes": ""
+  },
+  {
+   "source_id": "src-horizon-act-2024",
+   "title": "Post Office (Horizon System) Offences Act 2024",
+   "authors": [
+    "UK Parliament"
+   ],
+   "publisher": "legislation.gov.uk",
+   "url": "https://www.legislation.gov.uk/ukpga/2024/14",
+   "archive_id": null,
+   "identifier": null,
+   "published_date": "2024-05-24",
+   "accessed_date": "2026-11-20",
+   "source_type": "government_document",
+   "classification": "primary",
+   "supported_claim_ids": [
+    "c-horizon-act"
+   ],
+   "excerpts": [],
+   "reliability_notes": "",
+   "verification_status": "unchecked",
+   "citation_text": "",
+   "usage_notes": ""
+  },
+  {
+   "source_id": "src-va-oig-2014",
+   "title": "Interim Report: Review of Patient Wait Times, Scheduling Practices, and Alleged Patient Deaths at the Phoenix Health Care System",
+   "authors": [
+    "VA Office of Inspector General"
+   ],
+   "publisher": "U.S. Department of Veterans Affairs",
+   "url": "https://vaoig.gov/node/4380",
+   "archive_id": null,
+   "identifier": null,
+   "published_date": "2014-05-28",
+   "accessed_date": "2026-11-20",
+   "source_type": "government_document",
+   "classification": "primary",
+   "supported_claim_ids": [
+    "c-va-unofficial-lists",
+    "c-va-1700",
+    "c-va-24-115",
+    "c-va-targets"
+   ],
+   "excerpts": [
+    {
+     "claim_id": "c-va-1700",
+     "text": "We recommend the VA Secretary take immediate action to review and provide appropriate health care to the 1,700 veterans we identified as not being on any existing wait list.",
+     "locator": "vaoig.gov/node/4380, Recommendation 1"
+    },
+    {
+     "claim_id": "c-va-unofficial-lists",
+     "text": "Since the multiple lists we found were something other than the official EWL, these additional lists may be the basis for allegations of creating “secret” wait lists.",
+     "locator": "vaoig.gov/node/4380, summary"
+    },
+    {
+     "claim_id": "c-va-24-115",
+     "text": "VA national data, which was reported by Phoenix HCS, showed these 226 veterans waited on average 24 days for their first primary care appointment… However, our review showed these 226 veterans waited on average 115 days for their first primary care appointment",
+     "locator": "Interim report VAOIG-14-02603-178, p. 5"
+    },
+    {
+     "claim_id": "c-va-targets",
+     "text": "…the Phoenix HCS leadership significantly understated the time new patients waited for their primary care appointment in their FY 2013 performance appraisal accomplishments, which is one of the factors considered for awards and salary increases.",
+     "locator": "p. 5"
+    }
+   ],
+   "reliability_notes": "",
+   "verification_status": "checked",
+   "citation_text": "",
+   "usage_notes": "PDF saved as research/sources/VAOIG-14-02603-178.pdf (US government work, public domain). Figures on p. 5."
+  },
+  {
+   "source_id": "src-goodhart-1975",
+   "title": "Problems of Monetary Management: the U.K. Experience",
+   "authors": [
+    "C. A. E. Goodhart"
+   ],
+   "publisher": "Papers in Monetary Economics, Reserve Bank of Australia",
+   "url": null,
+   "archive_id": null,
+   "identifier": "Goodhart, C.A.E. (1975), Problems of Monetary Management: the U.K. Experience, Papers in Monetary Economics vol. I, Reserve Bank of Australia",
+   "published_date": "1975-01-01",
+   "accessed_date": "2026-11-20",
+   "source_type": "journal_article",
+   "classification": "primary",
+   "supported_claim_ids": [
+    "q-goodhart-strathern"
+   ],
+   "excerpts": [],
+   "reliability_notes": "",
+   "verification_status": "unchecked",
+   "citation_text": "",
+   "usage_notes": ""
+  },
+  {
+   "source_id": "src-strathern-1997",
+   "title": "'Improving ratings': audit in the British University system",
+   "authors": [
+    "Marilyn Strathern"
+   ],
+   "publisher": "European Review 5(3), 305-321",
+   "url": null,
+   "archive_id": null,
+   "identifier": "doi:10.1002/(SICI)1234-981X(199707)5:3<305::AID-EURO184>3.0.CO;2-4",
+   "published_date": "1997-07-01",
+   "accessed_date": "2026-11-20",
+   "source_type": "journal_article",
+   "classification": "primary",
+   "supported_claim_ids": [
+    "q-goodhart-strathern"
+   ],
+   "excerpts": [
+    {
+     "claim_id": "q-goodhart-strathern",
+     "text": "When a measure becomes a target, it ceases to be a good measure.",
+     "locator": "p. 308 (as widely cited; confirm against the article)"
+    }
+   ],
+   "reliability_notes": "",
+   "verification_status": "unchecked",
+   "citation_text": "",
+   "usage_notes": "Source of the popular wording 'When a measure becomes a target, it ceases to be a good measure'."
+  },
+  {
+   "archive_id": null,
+   "identifier": null,
+   "accessed_date": "2026-12-04",
+   "excerpts": [],
+   "citation_text": "",
+   "reliability_notes": "",
+   "source_id": "src-ewca-hamilton-2021",
+   "title": "Hamilton & Ors v Post Office Ltd [2021] EWCA Crim 577",
+   "authors": [
+    "Court of Appeal (Criminal Division): Holroyde LJ, Picken J, Farbey J"
+   ],
+   "publisher": "Court of Appeal of England and Wales",
+   "url": "https://www.bailii.org/ew/cases/EWCA/Crim/2021/577.html",
+   "published_date": "2021-04-23",
+   "source_type": "government_document",
+   "classification": "primary",
+   "supported_claim_ids": [
+    "c-hamilton-quashed"
+   ],
+   "verification_status": "unchecked",
+   "usage_notes": "Judgment quashing Jo Hamilton's conviction. Check her section for the helpline/doubling detail and the plea date."
+  },
+  {
+   "archive_id": null,
+   "identifier": null,
+   "accessed_date": "2026-12-04",
+   "excerpts": [],
+   "citation_text": "",
+   "reliability_notes": "",
+   "source_id": "src-exeter-hamilton",
+   "title": "Josephine Hamilton (case record)",
+   "authors": [
+    "Evidence-Based Justice Lab, University of Exeter"
+   ],
+   "publisher": "University of Exeter",
+   "url": "https://evidencebasedjustice.exeter.ac.uk/case/josephine-hamilton/",
+   "published_date": null,
+   "source_type": "website",
+   "classification": "secondary",
+   "supported_claim_ids": [
+    "c-hamilton-plea",
+    "c-hamilton-quashed"
+   ],
+   "verification_status": "checked",
+   "usage_notes": "Pleaded guilty to 14 counts of false accounting 'in order to avoid prison'; theft charge not proceeded with; shortfall £36,644.89; conviction overturned 2021."
+  },
+  {
+   "archive_id": null,
+   "identifier": null,
+   "accessed_date": "2026-12-04",
+   "excerpts": [],
+   "citation_text": "",
+   "reliability_notes": "",
+   "source_id": "src-wiki-hamilton",
+   "title": "Jo Hamilton (subpostmaster)",
+   "authors": [
+    "Wikipedia contributors"
+   ],
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Jo_Hamilton_(subpostmaster)",
+   "published_date": null,
+   "source_type": "website",
+   "classification": "tertiary",
+   "supported_claim_ids": [
+    "c-hamilton-helpline",
+    "c-hamilton-plea",
+    "c-hamilton-quashed"
+   ],
+   "verification_status": "checked",
+   "usage_notes": "South Warnborough, Hampshire. 'rang the Post Office helpline on finding a discrepancy of about £2,000 only to see it double while she followed instructions'; 'told that she was the only person experiencing problems with Horizon'; sentenced 4 Feb 2008; quashed 23 Apr 2021. Tertiary: confirm the helpline detail in the judgment or the BBC."
+  },
+  {
+   "archive_id": null,
+   "identifier": null,
+   "accessed_date": "2026-12-04",
+   "excerpts": [],
+   "citation_text": "",
+   "reliability_notes": "",
+   "published_date": null,
+   "source_id": "src-hamilton-witness",
+   "title": "WITN00400100: Josephine Hamilton, first witness statement",
+   "authors": [
+    "Josephine Hamilton"
+   ],
+   "publisher": "Post Office Horizon IT Inquiry (evidence mirror: postofficeinquiry.dracos.co.uk)",
+   "url": "https://postofficeinquiry.dracos.co.uk/projects/evidence/WITN00400100%20-%20Josephine%20Hamilton%20-%20First%20Statement/",
+   "source_type": "government_document",
+   "classification": "primary",
+   "supported_claim_ids": [
+    "c-hamilton-helpline"
+   ],
+   "verification_status": "checked",
+   "usage_notes": "Shortfall of £2,082 put into the suspense account on 2 Dec 2003; she called the Helpline on 24 Dec 2003."
+  },
+  {
+   "archive_id": null,
+   "identifier": null,
+   "accessed_date": "2026-12-04",
+   "excerpts": [],
+   "citation_text": "",
+   "reliability_notes": "",
+   "published_date": null,
+   "source_id": "src-commons-hamilton",
+   "title": "Oral evidence: Post Office and Horizon (Jo Hamilton)",
+   "authors": [
+    "House of Commons committee"
+   ],
+   "publisher": "UK Parliament",
+   "url": "https://committees.parliament.uk/oralevidence/14094/html",
+   "source_type": "government_document",
+   "classification": "primary",
+   "supported_claim_ids": [
+    "c-hamilton-helpline"
+   ],
+   "verification_status": "checked",
+   "usage_notes": "'I thought I must have pressed something, and reversed something that then doubled the next day.'"
+  }
+ ],
+ "claims": [
+  {
+   "claim_id": "c-sharma-study",
+   "text": "In 2023 Rashmi Sharma of the Centre for Policy Research studied India's field administration, including a district in Madhya Pradesh.",
+   "claim_type": "factual",
+   "importance": "critical",
+   "source_ids": [
+    "src-sharma-2023",
+    "src-sharma-indiaforum-2022"
+   ],
+   "verification_status": "verified",
+   "caveats": [],
+   "counter_evidence": [],
+   "reviewer": "Channel owner",
+   "review_date": "2026-11-20",
+   "review_notes": "2026-11-20 Channel owner: Approved by the channel owner in chat on 2026-11-20 after Claude's source check. CPR working paper 2023-9 (March 2023) and India Forum article with the Madhya Pradesh district case.",
+   "evidence_basis": [
+    "documentary"
+   ],
+   "origin": "human"
+  },
+  {
+   "claim_id": "c-colonial-roots",
+   "text": "Much of India's district administration has colonial roots, built around land revenue, order and centralised control.",
+   "claim_type": "historical",
+   "importance": "critical",
+   "source_ids": [
+    "src-sharma-2023",
+    "src-sharma-indiaforum-2022"
+   ],
+   "verification_status": "verified",
+   "caveats": [],
+   "counter_evidence": [],
+   "reviewer": "Channel owner",
+   "review_date": "2026-11-20",
+   "review_notes": "2026-11-20 Channel owner: Approved by the channel owner in chat on 2026-11-20 after Claude's source check. Sharma, India Forum 2022: colonial legacy, land revenue, district collector.",
+   "evidence_basis": [
+    "documentary",
+    "expert_opinion"
+   ],
+   "origin": "human"
+  },
+  {
+   "claim_id": "c-layered",
+   "text": "After Independence the state's duties expanded, but the administrative architecture was largely retained with new departments layered on top.",
+   "claim_type": "historical",
+   "importance": "critical",
+   "source_ids": [
+    "src-sharma-2023",
+    "src-sharma-indiaforum-2022"
+   ],
+   "verification_status": "verified",
+   "caveats": [],
+   "counter_evidence": [],
+   "reviewer": "Channel owner",
+   "review_date": "2026-11-20",
+   "review_notes": "2026-11-20 Channel owner: Approved by the channel owner in chat on 2026-11-20 after Claude's source check. Sharma, India Forum 2022: continued and expanded after independence; departments grew.",
+   "evidence_basis": [
+    "expert_opinion"
+   ],
+   "origin": "human"
+  },
+  {
+   "claim_id": "c-sharma-findings",
+   "text": "Sharma identifies problems in administrative structure, staffing and organisational culture behind poor service delivery.",
+   "claim_type": "interpretive",
+   "importance": "supporting",
+   "source_ids": [
+    "src-sharma-2023",
+    "src-sharma-indiaforum-2022"
+   ],
+   "verification_status": "verified",
+   "caveats": [],
+   "counter_evidence": [],
+   "reviewer": "Channel owner",
+   "review_date": "2026-11-20",
+   "review_notes": "2026-11-20 Channel owner: Approved by the channel owner in chat on 2026-11-20 after Claude's source check. Sharma, India Forum 2022: fragmented structure constrained coordinated action.",
+   "evidence_basis": [
+    "expert_opinion"
+   ],
+   "origin": "human"
+  },
+  {
+   "claim_id": "c-horizon-700",
+   "text": "Over about fifteen years the Post Office prosecuted more than 700 sub-postmasters using Horizon evidence.",
+   "claim_type": "statistical",
+   "importance": "critical",
+   "source_ids": [
+    "src-ccrc-horizon"
+   ],
+   "verification_status": "verified",
+   "caveats": [
+    "700+ is the Post Office's own prosecutions; totals including other prosecutors are higher (900+ from 1999-2015)."
+   ],
+   "counter_evidence": [],
+   "reviewer": "Channel owner",
+   "review_date": "2026-11-20",
+   "review_notes": "2026-11-20 Channel owner: Approved by the channel owner in chat on 2026-11-20 after Claude's source check. CCRC page para. 2: more than 700 prosecuted over 15 years.",
+   "evidence_basis": [
+    "documentary"
+   ],
+   "origin": "human"
+  },
+  {
+   "claim_id": "c-ccrc-largest",
+   "text": "The CCRC calls it the biggest single series of wrongful convictions in UK legal history.",
+   "claim_type": "quotation",
+   "importance": "critical",
+   "source_ids": [
+    "src-ccrc-horizon"
+   ],
+   "verification_status": "verified",
+   "caveats": [],
+   "counter_evidence": [],
+   "reviewer": "Channel owner",
+   "review_date": "2026-11-20",
+   "review_notes": "2026-11-20 Channel owner: Approved by the channel owner in chat on 2026-11-20 after Claude's source check. Matches CCRC Horizon page para. 1 word for word.",
+   "evidence_basis": [
+    "documentary"
+   ],
+   "origin": "human"
+  },
+  {
+   "claim_id": "c-horizon-outcomes",
+   "text": "Hundreds were convicted; some went to prison.",
+   "claim_type": "factual",
+   "importance": "supporting",
+   "source_ids": [
+    "src-ccrc-horizon"
+   ],
+   "verification_status": "verified",
+   "caveats": [],
+   "counter_evidence": [],
+   "reviewer": "Channel owner",
+   "review_date": "2026-11-20",
+   "review_notes": "2026-11-20 Channel owner: Approved by the channel owner in chat on 2026-11-20 after Claude's source check. CCRC page para. 2: hundreds received prison sentences, community orders, records.",
+   "evidence_basis": [
+    "documentary"
+   ],
+   "origin": "human"
+  },
+  {
+   "claim_id": "c-horizon-act",
+   "text": "A 2024 law quashed the qualifying Horizon convictions.",
+   "claim_type": "factual",
+   "importance": "supporting",
+   "source_ids": [
+    "src-ccrc-horizon",
+    "src-horizon-act-2024"
+   ],
+   "verification_status": "verified",
+   "caveats": [],
+   "counter_evidence": [],
+   "reviewer": "Channel owner",
+   "review_date": "2026-11-20",
+   "review_notes": "2026-11-20 Channel owner: Approved by the channel owner in chat on 2026-11-20 after Claude's source check. CCRC page: Act came into effect on 24 May 2024 to quash convictions.",
+   "evidence_basis": [
+    "documentary"
+   ],
+   "origin": "human"
+  },
+  {
+   "claim_id": "c-va-unofficial-lists",
+   "text": "Investigators found patients on unofficial waiting lists at the Phoenix VA in 2014.",
+   "claim_type": "factual",
+   "importance": "critical",
+   "source_ids": [
+    "src-va-oig-2014"
+   ],
+   "verification_status": "verified",
+   "caveats": [],
+   "counter_evidence": [],
+   "reviewer": "Channel owner",
+   "review_date": "2026-11-20",
+   "review_notes": "2026-11-20 Channel owner: Approved by the channel owner in chat on 2026-11-20 after Claude's source check. VA OIG summary: multiple lists other than the official EWL.",
+   "evidence_basis": [
+    "documentary"
+   ],
+   "origin": "human"
+  },
+  {
+   "claim_id": "c-va-1700",
+   "text": "About 1,700 veterans waiting for care were not on the official electronic wait list.",
+   "claim_type": "statistical",
+   "importance": "critical",
+   "source_ids": [
+    "src-va-oig-2014"
+   ],
+   "verification_status": "verified",
+   "caveats": [],
+   "counter_evidence": [],
+   "reviewer": "Channel owner",
+   "review_date": "2026-11-20",
+   "review_notes": "2026-11-20 Channel owner: Approved by the channel owner in chat on 2026-11-20 after Claude's source check. VA OIG interim report p. 5-6: an additional 1,700 veterans not on the EWL.",
+   "evidence_basis": [
+    "documentary"
+   ],
+   "origin": "human"
+  },
+  {
+   "claim_id": "c-va-24-115",
+   "text": "Phoenix reported an average wait of 24 days for a first primary-care appointment; the OIG's sample of 226 veterans waited 115 days on average.",
+   "claim_type": "statistical",
+   "importance": "critical",
+   "source_ids": [
+    "src-va-oig-2014"
+   ],
+   "verification_status": "verified",
+   "caveats": [
+    "115 days is the average for the OIG's statistical sample of 226 new-patient appointments."
+   ],
+   "counter_evidence": [],
+   "reviewer": "Channel owner",
+   "review_date": "2026-11-20",
+   "review_notes": "2026-11-20 Channel owner: Approved by the channel owner in chat on 2026-11-20 after Claude's source check. VA OIG interim report p. 5: 24 days reported, 115 days found (sample of 226).",
+   "evidence_basis": [
+    "documentary"
+   ],
+   "origin": "human"
+  },
+  {
+   "claim_id": "c-va-targets",
+   "text": "Facilities were judged on appointment-wait figures, and the OIG found pressure to use inappropriate scheduling practices.",
+   "claim_type": "causal",
+   "importance": "supporting",
+   "source_ids": [
+    "src-va-oig-2014"
+   ],
+   "verification_status": "verified",
+   "caveats": [],
+   "counter_evidence": [],
+   "reviewer": "Channel owner",
+   "review_date": "2026-11-20",
+   "review_notes": "2026-11-20 Channel owner: Approved by the channel owner in chat on 2026-11-20 after Claude's source check. VA OIG interim report p. 5: understated waits in performance appraisals tied to awards and salary.",
+   "evidence_basis": [
+    "documentary"
+   ],
+   "origin": "human"
+  },
+  {
+   "claim_id": "q-goodhart-strathern",
+   "text": "When a measure becomes a target, it ceases to be a good measure.",
+   "claim_type": "quotation",
+   "importance": "supporting",
+   "source_ids": [
+    "src-goodhart-1975",
+    "src-strathern-1997"
+   ],
+   "verification_status": "partially_verified",
+   "caveats": [
+    "The wording is Strathern's (1997) generalisation of Goodhart's 1975 point; credited that way on screen."
+   ],
+   "counter_evidence": [],
+   "reviewer": "Channel owner",
+   "review_date": "2026-11-20",
+   "review_notes": "2026-11-20 Channel owner: Approved by the channel owner in chat on 2026-11-20 after Claude's source check. Wording is Strathern 1997 generalising Goodhart 1975; credited that way on screen (the caveat is stated). Page locator to confirm.",
+   "evidence_basis": [
+    "documentary"
+   ],
+   "origin": "human"
+  },
+  {
+   "claim_id": "c-horizon-2009",
+   "text": "Concerns about Horizon were public by 2009.",
+   "claim_type": "historical",
+   "importance": "supporting",
+   "source_ids": [
+    "src-ccrc-horizon"
+   ],
+   "verification_status": "verified",
+   "caveats": [],
+   "counter_evidence": [],
+   "reviewer": "Channel owner",
+   "review_date": "2026-11-20",
+   "review_notes": "2026-11-20 Channel owner: Approved by the channel owner in chat on 2026-11-20 after Claude's source check. CCRC page: Computer Weekly 2009 reported faults raised by seven sub-postmasters.",
+   "evidence_basis": [
+    "documentary"
+   ],
+   "origin": "human"
+  },
+  {
+   "claim_id": "c-hamilton-helpline",
+   "text": "Jo Hamilton, who ran the village post office in South Warnborough, Hampshire, rang the Post Office helpline about a shortfall of about £2,000 and saw it double while following instructions; she was told she was the only one having problems with the system.",
+   "claim_type": "historical",
+   "importance": "critical",
+   "source_ids": [
+    "src-hamilton-witness",
+    "src-commons-hamilton",
+    "src-wiki-hamilton"
+   ],
+   "verification_status": "unverified",
+   "caveats": [
+    "Exact figure £2,082 (Dec 2003). No source gives the doubled figure, so don't show '£4,000'. The 'only one' line is from Wikipedia; her own accounts say the same."
+   ],
+   "counter_evidence": [],
+   "reviewer": null,
+   "review_date": null,
+   "review_notes": "2026-12-04: Claude's source check done (see sources); awaiting the channel owner's sign-off to mark verified. Script change approved by the owner in chat on 2026-12-04.",
+   "evidence_basis": [
+    "documentary"
+   ],
+   "origin": "human"
+  },
+  {
+   "claim_id": "c-hamilton-plea",
+   "text": "To avoid prison, Jo Hamilton pleaded guilty to false accounting (2007; sentenced February 2008).",
+   "claim_type": "historical",
+   "importance": "critical",
+   "source_ids": [
+    "src-exeter-hamilton",
+    "src-wiki-hamilton"
+   ],
+   "verification_status": "unverified",
+   "caveats": [
+    "Theft charge was dropped in exchange; 14 counts of false accounting."
+   ],
+   "counter_evidence": [],
+   "reviewer": null,
+   "review_date": null,
+   "review_notes": "2026-12-04: Claude's source check done (see sources); awaiting the channel owner's sign-off to mark verified. Script change approved by the owner in chat on 2026-12-04.",
+   "evidence_basis": [
+    "documentary"
+   ],
+   "origin": "human"
+  },
+  {
+   "claim_id": "c-hamilton-quashed",
+   "text": "The Court of Appeal quashed Jo Hamilton's conviction on 23 April 2021, more than thirteen years after her guilty plea.",
+   "claim_type": "historical",
+   "importance": "critical",
+   "source_ids": [
+    "src-ewca-hamilton-2021",
+    "src-exeter-hamilton",
+    "src-wiki-hamilton"
+   ],
+   "verification_status": "unverified",
+   "caveats": [
+    "Plea 2007, sentenced 4 Feb 2008, quashed 23 Apr 2021."
+   ],
+   "counter_evidence": [],
+   "reviewer": null,
+   "review_date": null,
+   "review_notes": "2026-12-04: Claude's source check done (see sources); awaiting the channel owner's sign-off to mark verified. Script change approved by the owner in chat on 2026-12-04.",
+   "evidence_basis": [
+    "documentary"
+   ],
+   "origin": "human"
+  }
+ ]
+}

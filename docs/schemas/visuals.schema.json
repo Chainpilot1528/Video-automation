@@ -146,6 +146,16 @@
           "default": null,
           "title": "Asset Id"
         },
+        "border": {
+          "default": false,
+          "title": "Border",
+          "type": "boolean"
+        },
+        "card": {
+          "default": false,
+          "title": "Card",
+          "type": "boolean"
+        },
         "claim_id": {
           "anyOf": [
             {
@@ -165,7 +175,17 @@
             "ink",
             "dim",
             "accent",
-            "stone"
+            "stone",
+            "shadow",
+            "gold",
+            "cobalt",
+            "yellow",
+            "paper",
+            "mist",
+            "ochre",
+            "rose",
+            "sky",
+            "night"
           ],
           "title": "Color",
           "type": "string"
@@ -198,6 +218,11 @@
           "default": null,
           "title": "Crop"
         },
+        "dashed": {
+          "default": false,
+          "title": "Dashed",
+          "type": "boolean"
+        },
         "drift_x": {
           "default": 0.0,
           "maximum": 2,
@@ -218,7 +243,8 @@
             "none",
             "feather",
             "oval",
-            "circle"
+            "circle",
+            "rounded"
           ],
           "title": "Edge",
           "type": "string"
@@ -270,24 +296,169 @@
           "title": "Feather",
           "type": "number"
         },
+        "figure": {
+          "anyOf": [
+            {
+              "enum": [
+                "figure",
+                "figure_phone",
+                "crowd",
+                "heart",
+                "phone",
+                "prisoners",
+                "chain",
+                "head",
+                "family"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Figure"
+        },
+        "fit": {
+          "default": "contain",
+          "enum": [
+            "contain",
+            "cover"
+          ],
+          "title": "Fit",
+          "type": "string"
+        },
         "flip": {
           "default": false,
           "title": "Flip",
           "type": "boolean"
+        },
+        "glow": {
+          "default": false,
+          "title": "Glow",
+          "type": "boolean"
+        },
+        "grid": {
+          "anyOf": [
+            {
+              "maxItems": 2,
+              "minItems": 2,
+              "prefixItems": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "integer"
+                }
+              ],
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Grid"
         },
         "highlight": {
           "default": "",
           "title": "Highlight",
           "type": "string"
         },
+        "icon": {
+          "anyOf": [
+            {
+              "enum": [
+                "bars",
+                "door",
+                "clock",
+                "loop",
+                "dots",
+                "die",
+                "network",
+                "worker",
+                "plant",
+                "umbrella",
+                "gauge",
+                "landscape",
+                "target",
+                "trend",
+                "megaphone",
+                "key",
+                "compass",
+                "bulb",
+                "scale",
+                "seal",
+                "bomber",
+                "pan",
+                "boulder",
+                "pusher",
+                "flag",
+                "dial",
+                "needle",
+                "gate",
+                "doorclosed",
+                "head",
+                "check",
+                "cross",
+                "prisoner",
+                "flame",
+                "phone",
+                "post",
+                "heart",
+                "link"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Icon"
+        },
         "kind": {
           "enum": [
             "image",
             "text",
-            "shape"
+            "shape",
+            "video"
           ],
           "title": "Kind",
           "type": "string"
+        },
+        "look": {
+          "default": "none",
+          "enum": [
+            "none",
+            "grade",
+            "signal",
+            "duotone",
+            "night",
+            "goldline"
+          ],
+          "title": "Look",
+          "type": "string"
+        },
+        "mark": {
+          "default": "underline",
+          "enum": [
+            "underline",
+            "double",
+            "circle",
+            "strike",
+            "tick",
+            "bracket"
+          ],
+          "title": "Mark",
+          "type": "string"
+        },
+        "marked": {
+          "items": {
+            "type": "integer"
+          },
+          "title": "Marked",
+          "type": "array"
         },
         "max_height": {
           "default": 0.8,
@@ -327,6 +498,47 @@
           "default": null,
           "title": "Motion Start"
         },
+        "on_dark": {
+          "default": false,
+          "title": "On Dark",
+          "type": "boolean"
+        },
+        "only_marked": {
+          "default": false,
+          "title": "Only Marked",
+          "type": "boolean"
+        },
+        "opacity": {
+          "default": 1.0,
+          "exclusiveMinimum": 0,
+          "maximum": 1,
+          "title": "Opacity",
+          "type": "number"
+        },
+        "peel": {
+          "default": 0.0,
+          "maximum": 0.5,
+          "minimum": 0,
+          "title": "Peel",
+          "type": "number"
+        },
+        "points": {
+          "items": {
+            "maxItems": 2,
+            "minItems": 2,
+            "prefixItems": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "number"
+              }
+            ],
+            "type": "array"
+          },
+          "title": "Points",
+          "type": "array"
+        },
         "pulse": {
           "default": 0.0,
           "maximum": 20,
@@ -349,6 +561,20 @@
           "title": "Ring",
           "type": "boolean"
         },
+        "rotate_from": {
+          "default": 0.0,
+          "maximum": 3600,
+          "minimum": -3600,
+          "title": "Rotate From",
+          "type": "number"
+        },
+        "rotate_to": {
+          "default": 0.0,
+          "maximum": 3600,
+          "minimum": -3600,
+          "title": "Rotate To",
+          "type": "number"
+        },
         "seed": {
           "default": 0,
           "title": "Seed",
@@ -365,7 +591,25 @@
                 "person",
                 "glow",
                 "stars",
-                "shade"
+                "shade",
+                "curve",
+                "bars",
+                "crowd",
+                "icon",
+                "block",
+                "frame",
+                "scrim",
+                "dotgrid",
+                "firewall",
+                "silhouette",
+                "scribble",
+                "grain",
+                "shadowbox",
+                "marker",
+                "pen",
+                "ledger",
+                "sheet",
+                "oval"
               ],
               "type": "string"
             },
@@ -387,6 +631,13 @@
           "title": "Text",
           "type": "string"
         },
+        "text_scale": {
+          "default": 1.0,
+          "maximum": 3.0,
+          "minimum": 0.3,
+          "title": "Text Scale",
+          "type": "number"
+        },
         "text_style": {
           "default": "label",
           "enum": [
@@ -396,10 +647,18 @@
             "heading",
             "statement",
             "title",
-            "chapter"
+            "chapter",
+            "bold"
           ],
           "title": "Text Style",
           "type": "string"
+        },
+        "values": {
+          "items": {
+            "type": "number"
+          },
+          "title": "Values",
+          "type": "array"
         },
         "width": {
           "default": 0.4,

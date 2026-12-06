@@ -86,7 +86,7 @@
         "hold_after_seconds": {
           "anyOf": [
             {
-              "maximum": 5,
+              "maximum": 20,
               "minimum": 0,
               "type": "number"
             },

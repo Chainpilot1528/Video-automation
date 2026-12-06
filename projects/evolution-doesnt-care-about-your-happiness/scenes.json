@@ -1,0 +1,229 @@
+{
+  "schema_version": "1.0",
+  "scenes": [
+    {
+      "scene_id": "s01-cold-open",
+      "order": 1,
+      "purpose": "00 · Cold open: you finally get what you wanted",
+      "narration_text": "You've wanted it for five years. And today… you finally get it.\n\nMaybe it's the promotion. A number in your bank account. The apartment you've pictured for years. The relationship you hoped for… for months.\n\nAnd for a little while, everything feels different. You tell people about it. You look at what you've built, and you think about how far you've come.\n\nThen, slowly, something shifts.\n\nThe promotion becomes your job. The apartment becomes the place where you leave your keys. The money becomes a number you want to grow. And the relationship becomes… ordinary life.\n\nNothing went wrong. You didn't lose a thing.\n\nBut the feeling you imagined doesn't stay. And soon, there's a new target.\n\nSo why does wanting last so much longer than having?\n\nMaybe because we're using a biological system… for a purpose it was never designed to serve.\n\nThe answer sits at the bottom of a long staircase. Each level down, the reason gets older… and stranger. We start with what you can feel today. We end tens of thousands of years ago. And here's the first level.",
+      "visual_strategy": "The Descent: paintings + real clips; see visuals.json",
+      "asset_ids": [],
+      "source_ids": [],
+      "claim_ids": [],
+      "planned_duration_seconds": 76.2,
+      "actual_narration_duration_seconds": 81.998,
+      "final_duration_seconds": 83.248,
+      "narration_asset_id": "narr-s01-cold-open",
+      "caption_status": "none",
+      "approval_status": "pending",
+      "transition_in": {
+        "type": "fade",
+        "duration_seconds": 0.6
+      },
+      "transition_out": {
+        "type": "fade",
+        "duration_seconds": 0.6
+      },
+      "music_cue": null,
+      "on_screen_text": [],
+      "notes": "",
+      "render_status": "not_started",
+      "input_fingerprint": null,
+      "narration_speed": null,
+      "hold_after_seconds": 1.0,
+      "lead_in_seconds": null
+    },
+    {
+      "scene_id": "s02-finish-line",
+      "order": 2,
+      "purpose": "01 · Level 1: The finish line that moves",
+      "narration_text": "Level one, the finish line that moves.\n\nThink about the first week in a new home.\n\nYou notice everything. The light in the morning. The extra space. The quiet. You walk from room to room just to look.\n\nThen three weeks pass. You build routines. You stop seeing the light. And one day, the home is simply where you live.\n\nPsychologists call this hedonic adaptation. People adjust to changes in their lives… including the good ones. Something that hits you hard at first slowly becomes the new normal.\n\nIt happens with homes. With salaries. With possessions. With achievements.\n\nAnd the goal that once looked like a whole new life becomes the starting line for the next goal.\n\nSome people call this the hedonic treadmill. You chase an improvement. You feel the rise. You adjust. And you start chasing again.\n\nBut don't take the treadmill too literally. People adapt at different speeds. Not every change fades the same way. Health, money worries, relationships, real loss… those can shape a life for years.\n\nStill, the pattern is easy to recognise. The extraordinary becomes ordinary.\n\nAnd that's why the next milestone always looks so good from far away. You're chasing the thing. But you're also chasing the feeling you imagine will come with it.\n\nSo why does the chase feel stronger than the prize? For that, we have to go one level down… into the brain.",
+      "visual_strategy": "The Descent: paintings + real clips; see visuals.json",
+      "asset_ids": [],
+      "source_ids": [],
+      "claim_ids": [],
+      "planned_duration_seconds": 96.2,
+      "actual_narration_duration_seconds": 104.787,
+      "final_duration_seconds": 106.037,
+      "narration_asset_id": "narr-s02-finish-line",
+      "caption_status": "none",
+      "approval_status": "pending",
+      "transition_in": {
+        "type": "fade",
+        "duration_seconds": 0.6
+      },
+      "transition_out": {
+        "type": "fade",
+        "duration_seconds": 0.6
+      },
+      "music_cue": null,
+      "on_screen_text": [],
+      "notes": "claims: c-adaptation",
+      "render_status": "not_started",
+      "input_fingerprint": null,
+      "narration_speed": null,
+      "hold_after_seconds": 1.0,
+      "lead_in_seconds": null
+    },
+    {
+      "scene_id": "s03-wanting",
+      "order": 3,
+      "purpose": "02 · Level 2: Wanting is not liking",
+      "narration_text": "Level two, wanting is not liking.\n\nIn the 1990s, the neuroscientist Kent Berridge and his colleague Terry Robinson pulled apart two things we usually treat as one.\n\nWanting something. And liking it.\n\nThink about the last time you kept checking your phone for a message.\n\nYou wanted it. You waited for the buzz. You imagined what it would say.\n\nThen it arrived. You read it. Maybe you smiled for a second. And a few seconds later… you were checking something else.\n\nThe waiting and the having were two different experiences.\n\nBerridge's work suggests the brain runs them on different systems. One drives you to pursue a reward. The other produces the pleasure when you get it. In his experiments, rats with almost no dopamine left still showed normal pleasure at the taste of sugar. What they lost was the drive to go and get it.\n\nMost of the time, the two work together. We want things because we expect to enjoy them.\n\nBut they can come apart. You can want something intensely… and enjoy it far less than you wanted it.\n\nYou spend weeks researching a new phone. You watch the reviews. You picture holding it. Then, a month later, it's just another object in your pocket.\n\nYou open an app to see what's happening. You scroll longer than you meant to. And most of it… you didn't even enjoy.\n\nNone of this proves ambition is pointless. It's a reminder. How badly you want something doesn't tell you how much you'll enjoy having it.\n\nWhich raises an odd question. Why would a brain be built with a want that outruns its pleasure? To answer that, we need to go much further down.",
+      "visual_strategy": "The Descent: paintings + real clips; see visuals.json",
+      "asset_ids": [],
+      "source_ids": [],
+      "claim_ids": [],
+      "planned_duration_seconds": 115.8,
+      "actual_narration_duration_seconds": 116.301,
+      "final_duration_seconds": 117.551,
+      "narration_asset_id": "narr-s03-wanting",
+      "caption_status": "none",
+      "approval_status": "pending",
+      "transition_in": {
+        "type": "fade",
+        "duration_seconds": 0.6
+      },
+      "transition_out": {
+        "type": "fade",
+        "duration_seconds": 0.6
+      },
+      "music_cue": null,
+      "on_screen_text": [],
+      "notes": "claims: c-berridge-wanting-liking, c-berridge-dopamine",
+      "render_status": "not_started",
+      "input_fingerprint": null,
+      "narration_speed": null,
+      "hold_after_seconds": 1.0,
+      "lead_in_seconds": null
+    },
+    {
+      "scene_id": "s04-ancestors",
+      "order": 4,
+      "purpose": "03 · Level 3: A world that didn't care if you were happy",
+      "narration_text": "Level three, a world that didn't care if you were happy.\n\nPicture one of your ancestors, tens of thousands of years ago.\n\nNo salary. No promotion. No feed to compare against. But plenty of problems.\n\nFood has to be found. Predators have to be avoided. The group has to be kept on your side. And the weather can turn without warning.\n\nIn that world, staying content for too long could be dangerous.\n\nSomeone who stops looking for food after one good meal won't do well when hunger comes back. Someone who feels too comfortable to watch for danger may not react in time. Someone who loses interest in other people may lose the help they'll need.\n\nFeeling satisfied mattered. But so did the ability to feel dissatisfied again.\n\nThis is where evolution enters the story.\n\nNatural selection doesn't plan. It sets no goals. It never asks what would make a species happy. Traits simply become more common when, in a particular environment, they help living things leave descendants.\n\nAnd that distinction matters.\n\nEvolution doesn't favour the creature that feels the best. It favours whatever helps it leave children behind. Sometimes those overlap. Sometimes they don't.\n\nHunger is unpleasant… and it gets you fed. Fear is uncomfortable… and it keeps you alive. Desire is distracting… and it leads to children. The need to belong is exhausting… and for most of human history, belonging was survival.\n\nThese feelings aren't flaws in the system.\n\nThey are the system.\n\nSo what happens when a system built for motivation is asked to deliver permanent satisfaction? And what happens when you take it out of the world it was built for? One more level down.",
+      "visual_strategy": "The Descent: paintings + real clips; see visuals.json",
+      "asset_ids": [],
+      "source_ids": [],
+      "claim_ids": [],
+      "planned_duration_seconds": 114.6,
+      "actual_narration_duration_seconds": 123.112,
+      "final_duration_seconds": 124.362,
+      "narration_asset_id": "narr-s04-ancestors",
+      "caption_status": "none",
+      "approval_status": "pending",
+      "transition_in": {
+        "type": "fade",
+        "duration_seconds": 0.6
+      },
+      "transition_out": {
+        "type": "fade",
+        "duration_seconds": 0.6
+      },
+      "music_cue": null,
+      "on_screen_text": [],
+      "notes": "claims: c-selection",
+      "render_status": "not_started",
+      "input_fingerprint": null,
+      "narration_speed": null,
+      "hold_after_seconds": 1.0,
+      "lead_in_seconds": null
+    },
+    {
+      "scene_id": "s05-mismatch",
+      "order": 5,
+      "purpose": "04 · Level 4: The ancient mind in a modern feed",
+      "narration_text": "Level four, the ancient mind in a modern feed.\n\nFor almost all of human history, the world itself put limits on what you could want.\n\nFood took effort. Your circle was a few dozen people. Something new to see was rare. And when you compared yourself to others, you compared yourself to people you actually knew.\n\nNow look at where that same mind lives today.\n\nFood arrives in minutes. Entertainment never stops. The shop never closes. And your phone shows you thousands of other people's best moments, every single day.\n\nThere is always something else to see, buy, watch, compare or chase.\n\nOur hunger for novelty, reward and status didn't appear with the internet. It's ancient. But the world it runs in has changed completely.\n\nEvolutionary researchers have a name for this. An evolutionary mismatch. A trait shaped in one environment… running in a very different one.\n\nTake status. In a small group, your reputation decided who would share food with you, who would trust you, who would stand beside you. Paying attention to how others see you made sense.\n\nBut now the comparison group is the whole world.\n\nYou wake up in an ordinary room. You open your phone. And within a minute, you've seen someone's perfect holiday, someone's promotion, someone's flawless relationship.\n\nYour life hasn't changed.\n\nYour reference point has.\n\nAnd a life that felt fine yesterday can feel small today.\n\nIn 2025, the philosopher Ole Höffken published a review in the Journal of Happiness Studies called Evolutionary Conditions of Happiness. It describes our feelings as part of a biological motivation system, and it argues that modern life creates mismatches with the conditions we evolved in.\n\nIt's a new line of research, and nobody claims it explains all modern unhappiness. But it captures the tension.\n\nWe've built a world that can trigger the want for rewards and recognition almost without end.\n\nSo the question isn't only whether we can get what we want. It's whether we can still tell when enough is enough.\n\nAnd this deep down, it's tempting to reach a bleak conclusion. But there's one more level below this one.",
+      "visual_strategy": "The Descent: paintings + real clips; see visuals.json",
+      "asset_ids": [],
+      "source_ids": [],
+      "claim_ids": [],
+      "planned_duration_seconds": 144.6,
+      "actual_narration_duration_seconds": 149.929,
+      "final_duration_seconds": 151.179,
+      "narration_asset_id": "narr-s05-mismatch",
+      "caption_status": "none",
+      "approval_status": "pending",
+      "transition_in": {
+        "type": "fade",
+        "duration_seconds": 0.6
+      },
+      "transition_out": {
+        "type": "fade",
+        "duration_seconds": 0.6
+      },
+      "music_cue": null,
+      "on_screen_text": [],
+      "notes": "claims: c-hoeffken-2025",
+      "render_status": "not_started",
+      "input_fingerprint": null,
+      "narration_speed": null,
+      "hold_after_seconds": 1.0,
+      "lead_in_seconds": null
+    },
+    {
+      "scene_id": "s06-two-happiness",
+      "order": 6,
+      "purpose": "05 · Level 5: Two kinds of happiness",
+      "narration_text": "Level five, two kinds of happiness.\n\nIf evolution rewards descendants instead of happiness… if wanting can outlast liking… and if every good feeling fades as we adapt… were we simply never meant to be happy?\n\nNo. That would be one more mistake.\n\nEvolution not aiming at happiness doesn't make happiness unnatural. Safety, good relationships, cooperation and meaningful work all feed human well-being.\n\nThe key is that happiness isn't one single feeling.\n\nIn 2001, the psychologists Richard Ryan and Edward Deci reviewed decades of research on well-being. They described two old traditions.\n\nThe first is hedonic well-being. Pleasure, enjoyment, avoiding pain.\n\nThe second is eudaimonic well-being. Meaning, growth, living fully as the person you are.\n\nThey overlap. But they aren't the same.\n\nYou can enjoy something that means nothing to you. And you can do something hard, tiring, even painful… because it builds a life you think is worth living.\n\nLearning a difficult skill. Caring for someone. Building something over years. Committing to a purpose that asks for patience.\n\nNone of these feel good all the time.\n\nAnd still, they can give you something deeper than pleasure.\n\nMaybe the trouble starts when we expect everything worthwhile to feel rewarding every day. When we treat a passing good feeling as the only proof that we're on the right path.\n\nBecause when that feeling fades, we decide something must be missing.\n\nWhen sometimes… the feeling was never meant to last.\n\nSo what does that leave us with?",
+      "visual_strategy": "The Descent: paintings + real clips; see visuals.json",
+      "asset_ids": [],
+      "source_ids": [],
+      "claim_ids": [],
+      "planned_duration_seconds": 100.6,
+      "actual_narration_duration_seconds": 111.637,
+      "final_duration_seconds": 112.887,
+      "narration_asset_id": "narr-s06-two-happiness",
+      "caption_status": "none",
+      "approval_status": "pending",
+      "transition_in": {
+        "type": "fade",
+        "duration_seconds": 0.6
+      },
+      "transition_out": {
+        "type": "fade",
+        "duration_seconds": 0.6
+      },
+      "music_cue": null,
+      "on_screen_text": [],
+      "notes": "claims: c-ryan-deci-2001",
+      "render_status": "not_started",
+      "input_fingerprint": null,
+      "narration_speed": null,
+      "hold_after_seconds": 1.0,
+      "lead_in_seconds": null
+    },
+    {
+      "scene_id": "s07-bottom",
+      "order": 7,
+      "purpose": "06 · The bottom: the question worth asking",
+      "narration_text": "So let's go back to the person at the very beginning.\n\nThey got the thing they wanted. They're living a life an earlier version of them would have called extraordinary.\n\nAnd the excitement has faded.\n\nMaybe nothing is wrong.\n\nMaybe they've just met one of the oldest features of being human. The ability to adapt. To want. To chase. To see new possibilities.\n\nThat ability helped our species survive a changing world. It's also what makes being content so complicated.\n\nThe answer isn't to kill ambition, or pretend that security and money don't matter. They matter.\n\nBut it might be worth questioning one assumption. That the next achievement will finally settle everything.\n\nEvolution gave us motivations. It never gave us a manual for which ones deserve our attention.\n\nIt gave us the ability to want more.\n\nWhat we do with that ability… is up to us.\n\nMaybe happiness isn't reaching a point where you never want anything again. Maybe it's learning to tell the difference between what pulls at you, what truly brings you joy, and what gives your life meaning.\n\nThe next thing you want might be worth chasing. But wanting it doesn't make it worth building your whole life around.\n\nEvolution can explain why we keep chasing the next thing. It can't tell you whether that thing is worth having.\n\nThat part is yours.\n\nSo tell me in the comments. What's one thing you wanted for years… and then stopped noticing once you had it?",
+      "visual_strategy": "The Descent: paintings + real clips; see visuals.json",
+      "asset_ids": [],
+      "source_ids": [],
+      "claim_ids": [],
+      "planned_duration_seconds": 101.8,
+      "actual_narration_duration_seconds": 97.863,
+      "final_duration_seconds": 109.113,
+      "narration_asset_id": "narr-s07-bottom",
+      "caption_status": "none",
+      "approval_status": "pending",
+      "transition_in": {
+        "type": "fade",
+        "duration_seconds": 0.6
+      },
+      "transition_out": {
+        "type": "fade",
+        "duration_seconds": 0.6
+      },
+      "music_cue": null,
+      "on_screen_text": [],
+      "notes": "",
+      "render_status": "not_started",
+      "input_fingerprint": null,
+      "narration_speed": null,
+      "hold_after_seconds": 11.0,
+      "lead_in_seconds": null
+    }
+  ]
+}

@@ -1,0 +1,335 @@
+{
+ "sources": [
+  {
+   "source_id": "src-thomas-2005",
+   "title": "Penny Wise and Pound Foolish: The Left-Digit Effect in Price Cognition",
+   "authors": [
+    "Manoj Thomas",
+    "Vicki Morwitz"
+   ],
+   "publisher": "Journal of Consumer Research 32(1), 54-64",
+   "identifier": "doi:10.1086/429600",
+   "url": "https://w4.stern.nyu.edu/sternbusiness/fall_2005/pennySaved.html",
+   "published_date": "2005-06-01",
+   "accessed_date": "2026-12-01",
+   "source_type": "journal_article",
+   "classification": "primary",
+   "usage_notes": "Checked 2026-12-01 by Claude: Study 1: pens compared against a $4.00 pen; $2.99 judged cheaper than $3.00, but $3.59 not cheaper than $3.60. Abstract: effect only when leftmost digits differ. Full text paywalled; magnitudes not checked."
+  },
+  {
+   "source_id": "src-shampanier-2007",
+   "title": "Zero as a Special Price: The True Value of Free Products",
+   "authors": [
+    "Kristina Shampanier",
+    "Nina Mazar",
+    "Dan Ariely"
+   ],
+   "publisher": "Marketing Science 26(6), 742-757",
+   "identifier": "doi:10.1287/mksc.1060.0254",
+   "url": "https://people.duke.edu/~dandan/webfiles/PapersPI/Zero%20as%20a%20Special%20Price.pdf",
+   "published_date": "2007-11-01",
+   "accessed_date": "2026-12-01",
+   "source_type": "journal_article",
+   "classification": "primary",
+   "usage_notes": "Checked 2026-12-01 by Claude: Experiment 2, MIT student centre, 398 people: 15c Lindt vs 1c Kiss -> Lindt 73%; 14c vs free -> Kiss 69%. Percentages exclude people who took nothing."
+  },
+  {
+   "source_id": "src-baumeister-2001",
+   "title": "Bad Is Stronger Than Good",
+   "authors": [
+    "Roy F. Baumeister",
+    "Ellen Bratslavsky",
+    "Catrin Finkenauer",
+    "Kathleen D. Vohs"
+   ],
+   "publisher": "Review of General Psychology 5(4), 323-370",
+   "identifier": "doi:10.1037/1089-2680.5.4.323",
+   "url": "https://fbaum.unc.edu/teaching/articles/Baumeister_2001.pdf",
+   "published_date": "2001-12-01",
+   "accessed_date": "2026-12-01",
+   "source_type": "journal_article",
+   "classification": "primary",
+   "usage_notes": "Checked 2026-12-01 by Claude: Narrative review. Quotes Gottman: good interactions must outnumber bad by at least five to one in stable couples (Gottman 1994, rule of thumb)."
+  },
+  {
+   "source_id": "src-redelmeier-1999",
+   "title": "Why cars in the next lane seem to go faster",
+   "authors": [
+    "Donald A. Redelmeier",
+    "Robert J. Tibshirani"
+   ],
+   "publisher": "Nature 401, 35",
+   "identifier": "doi:10.1038/43360",
+   "url": "https://people.brandeis.edu/~moshep/Projects/DoTheyReallyMoveFaster/133.redelmeier.pdf",
+   "published_date": "1999-09-02",
+   "accessed_date": "2026-12-01",
+   "source_type": "journal_article",
+   "classification": "primary",
+   "usage_notes": "Checked 2026-12-01 by Claude: Simulation plus a 4-min rush-hour video in which the next lane was slightly slower; 120 driving students: 70% said next lane faster, 65% would have changed lanes (stated intention). Details in Chance 13(3), 2000."
+  },
+  {
+   "source_id": "src-rothberg-2010",
+   "title": "Phantom vibration syndrome among medical staff: a cross sectional survey",
+   "authors": [
+    "Michael B. Rothberg",
+    "et al."
+   ],
+   "publisher": "BMJ 341:c6914",
+   "identifier": "doi:10.1136/bmj.c6914",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21159761/",
+   "published_date": "2010-12-15",
+   "accessed_date": "2026-12-01",
+   "source_type": "journal_article",
+   "classification": "primary",
+   "usage_notes": "Checked 2026-12-01 by Claude: 115 of 169 = 68% of staff at one Massachusetts academic medical centre (Baystate). Self-report."
+  },
+  {
+   "source_id": "src-drouin-2012",
+   "title": "Phantom vibrations among undergraduates: Prevalence and associated psychological characteristics",
+   "authors": [
+    "Michelle Drouin",
+    "Daren H. Kaiser",
+    "Daniel A. Miller"
+   ],
+   "publisher": "Computers in Human Behavior 28(4), 1490-1496",
+   "identifier": "doi:10.1016/j.chb.2012.03.013",
+   "url": "https://doi.org/10.1016/j.chb.2012.03.013",
+   "published_date": "2012-07-01",
+   "accessed_date": "2026-12-01",
+   "source_type": "journal_article",
+   "classification": "primary",
+   "usage_notes": "Checked 2026-12-01 by Claude: 89% of 290 undergraduates; on average about once every two weeks; few bothered. Checked via a quoted abstract (publisher page blocked)."
+  },
+  {
+   "source_id": "src-cherry-1953",
+   "title": "Some experiments on the recognition of speech, with one and with two ears",
+   "authors": [
+    "E. Colin Cherry"
+   ],
+   "publisher": "J. Acoustical Society of America 25(5), 975-979",
+   "identifier": "doi:10.1121/1.1907229",
+   "url": "https://doi.org/10.1121/1.1907229",
+   "published_date": "1953-09-01",
+   "accessed_date": "2026-12-01",
+   "source_type": "journal_article",
+   "classification": "primary",
+   "usage_notes": "Checked 2026-12-01 by Claude: Shadowing one of two messages; little recalled of the other. Cherry did not report the own-name finding."
+  },
+  {
+   "source_id": "src-moray-1959",
+   "title": "Attention in dichotic listening: Affective cues and the influence of instructions",
+   "authors": [
+    "Neville Moray"
+   ],
+   "publisher": "Quarterly Journal of Experimental Psychology 11(1), 56-60",
+   "identifier": "doi:10.1080/17470215908416289",
+   "url": "https://memory.psych.missouri.edu/assets/doc/articles/2001/conway-et-al-pbr-2001.pdf",
+   "published_date": "1959-02-01",
+   "accessed_date": "2026-12-01",
+   "source_type": "journal_article",
+   "classification": "primary",
+   "usage_notes": "Checked 2026-12-01 by Claude: Own name noticed in the unattended ear by about 33% (as reported by Conway, Cowan & Bunting 2001); Wood & Cowan 1995 found 34.6%. Small sample."
+  },
+  {
+   "source_id": "src-buehler-1994",
+   "title": "Exploring the planning fallacy: Why people underestimate their task completion times",
+   "authors": [
+    "Roger Buehler",
+    "Dale Griffin",
+    "Michael Ross"
+   ],
+   "publisher": "JPSP 67(3), 366-381",
+   "identifier": "doi:10.1037/0022-3514.67.3.366",
+   "url": "https://bear.warrington.ufl.edu/brenner/mar7588/Papers/buehler-et-al-1994.pdf",
+   "published_date": "1994-09-01",
+   "accessed_date": "2026-12-01",
+   "source_type": "journal_article",
+   "classification": "primary",
+   "usage_notes": "Checked 2026-12-01 by Claude: Study 1, 37 thesis students: predicted 33.9 days, took 55.5; 29.7% finished by prediction; worst-case estimate 48.6 days, only 48.7% finished by it."
+  },
+  {
+   "source_id": "src-langer-1975",
+   "title": "The illusion of control",
+   "authors": [
+    "Ellen J. Langer"
+   ],
+   "publisher": "JPSP 32(2), 311-328",
+   "identifier": "doi:10.1037/0022-3514.32.2.311",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9292938/",
+   "published_date": "1975-08-01",
+   "accessed_date": "2026-12-01",
+   "source_type": "journal_article",
+   "classification": "primary",
+   "usage_notes": "Checked 2026-12-01 by Claude: Study 2: $1 lottery tickets in two offices; resale asking price mean $8.67 (chose) vs $1.96 (assigned). Checked via Clark & Wohl (2022) review. Small sample; later work questions the mechanism."
+  },
+  {
+   "source_id": "src-tversky-1974",
+   "title": "Judgment under Uncertainty: Heuristics and Biases",
+   "authors": [
+    "Amos Tversky",
+    "Daniel Kahneman"
+   ],
+   "publisher": "Science 185(4157), 1124-1131",
+   "identifier": "doi:10.1126/science.185.4157.1124",
+   "url": "https://sites.stat.washington.edu/peter/498.Sp16/Tversky.pdf",
+   "published_date": "1974-09-27",
+   "accessed_date": "2026-12-01",
+   "source_type": "journal_article",
+   "classification": "primary",
+   "usage_notes": "Checked 2026-12-01 by Claude: Wheel of fortune 10 or 65; median estimates of % African countries in the UN 25 and 45. Medians."
+  },
+  {
+   "source_id": "src-wood-2002",
+   "title": "Habits in everyday life: Thought, emotion, and action",
+   "authors": [
+    "Wendy Wood",
+    "Jeffrey M. Quinn",
+    "Deborah A. Kashy"
+   ],
+   "publisher": "JPSP 83(6), 1281-1297",
+   "identifier": "doi:10.1037/0022-3514.83.6.1281",
+   "url": "https://dornsife.usc.edu/wendy-wood/wp-content/uploads/sites/183/2023/10/Wood.Quinn_.Kashy_.2002_Habits_in_everyday_life.pdf",
+   "published_date": "2002-12-01",
+   "accessed_date": "2026-12-01",
+   "source_type": "journal_article",
+   "classification": "primary",
+   "usage_notes": "Checked 2026-12-01 by Claude: Hourly diaries; Study 2 (209 students): 43% of behaviours habitual (almost daily, same place), Study 1: 35%. During habits people often thought about unrelated things."
+  }
+ ],
+ "claims": [
+  {
+   "claim_id": "c-r01-left-digit",
+   "text": "In Thomas & Morwitz (2005), a $2.99 pen was judged much cheaper than a $3.00 pen, but $3.59 was not judged cheaper than $3.60.",
+   "claim_type": "factual",
+   "importance": "critical",
+   "source_ids": [
+    "src-thomas-2005"
+   ],
+   "caveats": [
+    "Compared against a $4.00 pen."
+   ]
+  },
+  {
+   "claim_id": "c-r02-zero-price",
+   "text": "At an MIT stall, 73% chose a 15-cent Lindt truffle over a 1-cent Hershey's Kiss; at 14 cents vs free, 69% chose the Kiss.",
+   "claim_type": "factual",
+   "importance": "critical",
+   "source_ids": [
+    "src-shampanier-2007"
+   ],
+   "caveats": [
+    "Shares of people who took a chocolate."
+   ]
+  },
+  {
+   "claim_id": "c-r03-bad-stronger",
+   "text": "A 2001 review by Baumeister and colleagues concluded that bad is stronger than good across many areas of psychology.",
+   "claim_type": "factual",
+   "importance": "critical",
+   "source_ids": [
+    "src-baumeister-2001"
+   ],
+   "caveats": [
+    "Review, not one experiment."
+   ]
+  },
+  {
+   "claim_id": "c-r03-gottman-5-1",
+   "text": "Gottman found stable couples have about five good interactions for every bad one.",
+   "claim_type": "factual",
+   "importance": "critical",
+   "source_ids": [
+    "src-baumeister-2001"
+   ],
+   "caveats": [
+    "Rule of thumb, as cited in the review."
+   ]
+  },
+  {
+   "claim_id": "c-r04-next-lane",
+   "text": "Shown a rush-hour video in which the next lane was slightly slower, 70% of 120 driving students said it was faster and 65% said they would have changed lanes.",
+   "claim_type": "factual",
+   "importance": "critical",
+   "source_ids": [
+    "src-redelmeier-1999"
+   ],
+   "caveats": [
+    "Stated intention; one video."
+   ]
+  },
+  {
+   "claim_id": "c-r05-phantom",
+   "text": "68% of staff at one Massachusetts hospital reported phantom vibrations; 89% of 290 undergraduates did, about once every two weeks on average.",
+   "claim_type": "factual",
+   "importance": "critical",
+   "source_ids": [
+    "src-rothberg-2010",
+    "src-drouin-2012"
+   ],
+   "caveats": [
+    "Self-report."
+   ]
+  },
+  {
+   "claim_id": "c-r06-own-name",
+   "text": "Cherry (1953) had people repeat one of two messages; Moray (1959) found about a third noticed their own name in the ignored message.",
+   "claim_type": "factual",
+   "importance": "critical",
+   "source_ids": [
+    "src-cherry-1953",
+    "src-moray-1959"
+   ],
+   "caveats": [
+    "Small samples; replication 34.6%. 'Switched language' detail: Cherry reported listeners often failed to notice a change of language in the rejected ear - check before narration."
+   ]
+  },
+  {
+   "claim_id": "c-r07-planning",
+   "text": "Thesis students predicted 34 days on average and took 56; even their worst-case estimate was too early for most.",
+   "claim_type": "factual",
+   "importance": "critical",
+   "source_ids": [
+    "src-buehler-1994"
+   ],
+   "caveats": [
+    "Rounded from 33.9 and 55.5; 37 students."
+   ]
+  },
+  {
+   "claim_id": "c-r08-illusion-control",
+   "text": "People who chose their own lottery ticket asked about $8.67 to resell it; those handed one asked about $1.96.",
+   "claim_type": "factual",
+   "importance": "critical",
+   "source_ids": [
+    "src-langer-1975"
+   ],
+   "caveats": [
+    "Means; small sample."
+   ]
+  },
+  {
+   "claim_id": "c-r09-anchoring",
+   "text": "After a wheel showed 10 or 65, median estimates of the share of African UN members were 25% and 45%.",
+   "claim_type": "factual",
+   "importance": "critical",
+   "source_ids": [
+    "src-tversky-1974"
+   ],
+   "caveats": [
+    "Medians."
+   ]
+  },
+  {
+   "claim_id": "c-r10-habits",
+   "text": "In one diary study, about 43% of students' daily behaviours were habits done almost daily in the same place, often while thinking of something else.",
+   "claim_type": "factual",
+   "importance": "critical",
+   "source_ids": [
+    "src-wood-2002"
+   ],
+   "caveats": [
+    "Other study: 35%."
+   ]
+  }
+ ]
+}

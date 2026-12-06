@@ -31,14 +31,19 @@ from ..utils.fs import safe_resolve, sha256_file, write_json_atomic, write_text_
 from ..visuals.placeholders import placeholder_svg_text
 from .commands import concat_command, concat_list, music_mix_command, scene_command
 from .compose import (
-    composition_command, expand_reveals, font_env, image_prepare_command, prepare_layer_files, shape_svg,
+    VEL_THEMES, composition_command, expand_reveals, font_env, image_prepare_command, prepare_layer_files, shape_svg,
     svg_to_png_command, text_svg,
 )
 from .profiles import get_profile
 
 RENDERS_DIR = "renders"
 SCENE_TOLERANCE = 0.1           # seconds a scene render may differ from its planned duration
-SCENE_TIMEOUT_FACTOR = 60       # allow up to 60 s of wall time per second of scene
+SCENE_TIMEOUT_FACTOR = 60       # allow up to 60 s of wall time per second of scene (at 1080p)
+
+
+def _timeout_scale(profile) -> float:
+    """Bigger frames take longer: a 4K frame has four times the pixels of a 1080p one."""
+    return max(1.0, profile.width * profile.height / (1920 * 1080))
 GIB = 1024**3
 EST_BITRATE = {"preview": 1.5e6, "master_16x9": 8e6}  # bits/s, for the disk-space check
 
@@ -188,7 +193,7 @@ def _render_scene(tools: Tools, plan: TimelinePlan, scene: TimelineScene, base: 
     partial = target.with_name(target.stem + ".partial.mp4")
     cmd = scene_command(tools.ffmpeg, scene, plan.profile, str(partial), label_files=labels, captions_file=captions)
     # Generous but finite: a stuck FFmpeg must never hang the pipeline.
-    timeout = max(120.0, scene.duration * SCENE_TIMEOUT_FACTOR)
+    timeout = max(120.0, scene.duration * SCENE_TIMEOUT_FACTOR * _timeout_scale(plan.profile))
     _run(cmd, cwd=work, log=log, what=f"scene {scene.scene_id}", timeout=timeout)
     info = probe_video(tools, partial)
     if abs(info.duration_seconds - scene.duration) > SCENE_TOLERANCE or not info.audio_codec:
@@ -215,7 +220,7 @@ def _render_compositions(tools: Tools, plan: TimelinePlan, scene: TimelineScene,
             env = font_env(work)
             prepared = prepare_layer_files(layers, plan.profile, work)
             for layer, png in prepared:
-                if png.is_file():
+                if layer.kind == "video" or png.is_file():   # footage is read straight from its file
                     continue
                 if layer.kind == "image":
                     cmd = image_prepare_command(tools.ffmpeg, layer.path, layer, plan.profile, png.name)
@@ -223,13 +228,14 @@ def _render_compositions(tools: Tools, plan: TimelinePlan, scene: TimelineScene,
                     svg = png.with_suffix(".svg")
                     draw = shape_svg if layer.kind == "shape" else text_svg
                     write_text_atomic(svg, draw(layer, plan.profile))
-                    cmd = svg_to_png_command(tools.ffmpeg, svg.name, png.name)
+                    cmd = svg_to_png_command(tools.ffmpeg, svg.name, png.name,
+                                             straight=plan.profile.theme in VEL_THEMES)
                 _run(cmd, cwd=work, log=log, what=f"{seg.beat_id}: prepare layer", timeout=120, env=env)
             partial = clip.with_name(clip.stem + ".partial.mp4")
-            cmd = composition_command(tools.ffmpeg, layers, [png.name for _, png in prepared], plan.profile,
-                                      length, partial.name)
+            inputs = [layer.path if layer.kind == "video" else png.name for layer, png in prepared]
+            cmd = composition_command(tools.ffmpeg, layers, inputs, plan.profile, length, partial.name)
             _run(cmd, cwd=work, log=log, what=f"{seg.beat_id}: composition",
-                 timeout=max(120.0, length * SCENE_TIMEOUT_FACTOR))
+                 timeout=max(120.0, length * SCENE_TIMEOUT_FACTOR * _timeout_scale(plan.profile)))
             if not _clip_ok(tools, partial, length):
                 raise RenderError(f"{seg.beat_id}: composition clip has the wrong length; kept {partial.name}")
             os.replace(partial, clip)

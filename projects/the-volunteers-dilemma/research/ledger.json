@@ -1,0 +1,555 @@
+{
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "source_id": "src-darley-latane-1968",
+      "title": "Group inhibition of bystander intervention in emergencies",
+      "authors": [
+        "Bibb Latané",
+        "John M. Darley"
+      ],
+      "publisher": "Journal of Personality and Social Psychology 10(3)",
+      "url": null,
+      "source_type": "journal_article",
+      "classification": "primary",
+      "supported_claim_ids": [
+        "c-smoke-room"
+      ],
+      "verification_status": "unchecked",
+      "accessed_date": "2026-12-03",
+      "usage_notes": "Smoke-filled room study. Confirm alone vs. two passive confederates result from the paper before the master. DOI written from memory: confirm it resolves.",
+      "identifier": "doi:10.1037/h0026570"
+    },
+    {
+      "source_id": "src-fischer-2011",
+      "title": "The bystander-effect: a meta-analytic review on bystander intervention in dangerous and non-dangerous emergencies",
+      "authors": [
+        "Peter Fischer",
+        "et al."
+      ],
+      "publisher": "Psychological Bulletin 137(4): 517-537",
+      "url": "https://doi.org/10.1037/a0023304",
+      "source_type": "journal_article",
+      "classification": "secondary",
+      "supported_claim_ids": [
+        "c-smoke-room"
+      ],
+      "verification_status": "unchecked",
+      "accessed_date": "2026-12-03",
+      "usage_notes": "Context: effect weaker in dangerous emergencies."
+    },
+    {
+      "source_id": "src-diekmann-1985",
+      "title": "Volunteer's Dilemma",
+      "authors": [
+        "Andreas Diekmann"
+      ],
+      "publisher": "Journal of Conflict Resolution 29(4)",
+      "url": null,
+      "source_type": "journal_article",
+      "classification": "primary",
+      "supported_claim_ids": [
+        "c-diekmann",
+        "c-group-size"
+      ],
+      "verification_status": "unchecked",
+      "accessed_date": "2026-12-03",
+      "usage_notes": "Get the title page for the Paper Proof. DOI written from memory: confirm it resolves.",
+      "identifier": "doi:10.1177/0022002785029004003"
+    },
+    {
+      "source_id": "src-wiki-vd",
+      "title": "Volunteer's dilemma",
+      "authors": [],
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Volunteer%27s_dilemma",
+      "source_type": "website",
+      "classification": "tertiary",
+      "supported_claim_ids": [
+        "c-diekmann",
+        "c-two-equilibria",
+        "c-group-size"
+      ],
+      "verification_status": "unchecked",
+      "accessed_date": "2026-12-03",
+      "usage_notes": "Definition confirmed; group-size statement uncited there."
+    },
+    {
+      "source_id": "src-clutton-brock-1999",
+      "title": "Selfish sentinels in cooperative mammals",
+      "authors": [
+        "T. H. Clutton-Brock",
+        "et al."
+      ],
+      "publisher": "Science 284",
+      "url": null,
+      "source_type": "journal_article",
+      "classification": "primary",
+      "supported_claim_ids": [
+        "c-meerkat-sentinel",
+        "c-selfish-sentinel"
+      ],
+      "verification_status": "unchecked",
+      "accessed_date": "2026-12-03",
+      "usage_notes": "Replaces the essay's ground-squirrel example (owner to approve). DOI written from memory: confirm it resolves.",
+      "identifier": "doi:10.1126/science.284.5420.1640"
+    },
+    {
+      "source_id": "src-archetti-2009",
+      "title": "Cooperation as a volunteer's dilemma and the strategy of conflict in public goods games",
+      "authors": [
+        "Marco Archetti"
+      ],
+      "publisher": "Journal of Evolutionary Biology (2009)",
+      "url": "https://academic.oup.com/jeb/article/22/11/2192-2200/7324722",
+      "source_type": "journal_article",
+      "classification": "primary",
+      "supported_claim_ids": [
+        "c-archetti-nature",
+        "c-cost-of-inaction"
+      ],
+      "verification_status": "checked",
+      "accessed_date": "2026-12-03",
+      "usage_notes": "J Evol Biol 22(11):2192-2200. Abstract: more damage from failure raises the chance the good is produced. Abstract does NOT mention alarm calls or microbes.",
+      "identifier": "doi:10.1111/j.1420-9101.2009.01835.x"
+    },
+    {
+      "source_id": "src-wiki-heartbleed",
+      "title": "Heartbleed",
+      "authors": [],
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Heartbleed",
+      "source_type": "website",
+      "classification": "tertiary",
+      "supported_claim_ids": [
+        "c-heartbleed",
+        "c-openssl-team"
+      ],
+      "verification_status": "checked",
+      "accessed_date": "2026-12-03",
+      "usage_notes": "Bug added 2012, disclosed April 2014. Check team size against the 2014 press coverage."
+    },
+    {
+      "source_id": "src-wiki-xz",
+      "title": "XZ Utils backdoor",
+      "authors": [],
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/XZ_Utils_backdoor",
+      "source_type": "website",
+      "classification": "tertiary",
+      "supported_claim_ids": [
+        "c-xz",
+        "c-xz-pressure",
+        "c-collin-capacity",
+        "c-xz-delay"
+      ],
+      "verification_status": "checked",
+      "accessed_date": "2026-12-03",
+      "usage_notes": "CVE-2024-3094; found by Andres Freund, disclosed 29 March 2024."
+    },
+    {
+      "source_id": "src-first-aid",
+      "title": "Bystander CPR guidance: assign a specific person to call emergency services",
+      "authors": [],
+      "publisher": "First-aid training guidance (Red Cross / resuscitation councils)",
+      "url": "https://en.wikipedia.org/wiki/Bystander_effect",
+      "source_type": "website",
+      "classification": "tertiary",
+      "supported_claim_ids": [
+        "c-point-at-one"
+      ],
+      "verification_status": "unchecked",
+      "accessed_date": "2026-12-03",
+      "usage_notes": "Find a first-aid body's own page that says to point at one named bystander."
+    },
+    {
+      "source_id": "src-freund-2024",
+      "title": "backdoor in upstream xz/liblzma leading to ssh server compromise",
+      "authors": [
+        "Andres Freund"
+      ],
+      "publisher": "oss-security mailing list, 29 Mar 2024",
+      "url": "https://www.openwall.com/lists/oss-security/2024/03/29/4",
+      "source_type": "internal_document",
+      "classification": "primary",
+      "supported_claim_ids": [
+        "c-xz",
+        "c-xz-delay"
+      ],
+      "verification_status": "checked",
+      "accessed_date": "2026-12-03",
+      "usage_notes": "Symptoms: ssh logins using a lot of CPU, valgrind errors. Timed test: 0.299 s before, 0.807 s after."
+    },
+    {
+      "source_id": "src-collin-2022",
+      "title": "Re: [xz-devel] XZ for Java",
+      "authors": [
+        "Lasse Collin"
+      ],
+      "publisher": "xz-devel mailing list, 8 Jun 2022",
+      "url": "https://www.mail-archive.com/xz-devel@tukaani.org/msg00567.html",
+      "source_type": "internal_document",
+      "classification": "primary",
+      "supported_claim_ids": [
+        "c-collin-capacity",
+        "c-xz"
+      ],
+      "verification_status": "checked",
+      "accessed_date": "2026-12-03",
+      "usage_notes": "'ability to care has been fairly limited'; 'this is an unpaid hobby project'. Script avoids the mental-health detail."
+    },
+    {
+      "source_id": "src-cox-timeline",
+      "title": "Timeline of the xz open source attack",
+      "authors": [
+        "Russ Cox"
+      ],
+      "publisher": "research.swtch.com",
+      "url": "https://research.swtch.com/xz-timeline",
+      "source_type": "website",
+      "classification": "secondary",
+      "supported_claim_ids": [
+        "c-xz-pressure",
+        "c-collin-capacity"
+      ],
+      "verification_status": "checked",
+      "accessed_date": "2026-12-03",
+      "usage_notes": "First Jia Tan patch 2021-10-29; Jigar Kumar and Dennis Ens pressure 2022; commit access Dec 2022."
+    },
+    {
+      "source_id": "src-heartbleed-com",
+      "title": "The Heartbleed Bug",
+      "authors": [],
+      "publisher": "Synopsys / Codenomicon",
+      "url": "https://www.heartbleed.com/",
+      "source_type": "website",
+      "classification": "primary",
+      "supported_claim_ids": [
+        "c-heartbleed"
+      ],
+      "verification_status": "checked",
+      "accessed_date": "2026-12-03",
+      "usage_notes": "Introduced Dec 2011, shipped 1.0.1 on 14 Mar 2012; 'most popular open source cryptographic library'."
+    },
+    {
+      "source_id": "src-simplypsych-bystander",
+      "title": "Bystander Effect in Psychology",
+      "authors": [],
+      "publisher": "Simply Psychology",
+      "url": "https://www.simplypsychology.org/bystander-effect.html",
+      "source_type": "website",
+      "classification": "tertiary",
+      "supported_claim_ids": [
+        "c-smoke-room",
+        "c-point-at-one"
+      ],
+      "verification_status": "checked",
+      "accessed_date": "2026-12-03",
+      "usage_notes": "Alone 75% reported; with two passive confederates 10%. Says CPR/first-aid instructors teach pointing at one person (no first-aid body cited)."
+    },
+    {
+      "source_id": "src-wiki-bystander",
+      "title": "Bystander effect",
+      "authors": [],
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bystander_effect",
+      "source_type": "website",
+      "classification": "tertiary",
+      "supported_claim_ids": [
+        "c-smoke-room"
+      ],
+      "verification_status": "checked",
+      "accessed_date": "2026-12-03",
+      "usage_notes": "Columbia University students; smoke through a wall vent; coughing, eye irritation, smoke obscuring vision."
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "c-smoke-room",
+      "text": "In 1968 at Columbia University, Darley and Latané pumped smoke into a room of students filling in questionnaires; most students alone reported it, few with two passive strangers did, and the smoke caused coughing and eye irritation.",
+      "claim_type": "historical",
+      "importance": "critical",
+      "source_ids": [
+        "src-darley-latane-1968",
+        "src-wiki-bystander",
+        "src-simplypsych-bystander"
+      ],
+      "verification_status": "verified",
+      "caveats": [],
+      "counter_evidence": [],
+      "review_notes": "2026-12-03 Channel owner: approved in chat after Claude's source check. Claude's check 2026-12-03: matches Wikipedia and Simply Psychology (75% alone vs 10% with passive confederates). Original paper not opened (APA blocked).",
+      "evidence_basis": [
+        "experimental"
+      ],
+      "origin": "human",
+      "reviewer": "Channel owner",
+      "review_date": "2026-12-03"
+    },
+    {
+      "claim_id": "c-diekmann",
+      "text": "Andreas Diekmann named the Volunteer's Dilemma in 1985.",
+      "claim_type": "historical",
+      "importance": "critical",
+      "source_ids": [
+        "src-diekmann-1985",
+        "src-wiki-vd"
+      ],
+      "verification_status": "verified",
+      "caveats": [],
+      "counter_evidence": [],
+      "review_notes": "2026-12-03 Channel owner: approved in chat after Claude's source check. Claude's check 2026-12-03: publisher pages blocked (SAGE 403, JSTOR challenge). The citation is the standard one for the term; owner may approve on that basis or ask for a library copy.",
+      "evidence_basis": [
+        "documentary"
+      ],
+      "origin": "human",
+      "reviewer": "Channel owner",
+      "review_date": "2026-12-03"
+    },
+    {
+      "claim_id": "c-two-equilibria",
+      "text": "In the two-player volunteer's dilemma the pure-strategy equilibria are the two outcomes where exactly one player acts.",
+      "claim_type": "interpretive",
+      "importance": "supporting",
+      "source_ids": [
+        "src-wiki-vd"
+      ],
+      "verification_status": "verified",
+      "caveats": [],
+      "counter_evidence": [],
+      "review_notes": "2026-12-03 Channel owner: approved in chat after Claude's source check. Claude's check, awaiting owner review: Follows from the illustrative 10/3/8 payoffs.",
+      "evidence_basis": [
+        "expert_opinion"
+      ],
+      "origin": "human",
+      "reviewer": "Channel owner",
+      "review_date": "2026-12-03"
+    },
+    {
+      "claim_id": "c-group-size",
+      "text": "In the standard symmetric model, adding players raises the chance nobody volunteers.",
+      "claim_type": "causal",
+      "importance": "supporting",
+      "source_ids": [
+        "src-diekmann-1985",
+        "src-wiki-vd"
+      ],
+      "verification_status": "unverified",
+      "caveats": [],
+      "counter_evidence": [],
+      "review_notes": "Claude's check 2026-12-03: Wikipedia states it (uncited); Archetti abstract says group benefit falls with size.",
+      "evidence_basis": [
+        "expert_opinion"
+      ],
+      "origin": "human"
+    },
+    {
+      "claim_id": "c-meerkat-sentinel",
+      "text": "Meerkat groups post a sentinel that watches for predators and calls an alarm while others forage.",
+      "claim_type": "factual",
+      "importance": "supporting",
+      "source_ids": [
+        "src-clutton-brock-1999",
+        "src-wiki-vd"
+      ],
+      "verification_status": "verified",
+      "caveats": [],
+      "counter_evidence": [],
+      "review_notes": "2026-12-03 Channel owner: approved in chat after Claude's source check. Claude's check 2026-12-03: sentries and alarm calls confirmed on Wikipedia (Meerkat, Volunteer's dilemma).",
+      "evidence_basis": [
+        "observational"
+      ],
+      "origin": "human",
+      "reviewer": "Channel owner",
+      "review_date": "2026-12-03"
+    },
+    {
+      "claim_id": "c-archetti-nature",
+      "text": "Biologists model alarm calls and costly shared products of microbes as volunteer's dilemmas.",
+      "claim_type": "interpretive",
+      "importance": "supporting",
+      "source_ids": [
+        "src-archetti-2009"
+      ],
+      "verification_status": "unverified",
+      "caveats": [],
+      "counter_evidence": [],
+      "review_notes": "Claude's check 2026-12-03: NOT in the Archetti abstract; full text not read. Keep [CHECK].",
+      "evidence_basis": [
+        "expert_opinion"
+      ],
+      "origin": "human"
+    },
+    {
+      "claim_id": "c-selfish-sentinel",
+      "text": "Meerkat sentinels tend to be well-fed individuals and may be among the first to escape danger.",
+      "claim_type": "factual",
+      "importance": "supporting",
+      "source_ids": [
+        "src-clutton-brock-1999"
+      ],
+      "verification_status": "unverified",
+      "caveats": [],
+      "counter_evidence": [],
+      "review_notes": "Claude's check 2026-12-03: Science/PubMed blocked; 'already eaten' not yet confirmed. Keep [CHECK].",
+      "evidence_basis": [
+        "observational"
+      ],
+      "origin": "human"
+    },
+    {
+      "claim_id": "c-heartbleed",
+      "text": "Heartbleed was disclosed in April 2014 in OpenSSL, the most popular open-source encryption library; it was added at the end of 2011 and shipped in March 2012; OpenSSL had four core developers.",
+      "claim_type": "historical",
+      "importance": "critical",
+      "source_ids": [
+        "src-wiki-heartbleed",
+        "src-heartbleed-com"
+      ],
+      "verification_status": "verified",
+      "caveats": [],
+      "counter_evidence": [],
+      "review_notes": "2026-12-03 Channel owner: approved in chat after Claude's source check. Claude's check 2026-12-03: dates and 'most popular' from heartbleed.com; 'four core developers' verbatim on Wikipedia.",
+      "evidence_basis": [
+        "documentary"
+      ],
+      "origin": "human",
+      "reviewer": "Channel owner",
+      "review_date": "2026-12-03"
+    },
+    {
+      "claim_id": "c-openssl-team",
+      "text": "OpenSSL had four core developers in 2014.",
+      "claim_type": "factual",
+      "importance": "supporting",
+      "source_ids": [
+        "src-wiki-heartbleed"
+      ],
+      "verification_status": "verified",
+      "caveats": [],
+      "counter_evidence": [],
+      "review_notes": "2026-12-03 Channel owner: approved in chat after Claude's source check. Claude's check 2026-12-03: verbatim on Wikipedia. Funding figures not used.",
+      "evidence_basis": [
+        "documentary"
+      ],
+      "origin": "human",
+      "reviewer": "Channel owner",
+      "review_date": "2026-12-03"
+    },
+    {
+      "claim_id": "c-xz",
+      "text": "xz Utils was maintained by one man as an unpaid hobby project; in 2024 a backdoor targeting SSH servers was found by Andres Freund before most users had installed it.",
+      "claim_type": "historical",
+      "importance": "critical",
+      "source_ids": [
+        "src-wiki-xz",
+        "src-freund-2024",
+        "src-collin-2022"
+      ],
+      "verification_status": "verified",
+      "caveats": [],
+      "counter_evidence": [],
+      "review_notes": "2026-12-03 Channel owner: approved in chat after Claude's source check. Claude's check 2026-12-03: Freund disclosure 29 Mar 2024; 'unpaid hobby project' in Collin's own post; affected versions not yet widely deployed.",
+      "evidence_basis": [
+        "documentary"
+      ],
+      "origin": "human",
+      "reviewer": "Channel owner",
+      "review_date": "2026-12-03"
+    },
+    {
+      "claim_id": "c-cost-of-inaction",
+      "text": "Raising the loss when nobody acts increases willingness to volunteer.",
+      "claim_type": "causal",
+      "importance": "supporting",
+      "source_ids": [
+        "src-archetti-2009"
+      ],
+      "verification_status": "verified",
+      "caveats": [],
+      "counter_evidence": [],
+      "review_notes": "2026-12-03 Channel owner: approved in chat after Claude's source check. Claude's check 2026-12-03: SUPPORTED by Archetti 2009 abstract (more damage from failure raises the chance the good is produced).",
+      "evidence_basis": [
+        "expert_opinion"
+      ],
+      "origin": "human",
+      "reviewer": "Channel owner",
+      "review_date": "2026-12-03"
+    },
+    {
+      "claim_id": "c-xz-pressure",
+      "text": "From 2021 Jia Tan sent patches, and other accounts, suspected sock puppets, pressured the maintainer to hand over control.",
+      "claim_type": "historical",
+      "importance": "critical",
+      "source_ids": [
+        "src-wiki-xz",
+        "src-cox-timeline"
+      ],
+      "verification_status": "verified",
+      "caveats": [],
+      "counter_evidence": [],
+      "review_notes": "2026-12-03 Channel owner: approved in chat after Claude's source check. Claude's check 2026-12-03: first patch 29 Oct 2021; pressure from 'Jigar Kumar' and 'Dennis Ens' in 2022.",
+      "evidence_basis": [
+        "documentary"
+      ],
+      "origin": "human",
+      "reviewer": "Channel owner",
+      "review_date": "2026-12-03"
+    },
+    {
+      "claim_id": "c-collin-capacity",
+      "text": "In June 2022 the maintainer wrote that his capacity was limited and that xz was an unpaid hobby project; Jia Tan got commit access by the end of 2022.",
+      "claim_type": "historical",
+      "importance": "supporting",
+      "source_ids": [
+        "src-collin-2022",
+        "src-cox-timeline"
+      ],
+      "verification_status": "verified",
+      "caveats": [],
+      "counter_evidence": [],
+      "review_notes": "2026-12-03 Channel owner: approved in chat after Claude's source check. Claude's check 2026-12-03: verbatim in the mailing-list post.",
+      "evidence_basis": [
+        "documentary"
+      ],
+      "origin": "human",
+      "reviewer": "Channel owner",
+      "review_date": "2026-12-03"
+    },
+    {
+      "claim_id": "c-xz-delay",
+      "text": "Freund noticed SSH logins using too much CPU; when timed, they were about half a second slower (0.3 s to 0.8 s).",
+      "claim_type": "historical",
+      "importance": "critical",
+      "source_ids": [
+        "src-freund-2024"
+      ],
+      "verification_status": "verified",
+      "caveats": [],
+      "counter_evidence": [],
+      "review_notes": "2026-12-03 Channel owner: approved in chat after Claude's source check. Claude's check 2026-12-03: figures in Freund's own post.",
+      "evidence_basis": [
+        "documentary"
+      ],
+      "origin": "human",
+      "reviewer": "Channel owner",
+      "review_date": "2026-12-03"
+    },
+    {
+      "claim_id": "c-point-at-one",
+      "text": "First-aid training tells bystanders to assign the emergency call to one specific person.",
+      "claim_type": "factual",
+      "importance": "supporting",
+      "source_ids": [
+        "src-first-aid"
+      ],
+      "verification_status": "unverified",
+      "caveats": [],
+      "counter_evidence": [],
+      "review_notes": "Claude's check 2026-12-03: only a secondary source (Simply Psychology); no first-aid body page found. Keep [CHECK].",
+      "evidence_basis": [
+        "expert_opinion"
+      ],
+      "origin": "human"
+    }
+  ]
+}

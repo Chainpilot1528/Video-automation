@@ -27,7 +27,7 @@ from ..subtitles.srt import SceneSpan, approximate_cues
 from ..utils.fs import safe_resolve
 from .quotes import word_times
 
-RENDER_VERSION = "2"      # bump when the renderer's output for the same plan changes
+RENDER_VERSION = "3"      # bump when the renderer's output for the same plan changes
 DISSOLVE = 0.7            # seconds each shot fades into the next within a scene
 ENTER_SECONDS = 0.9       # how long an entrance (rise, settle, slide) takes
 RISE = 0.018              # text rises this far (fraction of frame height) as it fades in
@@ -45,6 +45,7 @@ LEAD_IN = 0.25            # seconds of picture before narration starts
 TAIL_HOLD = 0.5           # seconds of picture after narration ends
 DEFAULT_SILENT = 3.0      # silent scene with no planned duration
 MAX_FADE_SHARE = 1 / 3    # a fade may take at most a third of its scene
+OPENING_START = 0.05      # layers of the first beat starting this early show on frame 1
 RENDERED_MOTION = {Motion.NONE, Motion.SLOW_PUSH, Motion.PAN}
 IMAGE_TYPES = {AssetType.IMAGE, AssetType.GRAPHIC}
 
@@ -88,16 +89,21 @@ def compile_timeline(result: ValidationResult, profile: RenderProfile, *, ffmpeg
     scenes_out: list[TimelineScene] = []
     clock = 0.0
     dissolve_noted = False
-    for scene in sorted(result.scenes.scenes, key=lambda s: s.order):
+    for index, scene in enumerate(sorted(result.scenes.scenes, key=lambda s: s.order)):
         narration, duration, lead = _scene_timing(scene, assets, asset_path, profile, errors, warnings)
-        fade_in = _fade(scene.transition_in, duration)
+        # the video opens on the picture, already there on frame 1: no fade up from black (viewers decide in the
+        # first second whether to stay)
+        fade_in = 0.0 if index == 0 else _fade(scene.transition_in, duration)
         fade_out = _fade(scene.transition_out, duration)
         if not dissolve_noted and TransitionType.DISSOLVE in (scene.transition_in.type, scene.transition_out.type):
             warnings.append("dissolves are rendered as a dip through black of the same length")
             dissolve_noted = True
 
         chunk = _current_chunk(chunks.get(scene.scene_id), narration)
-        segments = _segments(scene, beats_by_scene.get(scene.scene_id, []), duration, assets, asset_path,
+        beats = beats_by_scene.get(scene.scene_id, [])
+        if index == 0:
+            beats = _opening(beats)
+        segments = _segments(scene, beats, duration, assets, asset_path,
                              placeholder_dir, probe_video, warnings, chunk=chunk, lead=lead)
         cues = _cues(scene, chunks.get(scene.scene_id), narration, lead)
         if narration and scene.narration_text.strip() and not cues:
@@ -162,6 +168,15 @@ def _scene_timing(scene: Scene, assets, asset_path, profile, errors, warnings):
             warnings.append(f"{scene.scene_id}: no narration audio; silent preview using the planned estimate")
     duration = scene.planned_duration_seconds or DEFAULT_SILENT
     return None, round(duration, 3), 0.0
+
+
+def _opening(beats: list[VisualBeat]) -> list[VisualBeat]:
+    """The first beat's layers that start at 0 are on screen from frame 1 (their motion still plays)."""
+    if not beats:
+        return beats
+    first = min(beats, key=lambda b: b.order)
+    shown = [la.model_copy(update={"fade_in": 0.0}) if la.start <= OPENING_START else la for la in first.layers]
+    return [first.model_copy(update={"layers": shown}) if b is first else b for b in beats]
 
 
 def _fade(transition, duration: float) -> float:
@@ -249,7 +264,8 @@ def _dissolve(segments: list[TimelineSegment], clip_dir: Path) -> list[TimelineS
             layers = [_entered(la) for la in seg.layers]
             if overlap:
                 layers = [la.model_copy(update={"fade_out": 0.0}) if la.end is None else la for la in layers]
-            key = hashlib.sha256((layers_key(layers) + f"|{overlap}").encode()).hexdigest()[:12]
+            # the renderer digest too: a fix to how layers are drawn must not reuse compositions drawn by older code
+            key = hashlib.sha256((layers_key(layers) + f"|{overlap}|{RENDERER_DIGEST}").encode()).hexdigest()[:12]
             update |= {"layers": layers, "path": str(clip_dir / f"comp-{seg.beat_id}-{key}.mp4")}
         out.append(seg.model_copy(update=update))
     return out
@@ -266,7 +282,7 @@ def _entered(layer: TimelineLayer) -> TimelineLayer:
     window = dict(motion_start=layer.start, motion_end=round(layer.start + ENTER_SECONDS, 3), motion_ease=True)
     if kind == "rise" and free and layer.drift_y == 0 and layer.drift_x == 0:
         up = dict(y=round(layer.y + RISE, 4), drift_y=-RISE, **window)
-    elif kind == "settle" and free and layer.zoom_from == layer.zoom_to == 1.0 and layer.shape not in ("stars", "glow", "shade"):
+    elif kind == "settle" and free and layer.zoom_from == layer.zoom_to == 1.0 and layer.shape not in ("stars", "glow", "shade", "scrim", "grain", "shadowbox", "marker", "pen", "ledger"):
         up = dict(zoom_from=SETTLE_FROM, zoom_to=1.0, **window)
     elif kind in ("slide_left", "slide_right") and free and layer.drift_x == 0:
         sign = 1 if kind == "slide_left" else -1        # slide_left: arrives moving left, from the right
@@ -286,8 +302,9 @@ def _layers(beat: VisualBeat, assets, asset_path, warnings) -> list[TimelineLaye
             out.append(TimelineLayer(**layer.model_dump()))
             continue
         asset = assets.get(layer.asset_id)
-        if asset is None or asset.type not in IMAGE_TYPES:
-            what = "missing" if asset is None else f"a {asset.type}, not an image"
+        wanted = {AssetType.VIDEO} if layer.kind == "video" else IMAGE_TYPES
+        if asset is None or asset.type not in wanted:
+            what = "missing" if asset is None else f"a {asset.type}, not {'footage' if layer.kind == 'video' else 'an image'}"
             warnings.append(f"{beat.beat_id}: layer asset {layer.asset_id!r} is {what}; using a placeholder")
             return None
         out.append(TimelineLayer(**layer.model_dump(), path=str(asset_path(asset)), sha256=asset.sha256))

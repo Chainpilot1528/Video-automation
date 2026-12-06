@@ -1,0 +1,284 @@
+{
+  "schema_version": "1.0",
+  "scenes": [
+    {
+      "scene_id": "s01-cold-open",
+      "order": 1,
+      "purpose": "00 · Cold open: the shortfall that doubled (Jo Hamilton)",
+      "narration_text": "A village post office in Hampshire, England. The computer says Jo Hamilton, who runs it, is about two thousand pounds short.\n\nShe rings the Post Office helpline. Does exactly what they tell her. The shortfall doubles.\n\nShe's told she's the only one having problems with the system. She isn't.\n\nSo who was that system protecting? Who do institutions really serve?\n\nJo was one of more than seven hundred people the Post Office prosecuted using evidence from one computer system. Hold on to her name. We'll come back to how her story ends.\n\nYou've probably met a smaller version. A form that can't be wrong. A rule nobody can explain. A queue that seems to exist for the queue.\n\nWe build institutions to serve people. So why do people so often end up serving them?\n\nA district office in India. A British post office. An American veterans' hospital. Three places where the machinery kept running… and by the end, you'll see why nobody had to decide for it to happen.\n\nBut first, somewhere you've almost certainly been: a hospital waiting room.",
+      "visual_strategy": "Paper & Signal (Video Editing Bible Vol. 01); see script/markup.md",
+      "asset_ids": [],
+      "source_ids": [],
+      "claim_ids": [
+        "c-hamilton-helpline",
+        "c-horizon-700"
+      ],
+      "planned_duration_seconds": 77.7,
+      "actual_narration_duration_seconds": 45.205,
+      "final_duration_seconds": 46.055,
+      "narration_asset_id": "narr-s01-cold-open",
+      "caption_status": "none",
+      "approval_status": "pending",
+      "transition_in": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "transition_out": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "music_cue": null,
+      "on_screen_text": [],
+      "notes": "",
+      "render_status": "not_started",
+      "input_fingerprint": null,
+      "narration_speed": null,
+      "hold_after_seconds": 0.6,
+      "lead_in_seconds": null
+    },
+    {
+      "scene_id": "s02-waiting-room",
+      "order": 2,
+      "purpose": "01 · Stakes: The waiting room",
+      "narration_text": "What happens when someone in your family needs urgent care? You walk in expecting the hospital to do what it was built to do: look after people.\n\nInstead: registration. Approvals. Forms. Another department.\n\nNobody seems responsible for your problem. Everyone is following a procedure. The hospital is working. The reports are being written.\n\nBut somewhere in all that activity, the patient has become an afterthought.\n\nNot because the staff don't care. Many are doing their best in hard conditions. The real question is whether the system itself has made following the process more important than the outcome.\n\nAn institution can grow, hire, digitise and publish glowing reports… and still drift away from the people it exists to serve.\n\nSo where do systems like this come from? Let's start in India, with a machine that outlived its purpose.",
+      "visual_strategy": "Paper & Signal (Video Editing Bible Vol. 01); see script/markup.md",
+      "asset_ids": [],
+      "source_ids": [],
+      "claim_ids": [],
+      "planned_duration_seconds": 59.1,
+      "actual_narration_duration_seconds": 104.444,
+      "final_duration_seconds": 105.294,
+      "narration_asset_id": "narr-s02-waiting-room",
+      "caption_status": "none",
+      "approval_status": "pending",
+      "transition_in": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "transition_out": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "music_cue": null,
+      "on_screen_text": [],
+      "notes": "",
+      "render_status": "not_started",
+      "input_fingerprint": null,
+      "narration_speed": null,
+      "hold_after_seconds": 0.6,
+      "lead_in_seconds": null
+    },
+    {
+      "scene_id": "s03-old-machine",
+      "order": 3,
+      "purpose": "02 · Investigation: The old machine (India)",
+      "narration_text": "Imagine a factory built to make one thing. Then one day it's told to make something completely different… and nobody redesigns the machine.\n\nThat, roughly, is the story of a district office in India.\n\nThink about an ordinary citizen trying to get a document corrected, a certificate issued, or a benefit they're eligible for. It can turn into several offices, repeated paperwork, and visits that go nowhere.\n\nThat isn't everyone's experience. India has made real progress in putting public services online. But why do these systems so often struggle to deliver?\n\nIn 2023, Rashmi Sharma of the Centre for Policy Research studied India's field administration, including a district in Madhya Pradesh.\n\nOne historical detail stands out. Much of India's district machinery has colonial roots. The district collector, and the offices around him, grew up in a system built for three jobs: collecting land revenue, keeping order, and holding control.\n\nAfter Independence, the state's job changed completely: education, healthcare, development, welfare. But the old architecture was largely kept, with new departments layered on top.\n\nSharma's paper points to problems in the structure, the staffing, and the organisational culture.\n\nSo you can change the government. Announce a new policy. Appoint new people. But if the incentives stay the same, the old problems find their way back in.\n\nThe names on the doors change. The experience of the person standing outside often doesn't.\n\nNow back to Jo Hamilton's post office, where a machine did something worse.",
+      "visual_strategy": "Paper & Signal (Video Editing Bible Vol. 01); see script/markup.md",
+      "asset_ids": [],
+      "source_ids": [],
+      "claim_ids": [
+        "c-sharma-study",
+        "c-colonial-roots",
+        "c-layered",
+        "c-sharma-findings"
+      ],
+      "planned_duration_seconds": 104.9,
+      "actual_narration_duration_seconds": 110.992,
+      "final_duration_seconds": 111.842,
+      "narration_asset_id": "narr-s03-old-machine",
+      "caption_status": "none",
+      "approval_status": "pending",
+      "transition_in": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "transition_out": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "music_cue": null,
+      "on_screen_text": [],
+      "notes": "",
+      "render_status": "not_started",
+      "input_fingerprint": null,
+      "narration_speed": null,
+      "hold_after_seconds": 0.6,
+      "lead_in_seconds": null
+    },
+    {
+      "scene_id": "s04-cant-be-wrong",
+      "order": 4,
+      "purpose": "03 · Evidence: The system can't be wrong (Post Office)",
+      "narration_text": "The computer Jo was arguing with had a name: Horizon.\n\nThe Post Office had brought in Horizon, an accounting system built by Fujitsu. It worked out how much cash and stock every branch should hold. When the numbers didn't match, sub-postmasters had to make up the shortfall themselves.\n\nAnd Jo wasn't alone. For years, people who ran local branches across Britain were accused of stealing from their own businesses. Ordinary people. Some had put their life savings into their branch.\n\nBut the software could produce errors.\n\nSub-postmasters reported discrepancies. They questioned the numbers. They insisted the system was wrong. The Post Office kept treating the system's records as evidence against them.\n\nOver fifteen years, the Post Office prosecuted more than seven hundred sub-postmasters. Hundreds were convicted. Some went to prison. Many lost their savings, their livelihoods and their good names.\n\nThe Criminal Cases Review Commission calls it the biggest single series of wrongful convictions in British legal history.\n\nAnd it didn't happen overnight. Concerns about Horizon were public by 2009. It took a group of sub-postmasters fighting through the courts, investigative journalists, and years of legal action to expose it. In 2024, a new law quashed the convictions. Compensation is still being argued over in Parliament.\n\nThink about where they stood. The organisation had the money, the technical data, the lawyers, and the authority.\n\nAnd yet the people living with the problem were the ones who had to prove the system was wrong.\n\nThat's the unsettling part. Self-preservation rarely looks like a decision to harm someone.\n\nMore often, it looks like an organisation refusing to question something it has already decided must be correct.\n\nNext, across the Atlantic, the same instinct took a different shape: protecting the numbers.",
+      "visual_strategy": "Paper & Signal (Video Editing Bible Vol. 01); see script/markup.md",
+      "asset_ids": [],
+      "source_ids": [],
+      "claim_ids": [
+        "c-horizon-700",
+        "c-horizon-outcomes",
+        "c-ccrc-largest",
+        "c-horizon-2009",
+        "c-horizon-act"
+      ],
+      "planned_duration_seconds": 124.3,
+      "actual_narration_duration_seconds": 124.564,
+      "final_duration_seconds": 125.414,
+      "narration_asset_id": "narr-s04-cant-be-wrong",
+      "caption_status": "none",
+      "approval_status": "pending",
+      "transition_in": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "transition_out": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "music_cue": null,
+      "on_screen_text": [],
+      "notes": "",
+      "render_status": "not_started",
+      "input_fingerprint": null,
+      "narration_speed": null,
+      "hold_after_seconds": 0.6,
+      "lead_in_seconds": null
+    },
+    {
+      "scene_id": "s05-number-game",
+      "order": 5,
+      "purpose": "04 · Evidence: The number game (VA, Goodhart)",
+      "narration_text": "At one veterans' hospital, the official wait was twenty-four days. The real one, for the patients checked, was a hundred and fifteen.\n\nIn 2014, the US Department of Veterans Affairs faced a scandal over delays in care. The patients were veterans: people who had served their country, now depending on the system built to look after them.\n\nAt the VA hospital in Phoenix, investigators found patients on unofficial waiting lists.\n\nAbout seventeen hundred veterans were waiting for care without being on the official list at all.\n\nWhy? Facilities were judged on how quickly patients got appointments, and those figures mattered to management.\n\nPhoenix had reported an average wait of twenty-four days for a first appointment. When the inspector general checked a sample of veterans, the average was a hundred and fifteen.\n\nA number is supposed to represent reality. Not replace it.\n\nThere's a name for this, from the economist Charles Goodhart. It's usually quoted in the anthropologist Marilyn Strathern's words: \"When a measure becomes a target, it ceases to be a good measure.\"\n\nA school measures exam scores. Soon, teaching revolves around exam scores. A company counts tasks completed. People get better at completing tasks… not at meaningful work. A hospital measures waiting times. It gets better at reporting waiting times… not at reducing them.\n\nAnd the people the system was meant to serve are left living in the gap between what's reported and what actually happens.\n\nSo how do organisations full of people who want to do good work keep producing the opposite of their purpose?",
+      "visual_strategy": "Paper & Signal (Video Editing Bible Vol. 01); see script/markup.md",
+      "asset_ids": [],
+      "source_ids": [],
+      "claim_ids": [
+        "c-va-24-115",
+        "c-va-unofficial-lists",
+        "c-va-1700",
+        "c-va-targets",
+        "q-goodhart-strathern"
+      ],
+      "planned_duration_seconds": 110.9,
+      "actual_narration_duration_seconds": 95.467,
+      "final_duration_seconds": 96.317,
+      "narration_asset_id": "narr-s05-number-game",
+      "caption_status": "none",
+      "approval_status": "pending",
+      "transition_in": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "transition_out": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "music_cue": null,
+      "on_screen_text": [],
+      "notes": "",
+      "render_status": "not_started",
+      "input_fingerprint": null,
+      "narration_speed": null,
+      "hold_after_seconds": 0.6,
+      "lead_in_seconds": null
+    },
+    {
+      "scene_id": "s06-nobody-decided",
+      "order": 6,
+      "purpose": "05 · Investigation: Nobody decided",
+      "narration_text": "The answer may be simpler than it looks. Maybe we should stop seeing institutions as single things with a single intention. They're made of people. People who want to protect their careers, avoid embarrassment, get promoted, be recognised. Ordinary motives.\n\nImagine you're a manager. You discover that a long-standing policy isn't working. Fixing it means admitting earlier decisions were wrong. It might mean conflict with your bosses. It could hurt your review.\n\nYou can raise it, and risk being tied to the failure. Or you can keep following the process.\n\nNow imagine hundreds of people making that same choice, year after year.\n\nNobody needs to sit in a room and agree to protect the organisation at all costs. It emerges on its own, from what gets rewarded, who holds authority, and how criticism is received.\n\nOver time, an institution gathers things to protect. Its reputation. Its authority. Its funding.\n\nThere's nothing wrong with wanting to survive. The problem starts when survival stops being a means… and becomes the end.\n\nThink of a tree. Its purpose isn't to protect its branches. If it pours everything into saving damaged branches and neglects its roots, it can look impressive for a while… while it slowly loses the very thing that keeps it alive.\n\nAnd the most dangerous part is that nobody has to decide for this to happen.\n\nBut before we go on, there's something we owe you.",
+      "visual_strategy": "Paper & Signal (Video Editing Bible Vol. 01); see script/markup.md",
+      "asset_ids": [],
+      "source_ids": [],
+      "claim_ids": [],
+      "planned_duration_seconds": 101.4,
+      "actual_narration_duration_seconds": 113.957,
+      "final_duration_seconds": 114.807,
+      "narration_asset_id": "narr-s06-nobody-decided",
+      "caption_status": "none",
+      "approval_status": "pending",
+      "transition_in": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "transition_out": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "music_cue": null,
+      "on_screen_text": [],
+      "notes": "",
+      "render_status": "not_started",
+      "input_fingerprint": null,
+      "narration_speed": null,
+      "hold_after_seconds": 0.6,
+      "lead_in_seconds": null
+    },
+    {
+      "scene_id": "s07-honest-part",
+      "order": 7,
+      "purpose": "06 · Honest uncertainty: the honest part",
+      "narration_text": "Three stories aren't proof that every institution fails. Many work. Many people inside them care. And each of these did change, eventually. The Post Office was challenged in court, in Parliament and in a public inquiry. The VA reformed its scheduling and oversight. India has brought in time-bound guarantees for public services. What these cases show is a pattern of incentives, not a law of nature.\n\nSo where does that leave us?",
+      "visual_strategy": "Paper & Signal (Video Editing Bible Vol. 01); see script/markup.md",
+      "asset_ids": [],
+      "source_ids": [],
+      "claim_ids": [],
+      "planned_duration_seconds": 31.1,
+      "actual_narration_duration_seconds": 29.026,
+      "final_duration_seconds": 29.876,
+      "narration_asset_id": "narr-s07-honest-part",
+      "caption_status": "none",
+      "approval_status": "pending",
+      "transition_in": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "transition_out": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "music_cue": null,
+      "on_screen_text": [],
+      "notes": "",
+      "render_status": "not_started",
+      "input_fingerprint": null,
+      "narration_speed": null,
+      "hold_after_seconds": 0.6,
+      "lead_in_seconds": null
+    },
+    {
+      "scene_id": "s08-question",
+      "order": 8,
+      "purpose": "07 · Resolution: The question",
+      "narration_text": "We can't do without institutions. We need hospitals, courts, regulators and public offices. So the question isn't whether we need them. It's whether they stay accountable to the people whose lives they shape.\n\nThat takes places where people can question how things are done without being punished. Systems that reward finding problems… not just looking successful.\n\nRemember Jo Hamilton? To stay out of prison, she had pleaded guilty to false accounting. In April 2021, the Court of Appeal quashed her conviction.\n\nThe computer had been wrong. It took her more than thirteen years to clear her name.\n\nThe most uncomfortable moment in an institution's life is when admitting a mistake becomes more threatening than letting it continue.\n\nBecause then it isn't only failing its purpose. It may be protecting itself from the very people it was created to serve.\n\nSo the next time a system tells you it can't be wrong, ask the question Jo's story leaves us with.\n\nIf this institution disappeared tomorrow, what would we actually lose? Something essential? Or an organisation that's become very good at justifying its own existence?\n\nInstitutions are meant to serve society. Society was never meant to exist to preserve institutions.\n\nWhich institution in your life would you ask that question about? Tell me in the comments.",
+      "visual_strategy": "Paper & Signal (Video Editing Bible Vol. 01); see script/markup.md",
+      "asset_ids": [],
+      "source_ids": [],
+      "claim_ids": [
+        "c-hamilton-plea",
+        "c-hamilton-quashed"
+      ],
+      "planned_duration_seconds": 92.4,
+      "actual_narration_duration_seconds": 85.78,
+      "final_duration_seconds": 101.03,
+      "narration_asset_id": "narr-s08-question",
+      "caption_status": "none",
+      "approval_status": "pending",
+      "transition_in": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "transition_out": {
+        "type": "cut",
+        "duration_seconds": 0.0
+      },
+      "music_cue": null,
+      "on_screen_text": [],
+      "notes": "",
+      "render_status": "not_started",
+      "input_fingerprint": null,
+      "narration_speed": null,
+      "hold_after_seconds": 15.0,
+      "lead_in_seconds": null
+    }
+  ]
+}
